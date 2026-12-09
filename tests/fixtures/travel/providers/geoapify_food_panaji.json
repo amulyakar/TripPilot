@@ -1,0 +1,318 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goenchin",
+    "country": "India",
+    "country_code": "in",
+    "state": "Goa",
+    "county": "Tiswadi",
+    "state_district": "North Goa",
+    "city": "Panaji",
+    "postcode": "403001",
+    "district": "Panjim Bazaar",
+    "suburb": "Fontainhas",
+    "street": "Dr Dada Vaidya Road",
+    "iso3166_2": "IN-GA",
+    "lon": 73.826062,
+    "lat": 15.495659,
+    "state_code": "GA",
+    "formatted": "Goenchin, Dr Dada Vaidya Road, Fontainhas, Panaji - 403001, Goa, India",
+    "address_line1": "Goenchin",
+    "address_line2": "Dr Dada Vaidya Road, Fontainhas, Panaji - 403001, Goa, India",
+    "categories": [
+     "catering",
+     "catering.restaurant"
+    ],
+    "details": [],
+    "datasource": {
+     "sourcename": "openstreetmap",
+     "attribution": "© OpenStreetMap contributors",
+     "license": "Open Database License",
+     "url": "https://www.openstreetmap.org/copyright",
+     "raw": {
+      "lat": 15.495659,
+      "lon": 73.826062,
+      "name": "Goenchin",
+      "osm_id": 4299627116,
+      "amenity": "restaurant",
+      "osm_type": "n"
+     }
+    },
+    "distance": 15,
+    "place_id": "51f99d2633de74524059a6ef3504c7fd2e40f00103f9016c1a470001000000920308476f656e6368696e"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.826062,
+     15.495659
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kutumbh",
+    "country": "India",
+    "country_code": "in",
+    "state": "Goa",
+    "county": "Tiswadi",
+    "state_district": "North Goa",
+    "city": "Panaji",
+    "postcode": "403001",
+    "district": "Panjim Bazaar",
+    "suburb": "Fontainhas",
+    "street": "Dr Dada Vaidya Road",
+    "iso3166_2": "IN-GA",
+    "lon": 73.8267811,
+    "lat": 15.4964785,
+    "state_code": "GA",
+    "formatted": "Kutumbh, Dr Dada Vaidya Road, Fontainhas, Panaji - 403001, Goa, India",
+    "address_line1": "Kutumbh",
+    "address_line2": "Dr Dada Vaidya Road, Fontainhas, Panaji - 403001, Goa, India",
+    "categories": [
+     "catering",
+     "catering.restaurant"
+    ],
+    "details": [],
+    "datasource": {
+     "sourcename": "openstreetmap",
+     "attribution": "© OpenStreetMap contributors",
+     "license": "Open Database License",
+     "url": "https://www.openstreetmap.org/copyright",
+     "raw": {
+      "lat": 15.4964785,
+      "lon": 73.8267811,
+      "name": "Kutumbh",
+      "osm_id": 10285641120,
+      "amenity": "restaurant",
+      "osm_type": "n"
+     }
+    },
+    "distance": 106,
+    "place_id": "51dc5c46fbe9745240599355116e32fe2e40f00103f901a06d1265020000009203074b7574756d6268"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.8267811,
+     15.4964785
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kokni Kanteen",
+    "country": "India",
+    "country_code": "in",
+    "state": "Goa",
+    "county": "Tiswadi",
+    "state_district": "North Goa",
+    "city": "Panaji",
+    "postcode": "403001",
+    "district": "Panjim Bazaar",
+    "suburb": "Fontainhas",
+    "street": "Dr Dada Vaidya Road",
+    "iso3166_2": "IN-GA",
+    "lon": 73.8269797,
+    "lat": 15.4966112,
+    "state_code": "GA",
+    "formatted": "Kokni Kanteen, Dr Dada Vaidya Road, Fontainhas, Panaji - 403001, Goa, India",
+    "address_line1": "Kokni Kanteen",
+    "address_line2": "Dr Dada Vaidya Road, Fontainhas, Panaji - 403001, Goa, India",
+    "categories": [
+     "catering",
+     "catering.restaurant"
+    ],
+    "details": [],
+    "datasource": {
+     "sourcename": "openstreetmap",
+     "attribution": "© OpenStreetMap contributors",
+     "license": "Open Database License",
+     "url": "https://www.openstreetmap.org/copyright",
+     "raw": {
+      "lat": 15.4966112,
+      "lon": 73.8269797,
+      "name": "Kokni Kanteen",
+      "osm_id": 10285622449,
+      "amenity": "restaurant",
+      "osm_type": "n"
+     }
+    },
+    "distance": 131,
+    "place_id": "512d7d433ced7452405996a7bdd243fe2e40f00103f901b12412650200000092030d4b6f6b6e69204b616e7465656e"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.8269797,
+     15.4966112
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kokni Kanteen",
+    "country": "India",
+    "country_code": "in",
+    "state": "Goa",
+    "county": "Tiswadi",
+    "state_district": "North Goa",
+    "city": "Panaji",
+    "postcode": "403001",
+    "district": "Panjim Bazaar",
+    "suburb": "Fontainhas",
+    "street": "Dr Dada Vaidya Road",
+    "iso3166_2": "IN-GA",
+    "lon": 73.8269745,
+    "lat": 15.4967583,
+    "state_code": "GA",
+    "formatted": "Kokni Kanteen, Dr Dada Vaidya Road, Fontainhas, Panaji - 403001, Goa, India",
+    "address_line1": "Kokni Kanteen",
+    "address_line2": "Dr Dada Vaidya Road, Fontainhas, Panaji - 403001, Goa, India",
+    "categories": [
+     "catering",
+     "catering.restaurant",
+     "catering.restaurant.seafood"
+    ],
+    "details": [
+     "details.catering"
+    ],
+    "datasource": {
+     "sourcename": "openstreetmap",
+     "attribution": "© OpenStreetMap contributors",
+     "license": "Open Database License",
+     "url": "https://www.openstreetmap.org/copyright",
+     "raw": {
+      "lat": 15.4967583,
+      "lon": 73.8269745,
+      "name": "Kokni Kanteen",
+      "osm_id": 10969361347,
+      "amenity": "restaurant",
+      "cuisine": "seafood",
+      "osm_type": "n"
+     }
+    },
+    "catering": {
+     "cuisine": "seafood"
+    },
+    "distance": 144,
+    "place_id": "5110087426ed745240597a08991a57fe2e40f00103f901c32bd38d0200000092030d4b6f6b6e69204b616e7465656e"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.8269745,
+     15.4967583
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Chai Pani",
+    "country": "India",
+    "country_code": "in",
+    "state": "Goa",
+    "county": "Tiswadi",
+    "state_district": "North Goa",
+    "city": "Panaji",
+    "postcode": "403001",
+    "district": "Panjim Bazaar",
+    "suburb": "Fontainhas",
+    "street": "Dr P Shivgaonkar Road",
+    "iso3166_2": "IN-GA",
+    "lon": 73.8259899,
+    "lat": 15.497561,
+    "state_code": "GA",
+    "formatted": "Chai Pani, Dr P Shivgaonkar Road, Fontainhas, Panaji - 403001, Goa, India",
+    "address_line1": "Chai Pani",
+    "address_line2": "Dr P Shivgaonkar Road, Fontainhas, Panaji - 403001, Goa, India",
+    "categories": [
+     "catering",
+     "catering.cafe"
+    ],
+    "details": [],
+    "datasource": {
+     "sourcename": "openstreetmap",
+     "attribution": "© OpenStreetMap contributors",
+     "license": "Open Database License",
+     "url": "https://www.openstreetmap.org/copyright",
+     "raw": {
+      "lat": 15.497561,
+      "lon": 73.8259899,
+      "name": "Chai Pani",
+      "osm_id": 4081428381,
+      "amenity": "cafe",
+      "osm_type": "n"
+     }
+    },
+    "distance": 207,
+    "place_id": "51e2d4bd04dd74524059b587bd50c0fe2e40f00103f9019da745f300000000920309436861692050616e69"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.8259899,
+     15.497561
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Hotel Manoshanti",
+    "country": "India",
+    "country_code": "in",
+    "state": "Goa",
+    "county": "Tiswadi",
+    "state_district": "North Goa",
+    "city": "Panaji",
+    "postcode": "403001",
+    "district": "Panjim Bazaar",
+    "suburb": "Fontainhas",
+    "street": "Dr Dada Vaidya Road",
+    "iso3166_2": "IN-GA",
+    "lon": 73.824234,
+    "lat": 15.495157,
+    "state_code": "GA",
+    "formatted": "Hotel Manoshanti, Dr Dada Vaidya Road, Fontainhas, Panaji - 403001, Goa, India",
+    "address_line1": "Hotel Manoshanti",
+    "address_line2": "Dr Dada Vaidya Road, Fontainhas, Panaji - 403001, Goa, India",
+    "categories": [
+     "catering",
+     "catering.restaurant"
+    ],
+    "details": [],
+    "datasource": {
+     "sourcename": "openstreetmap",
+     "attribution": "© OpenStreetMap contributors",
+     "license": "Open Database License",
+     "url": "https://www.openstreetmap.org/copyright",
+     "raw": {
+      "lat": 15.495157,
+      "lon": 73.824234,
+      "name": "Hotel Manoshanti",
+      "osm_id": 4253995690,
+      "amenity": "restaurant",
+      "osm_type": "n"
+     }
+    },
+    "distance": 219,
+    "place_id": "511590f63fc0745240595dc5e23785fd2e40f00103f901aad28efd00000000920310486f74656c204d616e6f7368616e7469"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.824234,
+     15.495157
+    ]
+   }
+  }
+ ]
+}

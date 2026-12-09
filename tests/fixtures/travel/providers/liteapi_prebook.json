@@ -1,0 +1,107 @@
+{
+ "data": {
+  "prebookId": "3R8mKGdJw",
+  "offerId": "AwJ2MQAAAABq-wp4luMe55dD1fPCFhr825N5_V6YNxm0kXXxNIW9aFjbwri3H2PKVSFujZ5gomeEog4YJTMsdwU3T51PpJILk4onEJdahSTZFkJwnDgwgu8BQ2qzej9cE12p5Wy2lhqlryqWVcmy8FvmB8sXNvD8caagCF_GiEDyH7l2Ur4jI_G_D_he5BVQfCaIbRSkq64stJCsJmDfKN1COGva-riBFIu4tsT3MctUxQPiVUwyg-AwLJkjcohsut6LuL5NWvAgiG-4dnGp-g0LrGCcEho5PdadRQI3y-40QdWXCeNLA9dS7RyJ4n9DjFUSg4cPUn2YR-BpYXN7vErKAbq5NSkik0A1TZhZyO5ROsCvdSe8Z53LBfqjSbO0VqMFjDfaTLzYwVWrpF5g3EmBAVb5w9J7gxkyRoML5A0D8VWGylE6_J_qHpHpxSzgRY4nPaaUNTLZW2hCujwkyxDILqt2FD1rALFjsBMzBrly4bHN5kr5E9Zd55MPx-q7Dpt_L9Y2DanFdPLhFc-6E_-C5tySRtiJdwpIDtVStX24Uc0Pk4T_zB_U9q5Ro5O9Bj_lOrMWQ84G1ZkBU3I1zwJviCFLqtpQzzLt-s_ZjSHKGwXzaP50Tf2mQEQ_159ehMG_0jt_RN9Ca0KCyRZOUvE7ycfBpLhpWqvpWIpLbOzj14ilmSzkLRrdw3tbYfG8Si2uk_PHZJt5l_H08lbhAmY6vLIB2Y9gQdFK29KHev-Lz7ZaAni_C_5tgF1hytraEgMHeJEtTvKDEnWMp6VjLD4etUjG273ambz68SRk_JnEdsDXLVvXo9JN5USh9I4JcyT_jbD_HPOWN6VZl_zqpEMQLcAih4_eXP3r3thH6JuhgmrhX_UYGUPUvaFj2MkfjGTQXQ-aVJD14VZcXtp9F_5WQgmzXBJI83OBScrBPbSKNLiBEYsbWkdJA5V-hnq8mB4102iyCRzlq0KQDKf5jcomh4NXq0pz4GbsIIm2UKCbjY32sn358oaeY1XHLM5xj4SzjQJ3Rzfs0m7uS-7AXQbEWYYztLuRv3SOVcInDPxr5HADr64TDBcDkKnl24FS8eJRbBxFvaWJkYHCdubTaDoSc0_3oZx47ZTfzLmA9MhWqxKd7_g9DpMA89jmz4XtQVMEPoSj_8W-8RPGOV9PZ5HAmm9axDIaGTtaApAMS-0nl0ImT7x2QLls3hmTUhfNv6Pfm2U1WUzLWFlwaYDPGKL6jvMJwmp3E-DlVLCRQC8xbzVP6SLMk4KsYZ781W9BGsk1oYYF1BgX",
+  "hotelId": "lp657bb9cc",
+  "currency": "INR",
+  "termsAndConditions": "",
+  "roomTypes": [
+   {
+    "rates": [
+     {
+      "rateId": "I5MVURCPJZFFOR2RGNCE6TSSKZDTIMSEIVGUEV2HKEZUOTKOLJLEOWK2IRGVSWSXI5KVURCBJZNFGR22KRCE2WSSK5GVENSEINEVUU2HIFNEITKNJJJUOSKZJBMU2USRI5ETGRCDJVJFGR2SGZDUWM2TG5FVMSSYLFJUWT2QKJCVKNCVKQ2EOSSBKRAVCMZUI5ITEVCFJ5GDITSGJFDU6VSLJFIFCWKUJ5HUUVKHGQZFIQKOLJJEORJTKRCU4MSKJM2UWSCJJFNFERZULFCEKTSSKFDTIWSUIFHUERCHLEZUIU2MJJJEONCZIRCU4USRI42FUVCBJ5CDIS2KIRCTIN2CKNDUCWSEJVGUUU2HIU2EIQ2NIJIUOQRWIRBTOQ2TI5CVSVCLJVCDIRZULFKE2TSCLFDU2USWIVKFURCLJJCEKNCJLJJUOQK2IRGUYSSSI5EVOVCDJ5BECR2FLFCFKTKCKFCU27BXGE3DILRYGN6DEMBSGYWTCMRNGE4SAMJQHIYDAORQGB6FET34PR6HYQTVMRTWK5BAIRXXKYTMMUQFE33PNV6DALRQGB6DALRQGB6HYMBOGAYHYMBOGAYA",
+      "occupancyNumber": 1,
+      "name": "Budget Double Room",
+      "maxOccupancy": 2,
+      "adultCount": 2,
+      "childCount": 0,
+      "childrenAges": [],
+      "boardType": "RO",
+      "boardName": "Room Only",
+      "remarks": "<br/><br/><br/>",
+      "priceType": "commission",
+      "commission": [
+       {
+        "amount": 0,
+        "currency": "INR"
+       }
+      ],
+      "retailRate": {
+       "total": [
+        {
+         "amount": 7164.83,
+         "currency": "INR"
+        }
+       ],
+       "suggestedSellingPrice": [
+        {
+         "amount": 8239.55,
+         "currency": "INR",
+         "source": ""
+        }
+       ],
+       "initialPrice": null,
+       "taxesAndFees": [
+        {
+         "included": true,
+         "description": "Graduated tax (Pay to property)",
+         "amount": 375.9,
+         "currency": "INR"
+        }
+       ]
+      },
+      "cancellationPolicies": {
+       "cancelPolicyInfos": [
+        {
+         "cancelTime": "2026-12-18 10:00:00",
+         "amount": 7164.83,
+         "currency": "INR",
+         "type": "amount",
+         "timezone": "GMT"
+        },
+        {
+         "cancelTime": "2026-12-19 10:00:00",
+         "amount": 7164.83,
+         "currency": "INR",
+         "type": "amount",
+         "timezone": "GMT"
+        }
+       ],
+       "hotelRemarks": [],
+       "refundableTag": "RFN"
+      },
+      "paymentTypes": [
+       "NUITEE_PAY"
+      ],
+      "providerCommission": {
+       "amount": 0,
+       "currency": ""
+      },
+      "perks": [],
+      "promotions": null
+     }
+    ]
+   }
+  ],
+  "suggestedSellingPrice": 8239.54,
+  "isPackageRate": true,
+  "commission": 0,
+  "price": 7164.83,
+  "priceType": "commission",
+  "priceDifferencePercent": 0,
+  "cancellationChanged": false,
+  "boardChanged": false,
+  "supplier": "nuitee",
+  "supplierId": 2,
+  "paymentTypes": [
+   "NUITEE_PAY",
+   "ACC_CREDIT_CARD",
+   "WALLET"
+  ],
+  "checkin": "2026-12-20",
+  "checkout": "2026-12-24",
+  "sellingPriceToUser": 7164.83
+ },
+ "guestLevel": 0,
+ "sandbox": true
+}

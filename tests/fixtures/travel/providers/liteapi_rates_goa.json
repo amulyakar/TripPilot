@@ -1,0 +1,936 @@
+{
+ "data": [
+  {
+   "hotelId": "lp65701235",
+   "roomTypes": [
+    {
+     "roomTypeId": "GY3DSLJRG4YDCOBUGM2TAOL4JZJEMTT4GIYDENRRGEYTGMJQGAYHYML4KIYTCNJQPQZTOMBVG44TONY",
+     "offerId": "AwJ2MQAAAABq-wp4WA4ScdSZEqf3Zkl7rsA4Yzu_8ljGnVMVHwFyo2AQ8U_A38AuHMkkHDBrMzC-Yy1VkjvmoXJxtl-zhaVa_efv84ud7EeBFhhjU9ZPF8GzeCHFW2F292FhNld1NJQX5oER38ZPtdFvHu8yj4ZMEpVAoxMz6j64GZClPn7RGdfA1MCs7IFvyAoOgiNQENJ8ih_Vl08GI2YNKrPB7leQazu5Ujx8aBWLifx5lTlUxAOGUNVuFxWg2iF9ECI9DM4za8vBcaSlcY1Evslah6mS-sZiKoCee9MoltG72cYkqe7_Jf08G7LMrhk3oQikFhchzwZvivL_bQQI9txvZr8TPwnu1C4MlG7bEBHER5MYby4FFvXOGzpBImmJ6DqqP3Bh7hXGuQRA6KPAO-NtIxueGP8hktx4qhEmRr5rGz9PmQbDvl1tv92hXdzUonYPyIFEfW1lDZAGqkctd30tKaFGLpdsav2ExUyeTRgg91Sg5q7nP9ARN_fv1bbd1f3zkIPo_qdBdRFV99iErYmICKQSOCQ-KwJDlL0hY-hwBSgyBMQxNb7dhzw5vYElasoG6Frk2VCIOJTXmQ_Cx7Bnlh8ilT7vkGFiTYlKanwS3MYGGPhSSGm0uTcHfAv4FvJgzdW5zVhHBc9Keds1wOxYRvu5LvOwZhhMKwzCZqwG7vy2X0alRAa7qX4cRejXSoXHTFOO6SeC61Px_3pfgq64tI4-whybsu_9HH_h1TrMIq7Nt6w-JC0KOncZ6eQoTR7EPn2E1dzjO85oqVkUOQ2bnV88-4Fn5rG60VzNWyi2EBgFb97dUKMYN8UauKcaBWp2RL9r9IkXi9VY9EUhnUrimupVAXekIXmvBulPY-SN4RwLKhAzmK8afzDk_oP3KgYN0VuHGz0zyOFuu40NimsmdAm7ro-Z_ohI4d5RiE-AfUtGm0ZHDujxeLNEaGqwSLhBzmH65SsF1XC1l1rtX_79uKQ0m5r-Dl7llvJRtFMy11VrYZdU-KYhNWj0vviO2npXW_SpI073QRsoM5NgqRJl3SAeNoCa-QTcKLordaX0xvKw6SpYe_6lP-Eo7JnxsJazNOVcCnWmOggkfpTdsKF9yiyI2x0jFuMjlFVLTUiHAYjDjVJDe38mjKvI9Ssw4rrCKyxj2PdYlwBfsfgPKl6tX_vwf8AIEYJTejNfCKc-zonZm_nU29GU-3fkyb52FwrKiwyWINxpWy5Qo349A6iFeamjZjM=",
+     "supplier": "nuitee",
+     "supplierId": 2,
+     "rates": [
+      {
+       "rateId": "I5MTEVCNLFNFOSCFGNKE2TSSKJDVSWKUJ5GVUU2HIFNFISKNKJIUOWK2IRGU6QSXJVEVURCBJZNFQR2ZGRKE6TSCK5EECWSEIFHFUUKHGQZUIT2OIJJUOQJTKRAU4VCHI5NFIRCNLFNFGR2BLJDUSTKSKFDTIWSUJ5HEUV2NKUZVISKOLJLEOWKZKRHU2USXJBCTGR2NJZNFIUCRLFJUOTKSKFDUSM2EINGVEU2HII3EIRKNIJJUOWKZKRCU2USVKBJFGVZULAZFMS2OGZCVGVCUGRFEMSCGIU3UEU2JIVMUKRZXIJKUOVK2IRJTORCKJNBFIVSLKNCDIR2FGNKFGTSCLBDVKWKEJ5GUUUSHGRNEIT2TJNMEWURSINDU2SSYI5AVSVCRJZBFIR2VLFCFGSK2K5DVSNCTGJGUUWCHIFMVIUKOIJKEOVKZIRJTOQ2PJNFEIRJUG5BFGR2BLJCE2TKKKJDUKWSUINGUEUKHII3EIQZXINJUORKZKRFU2RBUI5GTGVCBJZFFQSCFGNKE6SJSKNFDIUSVGRKVGR2KLFJFIRKNIJJUOWKXKRBU2SSOI5CVUU2BJVFFCSCJLFCECSKZPQZTOMBVG44S4NZXPR6FET34PR6HYRKMJFLECQKTEA2CAQSIJMQHO2LUNAQFA5TUEBIG633MEAWSAU3VNZ2HKYLSNFXXG7BQFYYDA7BQFYYDA7D4GAXDAMD4GAXDAMA",
+       "occupancyNumber": 1,
+       "name": "ELIVAAS 4 BHK with Pvt Pool - Suntuarios",
+       "maxOccupancy": 2,
+       "adultCount": 2,
+       "childCount": 0,
+       "childrenAges": [],
+       "boardType": "RO",
+       "boardName": "Room Only",
+       "remarks": "",
+       "priceType": "commission",
+       "commission": [
+        {
+         "amount": 0,
+         "currency": "INR"
+        }
+       ],
+       "retailRate": {
+        "total": [
+         {
+          "amount": 370579.77,
+          "currency": "INR"
+         }
+        ],
+        "suggestedSellingPrice": [
+         {
+          "amount": 426166.73,
+          "currency": "INR",
+          "source": ""
+         }
+        ],
+        "initialPrice": [
+         {
+          "amount": 370579.77,
+          "currency": "INR"
+         }
+        ],
+        "taxesAndFees": [
+         {
+          "included": true,
+          "description": "Graduated tax (Pay to property)",
+          "amount": 72009.28,
+          "currency": "INR"
+         }
+        ]
+       },
+       "cancellationPolicies": {
+        "cancelPolicyInfos": [],
+        "hotelRemarks": [],
+        "refundableTag": "NRFN"
+       },
+       "paymentTypes": [
+        "NUITEE_PAY"
+       ],
+       "providerCommission": {
+        "amount": 0,
+        "currency": ""
+       },
+       "perks": [],
+       "promotions": null
+      }
+     ],
+     "offerRetailRate": {
+      "amount": 370579.77,
+      "currency": "INR"
+     },
+     "suggestedSellingPrice": {
+      "amount": 426166.73,
+      "currency": "INR",
+      "source": ""
+     },
+     "offerInitialPrice": {
+      "amount": 370579.77,
+      "currency": "INR"
+     },
+     "priceType": "commission",
+     "rateType": "package",
+     "paymentTypes": [
+      "NUITEE_PAY"
+     ],
+     "paymentSchedule": "now"
+    }
+   ],
+   "et": 10800
+  },
+  {
+   "hotelId": "lp6575043f",
+   "roomTypes": [
+    {
+     "roomTypeId": "GY3DSLJRG4YDEMJWG43DCNL4KJDE47BSGAZDMMJSGE2DCMBQGB6DC7CSGEYTKMD4GMYDIMZVGM2A",
+     "offerId": "AwJ2MQAAAABq-wp4gVilGGoKeMoqX92jjkjg2SIM5-lNmQwIKg_SJk0iZHG-KcTxlwQWIjujfyeZf89-Pes0MWdagI9HucJJRgjkZDoONZ3OBznT0_SctmCUtVpgF_3u9-l0eyjQlaH88IH_uRYdaj02UH1HpbtVynESW-esTpKdchjo5A6Mnv82CJRmINAa9gUkTsZkJA1HI5d2MpvaEjAgwgfpJJF7ZwMYj_0MnmHKHVVy7s8vEwtNAGmc2kUmw6EwACzr2PLoMTs0YGPuQgRc43IaF2O2t9cyZMd61olltJ97VPZqQ8nYSlHfe7Zf_tpjdVWX9wU_Rt_SqF6j9btSoK92kjANztTkjJNtk-2C6tkzpmTMx35W_bv6hOauWyQWng-oDW54pjg28SGs4ltyljHZWL9I7KXipbUoXvgwupswPBJkuRYHJOYgEO32LcmzvTK55QhzGAG2xHZO3R3HGVhc5eFLmhFYyWFZ_27rrmhU_2h0dnFXraXjLRWlBCjFd6mXHbeY-YWJ2EVDDRuZig8TZQ_heNxNO6Q_3PqkB4ccqExTeKhk7E3E_vvEoWhW-sqfyIqCHOslOZEi0-wHhJPlGefDFVwCtIV8TujUBPrfzt4KBX6OodHPzvwFS-LovU5dXr_gaXiQSk66s9tgYyhG7ctt-v0UpOyDLpQmrfPi5_OAJXCUM9q94vRCIcH-ixNNgQ32DuHZvOtsmL7nkJkZpD6TejoWSnfaQTrQOgtEkWF97Ithl1gNuTEtIA1lvnQp0gqYLOQJEkDnJEiDhtqzAUVN-CVP6YfTcbYy0stkiLXoREfQxNCe_BLHfHY-OXEnhEanhLunflvv-_dqdgfa2bIH9_XeXA6PPBrNEhs3HLXzSsLrZEoLTQ_D6PQpqO-njVndwu8JR7ijQv40w1zCiLeIiRuiqcz-GngVwsCjObjOU0UMvDYk-K2BumuyWVCB6ianCi-c7v0Wia69YQPcCIZHi8ksaBEx1E2kanWKFfWM_jlE8y0ueh84yUdYYuZdZnd3mTHSQY8vRbUwsiRFaiBa17qS5eZIsKhTyPBrjS7Jse8CWdeRz-gfOTuDsoz3JQjO9OVIpGcwRffkzAq3BqaQvbsM6yqq_OSTdTAjsiJr5-9YmxgVQEQalsIpgKgjjYW_PIXOWpKjC8c3_TyHVDVhOl7O2s18_UAJDhRnwVu-ad5SsPgTk93jXQmNmIilNo_PiWwwOBU71QyTLsLhBXqYd8YRGGSKGoy4fOUNz7TJU-TaqwbL",
+     "supplier": "nuitee",
+     "supplierId": 2,
+     "rates": [
+      {
+       "rateId": "I42FUVCPJZBFQR2VGNCESTSSLJDVUVCEIVGUEV2HIUZVIQKOKJJEONC2IRHU4QSXJVITGRCLJZKEMRZUGJEFSTKKIRDUSWKEIVHFEUSHJFNEIQJXIJJUOQK2IRGU2SSTI5ETESCZLJGE6TBVJNLEON2DJJFFUNSFKNKFGU2QKFNEKQ2NINCFAUJSIRFU2US2KBJFKVSBLIZFMSSCGZCEGTS2LJDVCM2UJNGUEWCHIVMVIT2NKJMEURSMKZETKQSEI5CTGVCBJVJFER2ZGNKE2TKKKZCU2M2EJVHUUTSHIUZVIQKNKJJEOWJTKRGU2SSWKBJEURKNKRKDIR2JLFCEKTSSKJDUSWKUJFGUUUKHIFMUQWKNJQ2EWSKZKRBU4SSRKBIVUVCBJZBFIR2VLJKESSJSKNFDIUSWIVJFGT2FJVNEIQKNKJLUMVKZKRCUYSSSI5IVCRCDJVBDER2BLFBUO7BTGA2DGNJOGM2HYMRQGI3C2MJSFUYTSIBRGA5DAMB2GAYHYUSPPR6HY7CTOR2WI2LPEBAXAYLSORWWK3TUPQYC4MBQPQYC4MBQPR6DALRQGB6DALRQGA",
+       "occupancyNumber": 1,
+       "name": "Studio Apartment",
+       "maxOccupancy": 2,
+       "adultCount": 2,
+       "childCount": 0,
+       "childrenAges": [],
+       "boardType": "RO",
+       "boardName": "Room Only",
+       "remarks": "",
+       "priceType": "commission",
+       "commission": [
+        {
+         "amount": 0,
+         "currency": "INR"
+        }
+       ],
+       "retailRate": {
+        "total": [
+         {
+          "amount": 30435.34,
+          "currency": "INR"
+         }
+        ],
+        "suggestedSellingPrice": [
+         {
+          "amount": 35000.64,
+          "currency": "INR",
+          "source": ""
+         }
+        ],
+        "initialPrice": [
+         {
+          "amount": 30435.34,
+          "currency": "INR"
+         }
+        ],
+        "taxesAndFees": [
+         {
+          "included": true,
+          "description": "Graduated tax (Pay to gov)",
+          "amount": 6037.14,
+          "currency": "INR"
+         }
+        ]
+       },
+       "cancellationPolicies": {
+        "cancelPolicyInfos": [
+         {
+          "cancelTime": "2026-12-14 10:00:00",
+          "amount": 30435.34,
+          "currency": "INR",
+          "type": "amount",
+          "timezone": "GMT"
+         },
+         {
+          "cancelTime": "2026-12-19 10:00:00",
+          "amount": 30435.34,
+          "currency": "INR",
+          "type": "amount",
+          "timezone": "GMT"
+         }
+        ],
+        "hotelRemarks": [],
+        "refundableTag": "RFN"
+       },
+       "paymentTypes": [
+        "NUITEE_PAY"
+       ],
+       "providerCommission": {
+        "amount": 0,
+        "currency": ""
+       },
+       "perks": [],
+       "promotions": null
+      }
+     ],
+     "offerRetailRate": {
+      "amount": 30435.34,
+      "currency": "INR"
+     },
+     "suggestedSellingPrice": {
+      "amount": 35000.64,
+      "currency": "INR",
+      "source": ""
+     },
+     "offerInitialPrice": {
+      "amount": 30435.34,
+      "currency": "INR"
+     },
+     "priceType": "commission",
+     "rateType": "package",
+     "paymentTypes": [
+      "NUITEE_PAY"
+     ],
+     "paymentSchedule": "now"
+    }
+   ],
+   "et": 10800
+  },
+  {
+   "hotelId": "lp6571dc92",
+   "roomTypes": [
+    {
+     "roomTypeId": "GY3DSLJRG4YDCOJWGA4DKMD4KJDE47BSGAZDMMJSGEZDCMBQGB6DC7CSGEYTKMD4GQZTINBUGYYQ",
+     "offerId": "AwJ2MQAAAABq-wp4GNJJpsxFeTlKKPEdS7tdFcV9r0YiJRf2K5HpvbaHDyz-lKGx7dX2zRLN_X6jsUDJx68BE8fr7R3BDDFpZ6Oupu_awpEBMaBB9PSrdCOyagknetScd4iBvOvGP2lKKFjqq0bIJCN-OgMaHKg5cNQJujcGxTa3v9qAt7EWHy_Qbq5poEhhraD8MPmCKzYJmIyahCDR15JguGBh-CtgiVMEryeUTicydg0y2I9D7_chdeyI8zLVEpkCLVqgdWk2t7hcR7pnbh7qaj73rqOMh3WEYuHpXRjdi2fb_Aml-fYDqX3-tHyWzKZ9kQcU6lVsSbKX2eOko48rC3ZbWunA2O5HIu-5MKScG5_bmNPF42BzImWw_oiB-u6AmoKDaF_9PB1XPm9We7MA2qCi3zRLBBFqjsi1fnszxuFIRv5KywphXI_XvqbLsCVrCClAx7UQZkjGTjFA4Vq31Sn0PY_ZrKT0jXMMenV2QG-5ixgJpI-k1hK54V2NjhyzfqNk7eMxrXySt8BLgMeO6gYnNr8TOVuoaKVF5DKP05cRpPNCqfJGvQ-73jlnk6nW6_6jDUDb260_Aim_FZ67iNPTAEqFLafTwmZYyKRQqhi-nCBIUbcLr1B6RKykxujcxGrADtMNY-iD6qiEr5xnQ6aphcqUVkf-aXLyDY_J3P_EAou_DjRs6YD8HkiMxWAN2tR9s2CjdplXuPaqYwAQvAfMdq3NF0xWJZl6Y15Te5gXhhmwF2WiurJZLoT8OGZUnk_S5NpdFJKJaaX9gNyP7e17wTWZGMJYLAK2VX3CKEHusgGZCeslCZPqGQ0g8hX6i5IuXV20nkQRW3tFsXbuhsYaTiSOw_gE1uW4d1D-afJKybDWCukghjnNVI6U3poWVg37k6h7sWo-xR8dCxr_rThWUTY2vxFoo5ey2cziyzjPo1ziGqSB36fDdp5uzFXFog0CX-IUcwC2bxMNNIrIhADC-7L3v5d8bPGdxwK67C8O9jvOg3NuAppMcbgzE_qGscDPSSqh0W1rY5Njg_URfrNlifcb4QkLUwE1uE-kUj39YuK9PZi4vYr9QoZ_Ua8H_9BN43JWRGtb8OveGmGKSPrXiY0xbDHkSHdX-0JKOxZXvtleknUK0Ix-dFpsGiHENkHeEyQbnkSMZXpWj-les9AwVn6pNW6OqHcic4sUUNil1fGLJ0bizdxjKMiWw_umYfGQL9k=",
+     "supplier": "nuitee",
+     "supplierId": 2,
+     "rates": [
+      {
+       "rateId": "I42FUVCPJZBFQR2VGNCESTSSLJDVUVCILFGUURCHJFMUIRKOKJJEOSK2IRATOQSTI5AVURCNJVFFGR2JGJEFSWSMJ5GDKS2WI43UGSSKLI3EKU2UKNJVAUK2IVBU2Q2EKBITERCLJVJFUUCSKVLECWRSKZFEENSEINHFUWSHKEZVIS2NIJMEORKZKRHU2USYJJDEYVSJGVBEIR2FGNKECTKKLJDVSWKEKFHEUUKFJUZUITKPJJHEORJTKRAU2SS2I5MVSRCRJZFFCUCSJJCU2VCUGRDUSWKEIVHFEUSHJFMVIRKNJJIUOQKZJBMU2TBUJNEVSVCDJZFFCUCRGJCEOTSCKVDVCM2EINETEU2KGRJFMRKSKNHUKTK2IRAU2USXIZKVSVCFJRFFER2JKFCEGTKCGJDUCWKDI56DIMZUGQ2C4NRRPQZDAMRWFUYTELJRHEQDCMB2GAYDUMBQPRJE67D4PR6FG5DVMRUW67BQFYYDA7BQFYYDA7D4GAXDAMD4GAXDAMA",
+       "occupancyNumber": 1,
+       "name": "Studio",
+       "maxOccupancy": 2,
+       "adultCount": 2,
+       "childCount": 0,
+       "childrenAges": [],
+       "boardType": "RO",
+       "boardName": "Room Only",
+       "remarks": "",
+       "priceType": "commission",
+       "commission": [
+        {
+         "amount": 0,
+         "currency": "INR"
+        }
+       ],
+       "retailRate": {
+        "total": [
+         {
+          "amount": 43444.61,
+          "currency": "INR"
+         }
+        ],
+        "suggestedSellingPrice": [
+         {
+          "amount": 49961.3,
+          "currency": "INR",
+          "source": ""
+         }
+        ],
+        "initialPrice": [
+         {
+          "amount": 43444.61,
+          "currency": "INR"
+         }
+        ],
+        "taxesAndFees": [
+         {
+          "included": true,
+          "description": "Graduated tax (Pay to property)",
+          "amount": 8296.32,
+          "currency": "INR"
+         }
+        ]
+       },
+       "cancellationPolicies": {
+        "cancelPolicyInfos": [
+         {
+          "cancelTime": "2026-12-12 10:00:00",
+          "amount": 43444.61,
+          "currency": "INR",
+          "type": "amount",
+          "timezone": "GMT"
+         },
+         {
+          "cancelTime": "2026-12-19 10:00:00",
+          "amount": 43444.61,
+          "currency": "INR",
+          "type": "amount",
+          "timezone": "GMT"
+         }
+        ],
+        "hotelRemarks": [],
+        "refundableTag": "RFN"
+       },
+       "paymentTypes": [
+        "NUITEE_PAY"
+       ],
+       "providerCommission": {
+        "amount": 0,
+        "currency": ""
+       },
+       "perks": [],
+       "promotions": null
+      }
+     ],
+     "offerRetailRate": {
+      "amount": 43444.61,
+      "currency": "INR"
+     },
+     "suggestedSellingPrice": {
+      "amount": 49961.3,
+      "currency": "INR",
+      "source": ""
+     },
+     "offerInitialPrice": {
+      "amount": 43444.61,
+      "currency": "INR"
+     },
+     "priceType": "commission",
+     "rateType": "package",
+     "paymentTypes": [
+      "NUITEE_PAY"
+     ],
+     "paymentSchedule": "now"
+    }
+   ],
+   "et": 10800
+  },
+  {
+   "hotelId": "lp85b47",
+   "roomTypes": [
+    {
+     "roomTypeId": "GY3DSLJVGQ3TMNJVPRJEMTT4GIYDENRRGIYTSMJQGAYHYML4KIYTCNJQPQ2TCNBVHE4TK",
+     "offerId": "AwJ2MQAAAABq-wp4dESsCMOSr4Kv1pVRrsHb41r_Y9IvZ0Fuee38GiR65EdCbpe6FCPYTucalKAzflrtrqgcmE29DnNGzHWKFzarjEV3D4nqQDqyX_jkuM2yW-W1-WJGwHp9pqjwh_T17jFpmsK2cHQcThW-NP9tox8qIFxmH1yP6uaWnepu_-pZdpfLVJJsGkT1hPAmz7u6yPTIbXc1JbAFAo0YV9m1_hxhJJjoFIo8PHwCWdP7BfJbLDjWEB_bOWnJR6k_QGYu4o09yc8ZY34nZl6_S_ls5YrRGYBQOZj4nTQ-F9u6_g1zuqGP-N8xBERUteA2Cs6kCl6D8b5pAZnqITfaDWNM6-ZS5-eHvmL0_8T0gIkk07BM09Y6nQbXej5Hr1RewTK8bklYra_cZ2-LY0BL2ENEUcixWrLEWI4cR-Q4bnzA0u2clPDtHe1s-AsfhD602ZBL0qZ9-s8nIUfmbqVmz7_tC3zWypKXKNj6KI1dkfekewBzNItjVrmo2yIKEU0PHSJCOCc7KkWU3O73qN-tVvQ5tm1BpY9CLz0XPHh-ZQEaJU3qq581tkaxE0N3_E-aJtYbFgrL9mE_SL1aVQqbOlzhiQ9IS9d9qgwQ9kEaxMQdjpv5Y9NP1WX9B6ZHzw5ZYBItvYNrr9os3RgHiGMbpzXbNe-BvwY64xzQozoDQy8CEwxULfLEO6NunoKYn1JzW2e5jQ91YVDiovu7vIcYMa-IkEItXDxP0ZrE2GokVqWu3Nus5mVwdgxzwpdodym-Zelc01ftIKdDXompP_VTPihlbeeYrfvO3AzzECjnFwSNzwMpShV1qlhV817d8m1KpGiYeQaXJIOdhMqUjlBPusIQP2TKblXaRY0IT7o22LCWofDva6iBK7mj6kMR_8L9q3j50jcYCRAAk_legiyBwuMfX2NkssOZ526PR2tQ6mvxJBj8m2FQcktrSzDNYiuY-kB_uonqXlrCck858C1JT9N2IdYG-ubozTDqlhL53pQuhmS2bpcEWi2MO0oHutq44-zY-QDOLIgPPKy8On6D1SD8bs8NkVfUsP5E_FeiEA_r_rYHqwG04p0wIod6iUFUgM_JBveZE63CgSNYrTeekrV0QqYuNApCBPJFiy0usXdwwMevEqIpS4-m7lCi8ITW22K3B6WRIxbcmzBvVKKkaqGJbJiBfNNl33SKbIA6TE90zR39zolo9srxFFAiIxJ4MxvQeDiqFqAHkF_y7Gaf_qabxfDNCMZcY1-hlnjwlDB1SnTCvOsHJYpm5bjJGIY_fmao2UzCBUaNX6t1GaSYYDcvOt3JFPtL3vrBTwnTOXMM7KDLDtt02bEKym65Wlvm_mXbQZZiNcyJFl8lNg7vwTUsrAnJ5k4MZgadsAgYZg==",
+     "supplier": "nuitee",
+     "supplierId": 2,
+     "rates": [
+      {
+       "rateId": "I42DGVCNJ5FFOTKVGNKESTSSKZDTIWSEIVGUEV2HGQZVIRKOKJLEOWJSKRGVUSSTJVGVURCBJZJFQRZUGJKE2TSKLBDU2M2UJFGVEUKHGRNEITK2KJLU2WJTI5EU2VCEI5EVSRCHJVJFGR2BGNKESTS2LBDVSNCUJVNEUU2NJVNEIQKOKJJUOWKZKRGVSWSXI5GTGR2NJZKEMRZUGRMFSTKKIRDUSWKEIVHFEUSHJFNEIQJXIJJUOQK2IRGU2SSTI5ETESCZLJGE6TBVJNLEON2DJJFFUNSFKNKFGU2QKFNEKQ2NINCFAUJSIRFU2US2KBJFKVSBLIZFMSSCGZCEGTS2LJDVCM2UJNGUEWCHIVMVIT2NKJMEURSMKZETKQSEI5KTERCPJZJFMR2VKJKE2TSSLJDFKMSUJFHFUV2HKUZFQWKVKNDUUWRWIRCU2QSTI5MVSVCFJVFFUR2FLFCECTKEGRDUMNSGIVGUUUSHKVMUQWKOJJJEOUJSKRJU6SSWIVHEURJWJEZFGSK2JBBUOTKSKFDUSM2DGJGUUU2GKVMVIU2JIJJEOQJVIRAU2QSEPQ2TCNBVHEXDSNL4GIYDENRNGEZC2MRQEAYTAORQGA5DAMD4KJHXY7D4PRLWS3TUMVZCAR3SMVSW4LBAI52WK43UEBZG633NFQQDEICUO5UW4LBAIJQWYY3PNZ4XYMBOGAYHYMBOGAYHY7BQFYYDA7BQFYYDA",
+       "occupancyNumber": 1,
+       "name": "Winter Green, Guest room, 2 Twin, Balcony",
+       "maxOccupancy": 2,
+       "adultCount": 2,
+       "childCount": 0,
+       "childrenAges": [],
+       "boardType": "RO",
+       "boardName": "Room Only",
+       "remarks": "",
+       "priceType": "commission",
+       "commission": [
+        {
+         "amount": 0,
+         "currency": "INR"
+        }
+       ],
+       "retailRate": {
+        "total": [
+         {
+          "amount": 51459.95,
+          "currency": "INR"
+         }
+        ],
+        "suggestedSellingPrice": [
+         {
+          "amount": 59178.94,
+          "currency": "INR",
+          "source": ""
+         }
+        ],
+        "initialPrice": [
+         {
+          "amount": 51459.95,
+          "currency": "INR"
+         }
+        ],
+        "taxesAndFees": [
+         {
+          "included": true,
+          "description": "Graduated tax (Pay to property)",
+          "amount": 7848.28,
+          "currency": "INR"
+         }
+        ]
+       },
+       "cancellationPolicies": {
+        "cancelPolicyInfos": [
+         {
+          "cancelTime": "2026-12-19 10:00:00",
+          "amount": 12350.5,
+          "currency": "INR",
+          "type": "amount",
+          "timezone": "GMT"
+         },
+         {
+          "cancelTime": "2026-12-20 10:00:00",
+          "amount": 51459.95,
+          "currency": "INR",
+          "type": "amount",
+          "timezone": "GMT"
+         }
+        ],
+        "hotelRemarks": [],
+        "refundableTag": "RFN"
+       },
+       "paymentTypes": [
+        "NUITEE_PAY"
+       ],
+       "providerCommission": {
+        "amount": 0,
+        "currency": ""
+       },
+       "perks": [],
+       "promotions": null
+      }
+     ],
+     "offerRetailRate": {
+      "amount": 51459.95,
+      "currency": "INR"
+     },
+     "suggestedSellingPrice": {
+      "amount": 59178.94,
+      "currency": "INR",
+      "source": ""
+     },
+     "offerInitialPrice": {
+      "amount": 51459.95,
+      "currency": "INR"
+     },
+     "priceType": "commission",
+     "rateType": "package",
+     "paymentTypes": [
+      "NUITEE_PAY"
+     ],
+     "paymentSchedule": "now"
+    }
+   ],
+   "et": 10800
+  },
+  {
+   "hotelId": "lp656db689",
+   "roomTypes": [
+    {
+     "roomTypeId": "GY3DSLJRG4YDCNRYHA4TMOL4JZJEMTT4GIYDENRRGEYTGMJQGAYHYML4KIYTCNJQPQ2DANRZG44TAMA",
+     "offerId": "AwJ2MQAAAABq-wp4OmAF_w40ES6GChc-SH_rvf82fvUyC1mEN4UctdcW0vMVcNxQFN3NlfpyQVI9DdA48tr4TA-UpIemjXnsz6yzNJLNGPFC8EJz8ym29p6M-BWAEQ2drjbbU8TesKuz-FZnMHCFdWqyqw2sp24Su-ykMJBAF_xh6Jnd0M01tNcBygYk8yD2tFeXQvK6zVrN8S8IiNiWBR0_Hx33sgsQP2s_PapDiXf6ylBwbKzDT8XEzCd3etZLTdLrRyX3oa1RbSqUiXIr5JpgOq-KxOfc0SRC557xyZcU3UGeNziHdDHSYtZcFk4Ljzm3mjrZAQdavJDC-Zwk3uRF6mR9n7YngDaAy5ZBQzS0J6fY8TiGuSsQrx1UDBXm-oZbNp8gG96K_sm32dA_jxySMNro_xxEuxSV2R3HqaRkaMUPeG2jgjSQ-XII2CGabLOS7TsfbmR1Io9uOKKjQvc8LREgNljBlpoa2LkraSWuGI0A4BfGEJnhMNBTD2Ho41x1ro8Z6uD_IC2_bnTuI6e5hRPMLNF-voataf3vDq-f90U7SXz3xjnl35RFJ2X5eemyE5zwfOSQ95_Z2LVjKkhE5enLzpgd-LoYuZGZr0lrFF3yXoR9ZjMSedRs8JFTwlE6v4FFgZ0zMbBrCFlwY2ID91J1672PxIms-QOpucwcKk3ITn1AanrT1GbBl1RBgWh1wfCMn3pQY8bcIlOl219XYTXHKLs3ETbaeXYJoP33E2A2at2hiPNFUmtqeDNTArH_tdVF57DIyUBb5kpy6H_ICOpyTY0eDSAv0JgICKoD3lWYspVeoFz06C94P_gPthvRESHTHvZ66mW45o3PVZIzXvU2WftZYavmA-c9SJsOdjsaiVyxOaVACup85PBQDZzxWg-NICIgO4gkNbXUXk996svO19nMgPSNBkwXxOUX5qpVhptLWfPblCcTzOK86aMbNrenkV2oJgYkefQBy5mmdq4w6Rw1E8MzDqdzpmqXuZUH9Z6pPR9aUvh42RZEbQkbQ3ENNX0LjG5y7YqTJCqwiZ9HtTYYOnRzdpcPmM5Ty7qdYNZGX-CPpJqp9JfaST__EUANL5385YUzMjmc8E6CsAvlj2BvXrEUCaeofcCIoavTQPwxp29etlN3",
+     "supplier": "nuitee",
+     "supplierId": 2,
+     "rates": [
+      {
+       "rateId": "I42DGRCNJ5FFOTKNGNDUOTSSKJDUSWKEJVHEUWCHKEZUIS2OLJJUOWSTKRGU2SSTI5AVUVCLJVJFCR2ZLJCE2TSKK5DVCM2UIVHFIR2HLJKEITK2IQ2EORKSKRCU2QSTI5MVSVCFJVJFCUCRLJCECTKSK5DUKWSEIVHEINCNKZMEMNSWJNKFAUSFKU2DOQ2KJJNEUSCZJVJUER2CIJMFSTSCKZDUSNCYLEZEWUKNGVFVKUJXIJJEONBUKREU4WSWI5ATGVCDJVFFQR2JGNKVGVRSKVHVCUSUINHFUUKHIUZUIUKPIJNEOWJUKNDU4USXJBCVOVCDJZNFCR2FGNCFCT2CLJDVSNCYLFKFGU2JLJEEQWKNKJIUOSJTIRBU2SSSI5GVSVCBJVBFCUCRLFMFSVKSKJDUKMSUIE3UEVKHIEZUIU2OLJNEOQKZINDVCU2DIVHEQRSFKJJU6RKNLJCECTKSK5DFKWKUINGEUUSHJVIUIQ2NIIZEOQKZINDXYNBQGY4TOOJOGAYHY7CCJF6HY7D4KZUWY3DBEBCXIZLSNZQSANJAIJSWI4TPN5WXYMBOGAYHYMBOGAYHY7BQFYYDA7BQFYYDA",
+       "occupancyNumber": 1,
+       "name": "Villa Eterna 5 Bedroom",
+       "maxOccupancy": 2,
+       "adultCount": 2,
+       "childCount": 0,
+       "childrenAges": [],
+       "boardType": "BI",
+       "boardName": "Breakfast Included",
+       "remarks": "",
+       "priceType": "commission",
+       "commission": [
+        {
+         "amount": 0,
+         "currency": "INR"
+        }
+       ],
+       "retailRate": {
+        "total": [
+         {
+          "amount": 406979,
+          "currency": "INR"
+         }
+        ],
+        "suggestedSellingPrice": [
+         {
+          "amount": 468025.85,
+          "currency": "INR",
+          "source": ""
+         }
+        ],
+        "initialPrice": [
+         {
+          "amount": 406979,
+          "currency": "INR"
+         }
+        ],
+        "taxesAndFees": [
+         {
+          "included": true,
+          "description": "Graduated tax (Pay to property)",
+          "amount": 62083.8,
+          "currency": "INR"
+         }
+        ]
+       },
+       "cancellationPolicies": {
+        "cancelPolicyInfos": [],
+        "hotelRemarks": [],
+        "refundableTag": "NRFN"
+       },
+       "paymentTypes": [
+        "NUITEE_PAY"
+       ],
+       "providerCommission": {
+        "amount": 0,
+        "currency": ""
+       },
+       "perks": [],
+       "promotions": null
+      }
+     ],
+     "offerRetailRate": {
+      "amount": 406979,
+      "currency": "INR"
+     },
+     "suggestedSellingPrice": {
+      "amount": 468025.85,
+      "currency": "INR",
+      "source": ""
+     },
+     "offerInitialPrice": {
+      "amount": 406979,
+      "currency": "INR"
+     },
+     "priceType": "commission",
+     "rateType": "package",
+     "paymentTypes": [
+      "NUITEE_PAY"
+     ],
+     "paymentSchedule": "now"
+    }
+   ],
+   "et": 10800
+  },
+  {
+   "hotelId": "lp658344e9",
+   "roomTypes": [
+    {
+     "roomTypeId": "GY3DSLJRG4YDGMJQGE3DOM34KJDE47BSGAZDMMJSGE4DCMBQGB6DC7CSGEYTKMD4GEZDQMJSGI2Q",
+     "offerId": "AwJ2MQAAAABq-wp43aEc_BiierocSeN8I47O02LOrReXDyEOQjAZ1j7EaDFqd2lJm8lUQzhs8Lorf7KAYPIlrJ3d6tMDPh0y47v7SR0QF8tg6FsVZhGD49-MDslowVhxIKUP8Sj5Te7kRWJ6dmlIA9XiJH8jlg1i4JnDydLeCjS0tDGkQoOigJQqU-kRCM_rbiUq9nxANdTn2USTpSDa2oLA6tMdD6FLyAjE8nnEazoZwDt4-SshRmYLZi9nvtJRfRNGMYxK95gbSd6iXmlVcPE3R4BllQkjwg2r-y7gMlcIzy61BWG6XpRO1DsscMBC8xTLVZFTQ_OOpjOP6GuHYkqcClvN2AxTEJ81QyQwRAbgD8VTOwdsGMeyV3EOzxd9KewtdC5F1qGuIPtE2R-62EqJenibW2cm0htq_Z65R2BVlSiIg3L8Y89pXNJmtJOjRGJpE_hW9EQN4eBtbPooP7bPhXmm032AZ2YMsvcl3Tz49lZ7rlPr7gA8KKsRy-7MK4ZhZCICaia2XKPyt00sgYajVTytb_ziRTotB3uP8km_ccPFLEhL3yGY4JR8rLr7IUHYYAxNL3R7T6zjmOpKBI8r-ecim1O3ZCwaNecqV9qpfoLhLNhhoTdfyixbOZX0kmqmvTdfi7F8PHVUOyua9aWNaldrmCVC0rXFQgsHePUSZ8Jh2wG4B1bh2bLJ9UhynPkK_k-Wf-WU5PGrdcjXfqzGg99KxAzDiRib2HjfD1uwTG7IevUgNPjagBeh8F699o6F1FgiCkQUH2tRhigtGkjojjcHX91LePX_eo6hjM5FkEggXCykE6jJlM_Ek03zLm_Qsd8RA_MW-2s-BGoBfUP4El-jyip79ZZYVn7BMb6N5gnc8KzFfbPSTraK5820GHek6s6W20kshfp8t6c18iMVDUCyls8-BAsbbPA1OZfS618freU3ZMTBu_7UfY2CPLj-wJL8MB-Ri21Uulj301QXQnkDTYzAOkIep1_i7oaZQU0r3m76tuaFvaIMZt6qwLgej0ZGnylJbjV_opvpYiLgjFogDaEHKaJp_GE7Dfl4xzrmY-BFeHtcMU8-x_Iy2MP9ZMBPjJUmU9aDq7iLFf_0AsyIAFV2dHL5YYYrxUMtYW6RJGlYiWQq41BnyNPd5l0kzl54nmGGpzrSI_IH7WHBGDqOU8v3ZIIAkQWTeGgagBLOwb-wnTrPfGEAv8Vy55APFRwTTg-sfuP1yD8orAs-ITVKkpyPil-5rygRD9e2xj-wEN974s90bk4UEDNAjbAqj1MkV_ZvDlOaENN4i1sgAs_gMV6WBI8PBRNYQ6Os7ATVOWBQcNBm2LuNalW7Kyt5qKMaBF6U",
+     "supplier": "nuitee",
+     "supplierId": 2,
+     "rates": [
+      {
+       "rateId": "I42FUVCPJZBFQR2VGNCESTSSLJDVUVCEIVGUEV2HIUZVIQKOKJJEONC2IRHU4QSXJVITGRCLJZKEMRZUGJCEKTKCLBDTIM2EKNHFUVKHLE2EIRKNIJLUOSJTIRBU4VCEI5MVUVCNLJJFOTKVGNKFGN2CKJCU2WSEIFGVEV2HIVNEIRKNIQ2EOSKZIRCU4USSI5EVURCJG5CEMTS2KBLEWVJTGRFEMSCILFJUWT2LJI3EIRKRJJIUSTRWIREU4SSTJBDDMR2TKVCEQS2WIVEFSTKKLBEEKMSEJ5HEUUKHGRMVIQ2OLJJUONKFKZHVMRCVIVGVSVCPJVBFIR2FLFCEGTSSLBDU2USUJVHFEWSGKVMVIT2NIJKEORKZIRBU4USYI5HDMRSFKJJU6UCRLJCECTKSK5DUKWSEINHUEUSHIFMUIQJXIJJFAUSKIRBU2SSWI5BDMRCDJVJFSR2FLJCEKTSKIRFUUSCTI5KVGR2KLFJFIRKNIJJUOWKXKRBU2USOI5CTIQ2BJVFFCSCJLFCECSKZPQYTEOBRGIXDENL4GIYDENRNGEZC2MJZEAYTAORQGA5DAMD4KJHXY7D4PRJXI5LENFXSAQLQMFZHI3LFNZ2CA53JORUCAQTBNRRW63TZPQYC4MBQPQYC4MBQPR6DALRQGB6DALRQGA",
+       "occupancyNumber": 1,
+       "name": "Studio Apartment with Balcony",
+       "maxOccupancy": 2,
+       "adultCount": 2,
+       "childCount": 0,
+       "childrenAges": [],
+       "boardType": "RO",
+       "boardName": "Room Only",
+       "remarks": "",
+       "priceType": "commission",
+       "commission": [
+        {
+         "amount": 0,
+         "currency": "INR"
+        }
+       ],
+       "retailRate": {
+        "total": [
+         {
+          "amount": 12812.25,
+          "currency": "INR"
+         }
+        ],
+        "suggestedSellingPrice": [
+         {
+          "amount": 14734.09,
+          "currency": "INR",
+          "source": ""
+         }
+        ],
+        "initialPrice": [
+         {
+          "amount": 12812.25,
+          "currency": "INR"
+         }
+        ],
+        "taxesAndFees": [
+         {
+          "included": true,
+          "description": "Graduated tax (Pay to property)",
+          "amount": 721.49,
+          "currency": "INR"
+         }
+        ]
+       },
+       "cancellationPolicies": {
+        "cancelPolicyInfos": [
+         {
+          "cancelTime": "2026-12-18 10:00:00",
+          "amount": 12812.25,
+          "currency": "INR",
+          "type": "amount",
+          "timezone": "GMT"
+         },
+         {
+          "cancelTime": "2026-12-19 10:00:00",
+          "amount": 12812.25,
+          "currency": "INR",
+          "type": "amount",
+          "timezone": "GMT"
+         }
+        ],
+        "hotelRemarks": [],
+        "refundableTag": "RFN"
+       },
+       "paymentTypes": [
+        "NUITEE_PAY"
+       ],
+       "providerCommission": {
+        "amount": 0,
+        "currency": ""
+       },
+       "perks": [],
+       "promotions": null
+      }
+     ],
+     "offerRetailRate": {
+      "amount": 12812.25,
+      "currency": "INR"
+     },
+     "suggestedSellingPrice": {
+      "amount": 14734.09,
+      "currency": "INR",
+      "source": ""
+     },
+     "offerInitialPrice": {
+      "amount": 12812.25,
+      "currency": "INR"
+     },
+     "priceType": "commission",
+     "rateType": "package",
+     "paymentTypes": [
+      "NUITEE_PAY"
+     ],
+     "paymentSchedule": "now"
+    }
+   ],
+   "et": 10800
+  },
+  {
+   "hotelId": "lp6579bf70",
+   "roomTypes": [
+    {
+     "roomTypeId": "GY3DSLJRG4YDENBXG43DQMD4JZJEMTT4GIYDENRRGEYTGMJQGAYHYML4KIYTCNJQPQZTCMJUHAZDCMQ",
+     "offerId": "AwJ2MQAAAABq-wp4SHJmkcIH49rpVfm8GjMtTVY79dwO2A0ZwRATF2gEZMdOZJcSpdJhLq_vcu8SUnq9HGOnX8dCB--i_Pod7UHsYfIQgnpUxswIxd9EIUdblDa02skpcVLvbdnFDwuBnxQew6zdkuBQddKAO4oqGTvTOXyuyidzQ_kUoc4w_n2QYPBKu7_a2j3lLHv-ywwuFYJuZe5CFCdauAXf4dL93aoLfw7z21ywIJJ-Ap0vq3ieLX7oMxSRqYHwlyrUrzZSzRWLPcGyYqZUuyD6TEGe8Tb8v65nR-3l2ziGOrVzGoPlntZIEZzRIGuDRAeo4StwHSEGZdppB_czU-O9U0K0Ac7g94SoXm5RO8a-m5NlW8OlIG4eU6lymgBggpRAL03oQyflIxiyBmqgjQ3qj9Ff7OQGb07gGa6aseIP0pjR9-PnSsWpsm-FLT2uvHTnfQMTfMbmLGkqedCqJNFJeE-7SX40mAKNf87sAF3xhPMbgtIDxKNDzCezKrmHnOM99-YfxrflyDkbc6RdwutSRTPrPVfic0JbquzFaW1I2DSuHs0vJJ9QSL6kM3fNCdGBRg-Ll-jtaEeZ6mUXOYISTD4--Q_0o4ZHqB0-murhetvlYA1-11nQJlVrKSoMylyUjoPWWKYY3oYrIzX_wuR6cvaYE2_AJcPdq8WO1PGhe_ktOGNHjQFWa_k9n_aqUA6nVTRXjReLhxtpfNWVaehGaIbxWwAnnkXtHfe-ZLq2T1SztQ2er7kuSZUmAlCD54DLTnqph3_odEihl1FXr1mKXgUgXdYBRQRfDnCnRqMigyKbU1cOdSF0748XxmZ6njGdpTPS0YKoc6hrHABP2I5uXk_IuDjmVJu4UDnP7xmJ34Kg9Qu3bEoxKELWP15_W_CDD83opvKeYJNrHg_cPQ3F6xlEGSF-TCts93FJMrPLkjRNP7k-OO98jWPtwv7ukpGcs-a2Fyag5mtapcyzPBVQ5wFCYCMITMeo0c8B2h49OroaTg6pPtiYL7mKfKZvDwWe7ZTqJV0EYLofs57xn6C4Ksi-UdABA0tLdcUWBDE4Hk0w0_3khhtOptsDEAokrhW8COy02PKHfXbuOecS1Iu0pdzEsWnbU0A-VAvdEjEihRYBBg8AOacIAnw39wxvWDP-vc-g3oJaEQQ8uSjE-NcMDIRYWU3io7AjyAFfYaftA4CMUQw2h1mhsvAvcAYfMuyEWTcqty0MfA==",
+     "supplier": "nuitee",
+     "supplierId": 2,
+     "rates": [
+      {
+       "rateId": "I5GVUVCFJVBFOR2JGNCEWTSSKVDTIWSEJVNFEV2NLEZUOSKNKJIUONBTIRGU6SSXJVGTGR2HJZJFER2JLFCE6TKCLBDUSM2EKNHFUV2HLFMVIT2OIJLUOVK2IRAU4WSRI5NFIRCNLJJFOTKNLJCECTKSK5DUSWKEJVHFUV2HIUZVIRKOKJKUOWJSKRGVUTBUI5CVEVCFJVBFGR2ZLFKEKTKSKFIFCWSEIFGVEV2HIVNEIRKOIQ2E2VSYIY3FMS2UKBJEKVJUG5BUUSS2JJEFSTKTIJDUEQSYLFHEEVSHJE2FQWJSJNIU2NKLKVITOQSSI42DIVCJJZNFMR2BGNKEGTKKLBDUSM2VKNLDEVKPKFJFIQ2OLJIUOSJSIRHU4WSXJBAVSQ2HJZJFOSCFK5KEGTS2KFDUSMSEJ5HFUV2IIFMUQWKUKNJUSWSIJBMU2USRI5ETGRCDJVFFER2NLFKECTKCKFIFCWKYLFKVEUSHIUZFIQJXIJKEORKZKREU6QSTI5CVUQ2HKFJUGRKOJBDEKUSTJ5CU2WSEIFGVEV2GKVMVIQ2MJJJEOTKRIRBU2QRSI5AVSQ2HPQZTCMJUHAZC4MJSPR6EESL4PR6HYMZAIJSWI4TPN5WSAVTJNRWGCICQOJUXMYLUMUQFA33PNQQCMICHMFZGIZLOPQYC4MBQPQYC4MBQPR6DALRQGB6DALRQGA",
+       "occupancyNumber": 1,
+       "name": "3 Bedroom Villa Private Pool & Garden",
+       "maxOccupancy": 2,
+       "adultCount": 2,
+       "childCount": 0,
+       "childrenAges": [],
+       "boardType": "BI",
+       "boardName": "Breakfast Included",
+       "remarks": "",
+       "priceType": "commission",
+       "commission": [
+        {
+         "amount": 0,
+         "currency": "INR"
+        }
+       ],
+       "retailRate": {
+        "total": [
+         {
+          "amount": 311482.12,
+          "currency": "INR"
+         }
+        ],
+        "suggestedSellingPrice": [
+         {
+          "amount": 358204.44,
+          "currency": "INR",
+          "source": ""
+         }
+        ],
+        "initialPrice": [
+         {
+          "amount": 311482.12,
+          "currency": "INR"
+         }
+        ],
+        "taxesAndFees": [
+         {
+          "included": true,
+          "description": "Graduated tax (Pay to property)",
+          "amount": 55025.28,
+          "currency": "INR"
+         }
+        ]
+       },
+       "cancellationPolicies": {
+        "cancelPolicyInfos": [],
+        "hotelRemarks": [],
+        "refundableTag": "NRFN"
+       },
+       "paymentTypes": [
+        "NUITEE_PAY"
+       ],
+       "providerCommission": {
+        "amount": 0,
+        "currency": ""
+       },
+       "perks": [],
+       "promotions": null
+      }
+     ],
+     "offerRetailRate": {
+      "amount": 311482.12,
+      "currency": "INR"
+     },
+     "suggestedSellingPrice": {
+      "amount": 358204.44,
+      "currency": "INR",
+      "source": ""
+     },
+     "offerInitialPrice": {
+      "amount": 311482.12,
+      "currency": "INR"
+     },
+     "priceType": "commission",
+     "rateType": "package",
+     "paymentTypes": [
+      "NUITEE_PAY"
+     ],
+     "paymentSchedule": "now"
+    }
+   ],
+   "et": 10800
+  },
+  {
+   "hotelId": "lp657bb9cc",
+   "roomTypes": [
+    {
+     "roomTypeId": "GY3DSLJRG4YDENRQG4ZTAOD4KJDE47BSGAZDMMJSGE4DCMBQGB6DC7CSGEYTKMD4G4YTMNBYGM",
+     "offerId": "AwJ2MQAAAABq-wp4luMe55dD1fPCFhr825N5_V6YNxm0kXXxNIW9aFjbwri3H2PKVSFujZ5gomeEog4YJTMsdwU3T51PpJILk4onEJdahSTZFkJwnDgwgu8BQ2qzej9cE12p5Wy2lhqlryqWVcmy8FvmB8sXNvD8caagCF_GiEDyH7l2Ur4jI_G_D_he5BVQfCaIbRSkq64stJCsJmDfKN1COGva-riBFIu4tsT3MctUxQPiVUwyg-AwLJkjcohsut6LuL5NWvAgiG-4dnGp-g0LrGCcEho5PdadRQI3y-40QdWXCeNLA9dS7RyJ4n9DjFUSg4cPUn2YR-BpYXN7vErKAbq5NSkik0A1TZhZyO5ROsCvdSe8Z53LBfqjSbO0VqMFjDfaTLzYwVWrpF5g3EmBAVb5w9J7gxkyRoML5A0D8VWGylE6_J_qHpHpxSzgRY4nPaaUNTLZW2hCujwkyxDILqt2FD1rALFjsBMzBrly4bHN5kr5E9Zd55MPx-q7Dpt_L9Y2DanFdPLhFc-6E_-C5tySRtiJdwpIDtVStX24Uc0Pk4T_zB_U9q5Ro5O9Bj_lOrMWQ84G1ZkBU3I1zwJviCFLqtpQzzLt-s_ZjSHKGwXzaP50Tf2mQEQ_159ehMG_0jt_RN9Ca0KCyRZOUvE7ycfBpLhpWqvpWIpLbOzj14ilmSzkLRrdw3tbYfG8Si2uk_PHZJt5l_H08lbhAmY6vLIB2Y9gQdFK29KHev-Lz7ZaAni_C_5tgF1hytraEgMHeJEtTvKDEnWMp6VjLD4etUjG273ambz68SRk_JnEdsDXLVvXo9JN5USh9I4JcyT_jbD_HPOWN6VZl_zqpEMQLcAih4_eXP3r3thH6JuhgmrhX_UYGUPUvaFj2MkfjGTQXQ-aVJD14VZcXtp9F_5WQgmzXBJI83OBScrBPbSKNLiBEYsbWkdJA5V-hnq8mB4102iyCRzlq0KQDKf5jcomh4NXq0pz4GbsIIm2UKCbjY32sn358oaeY1XHLM5xj4SzjQJ3Rzfs0m7uS-7AXQbEWYYztLuRv3SOVcInDPxr5HADr64TDBcDkKnl24FS8eJRbBxFvaWJkYHCdubTaDoSc0_3oZx47ZTfzLmA9MhWqxKd7_g9DpMA89jmz4XtQVMEPoSj_8W-8RPGOV9PZ5HAmm9axDIaGTtaApAMS-0nl0ImT7x2QLls3hmTUhfNv6Pfm2U1WUzLWFlwaYDPGKL6jvMJwmp3E-DlVLCRQC8xbzVP6SLMk4KsYZ781W9BGsk1oYYF1BgX",
+     "supplier": "nuitee",
+     "supplierId": 2,
+     "rates": [
+      {
+       "rateId": "I5MVURCPJZFFOR2RGNCE6TSSKZDTIMSEIVGUEV2HKEZUOTKOLJLEOWK2IRGVSWSXI5KVURCBJZNFGR22KRCE2WSSK5GVENSEINEVUU2HIFNEITKNJJJUOSKZJBMU2USRI5ETGRCDJVJFGR2SGZDUWM2TG5FVMSSYLFJUWT2QKJCVKNCVKQ2EOSSBKRAVCMZUI5ITEVCFJ5GDITSGJFDU6VSLJFIFCWKUJ5HUUVKHGQZFIQKOLJJEORJTKRCU4MSKJM2UWSCJJFNFERZULFCEKTSSKFDTIWSUIFHUERCHLEZUIU2MJJJEONCZIRCU4USRI42FUVCBJ5CDIS2KIRCTIN2CKNDUCWSEJVGUUU2HIU2EIQ2NIJIUOQRWIRBTOQ2TI5CVSVCLJVCDIRZULFKE2TSCLFDU2USWIVKFURCLJJCEKNCJLJJUOQK2IRGUYSSSI5EVOVCDJ5BECR2FLFCFKTKCKFCU27BXGE3DILRYGN6DEMBSGYWTCMRNGE4SAMJQHIYDAORQGB6FET34PR6HYQTVMRTWK5BAIRXXKYTMMUQFE33PNV6DALRQGB6DALRQGB6HYMBOGAYHYMBOGAYA",
+       "occupancyNumber": 1,
+       "name": "Budget Double Room",
+       "maxOccupancy": 2,
+       "adultCount": 2,
+       "childCount": 0,
+       "childrenAges": [],
+       "boardType": "RO",
+       "boardName": "Room Only",
+       "remarks": "",
+       "priceType": "commission",
+       "commission": [
+        {
+         "amount": 0,
+         "currency": "INR"
+        }
+       ],
+       "retailRate": {
+        "total": [
+         {
+          "amount": 7164.83,
+          "currency": "INR"
+         }
+        ],
+        "suggestedSellingPrice": [
+         {
+          "amount": 8239.55,
+          "currency": "INR",
+          "source": ""
+         }
+        ],
+        "initialPrice": [
+         {
+          "amount": 7164.83,
+          "currency": "INR"
+         }
+        ],
+        "taxesAndFees": [
+         {
+          "included": true,
+          "description": "Graduated tax (Pay to property)",
+          "amount": 375.9,
+          "currency": "INR"
+         }
+        ]
+       },
+       "cancellationPolicies": {
+        "cancelPolicyInfos": [
+         {
+          "cancelTime": "2026-12-18 10:00:00",
+          "amount": 7164.83,
+          "currency": "INR",
+          "type": "amount",
+          "timezone": "GMT"
+         },
+         {
+          "cancelTime": "2026-12-19 10:00:00",
+          "amount": 7164.83,
+          "currency": "INR",
+          "type": "amount",
+          "timezone": "GMT"
+         }
+        ],
+        "hotelRemarks": [],
+        "refundableTag": "RFN"
+       },
+       "paymentTypes": [
+        "NUITEE_PAY"
+       ],
+       "providerCommission": {
+        "amount": 0,
+        "currency": ""
+       },
+       "perks": [],
+       "promotions": null
+      }
+     ],
+     "offerRetailRate": {
+      "amount": 7164.83,
+      "currency": "INR"
+     },
+     "suggestedSellingPrice": {
+      "amount": 8239.54,
+      "currency": "INR",
+      "source": ""
+     },
+     "offerInitialPrice": {
+      "amount": 7164.83,
+      "currency": "INR"
+     },
+     "priceType": "commission",
+     "rateType": "package",
+     "paymentTypes": [
+      "NUITEE_PAY"
+     ],
+     "paymentSchedule": "now"
+    }
+   ],
+   "et": 10800
+  },
+  {
+   "hotelId": "lp656dfc19",
+   "roomTypes": [
+    {
+     "roomTypeId": "GEZDIOBNGE3TAMJXGA3DONZXPRHFERSOPQZDAMRWGEYTCNJRGI2TC7BRPRJDCMJVGB6DCOBRGIZTCNJU",
+     "offerId": "AwJ2MQAAAABq-wp4eJ0u8bByOn4CnJvhB8TJogVubEAelS47Vu-2snSTVdwcA5XE_DatmjWeKvZBkPN653b1i7KRxzS_OTcBVbtWnU0ZefkET7B7XyQYlnZ14l5Xwsq-kSJETHjTLZ2dX3UU0mDDDjqG275Eo3Zql6IXXZessAm93tYxYWdl_qUYQPRLtMQlyOSi4AdhR26LzeqKq4hk_EOOuXcqAtCyY3wTc4vu-e8L3q-kbbAy_HB8EAI4xogvTtH3lPFvfwOWMNplJejs1PYeLg957cThCNC81GVvjLOiIUtH9TeiOyoteOdFNZwUSNbbprrDxZGl18rxx1fYn6FgyECze0jJVB7Od425nigUoCdTfXdaIiPw5Y2_mOUSmmjE5ot6vEaNjB5HKuX_tuIVmkcPJ9uMiO_ennQm3OKDBMmsNKCOoO9jHKSe0URysuXvaDkaOAF7dydeBFmcyhKWj2k61edLCRn1qi7Bxt95z8Yn4NnsxbgQ3zjB5TxOqxLL4wrMUL8sY_hFOck5r_SMVrjP6zPvilonmXbtTGY_e9LNVKLq46PPCrJUsK7dh4Aj85BRJSlaAcdNkQtnSalFaqOi4u5RggkSFftkv7kwXRVAE1YbMextCLbkW6YWspji1KNvOqzXAlsgB4VH0DtHL2Sw2y5njOsMko7rR34Ou5oYvXcZn7_YSbkMNp0ADhC2LgzT0q_QhGrOjveYz3uR0-a8S37QNzOxeSSLnZjRB_CZafxdQzRAiVsWkO2xp5sy0rDp_CzazOctyKQpBoDY11nY4qtTDU9lHSjmVpX_62uQpkXdbjV8e0URxPRmaP2A4B46LnwcAYxsqbyzdW5onfcnmTMTakzkT-w4_twod3MQMq1LCtAvY3Uc_KT3tHGOmNZEdfdBwZ7VnTcrk_k9x2tRhPB-4lPKw6Vx3VGHzcNj1asO2qqq_KmVivMjAPoOLbNJF9S-DpYpDaim_XA8MW2qZYpbVn_fbVafeXPsl64yjZSV5UYyYqUXkM6Te8qOlzeKjkVT6PpqjSolgxKNw8YjBpFEGa56i06gBY6eo-pPZCI=",
+     "supplier": "nuitee",
+     "supplierId": 2,
+     "rates": [
+      {
+       "rateId": "I5GTERCFJVBFOR2JGNCFCTSUINDUSWKEJ5HFEV2IIUZUOR2OKRCEOWKZLBMU2SSEI5EVSRCFJZJFER2JLJCECN2CKNDUCWSEJVGUUU2HJEZEQWK2JRHUYNKLKZDTOQ2KJJNDMRKTKRJVGUCRLJCUGTKDIRIFCMSEJNGVEWSQKJKVMQK2GJLEUQRWIRBU4WS2I5ITGVCLJVBFQR2FLFKE6TKSLBFEMTCWJE2UERCHIUZVIQKNJJMEOQJTIRHU4WSYIVGVSVCFJZBFSRSVLFKE6TKCKJDTIWKEJVHFUWCHGU3EKNCVKNDUUWRWIRCU2QSTI5MVSVCDJVFFMR2FLJCEWTKMGRDUMNSGIVGUUUSHKVMUQWKNJJMUORK2IRDU2SSWI5IVEVSFKRNEISS2JJCU2VCSIRDUSWKEIVHFETSHIVMVGMSNJJLEKQKZKRCU6USWI5CVEUL4GE4DCMRTGEXDKND4PRJE67D4PR6DIICCJBFSAVTJNRWGC7BQFYYDA7BQFYYDA7D4GAXDAMD4GAXDAMA",
+       "occupancyNumber": 1,
+       "name": "4 BHK Villa",
+       "maxOccupancy": 2,
+       "adultCount": 2,
+       "childCount": 0,
+       "childrenAges": [],
+       "boardType": "RO",
+       "boardName": "Room Only",
+       "remarks": "",
+       "priceType": "commission",
+       "commission": [
+        {
+         "amount": 0,
+         "currency": "INR"
+        }
+       ],
+       "retailRate": {
+        "total": [
+         {
+          "amount": 181231.54,
+          "currency": "INR"
+         }
+        ],
+        "suggestedSellingPrice": [
+         {
+          "amount": 208416.28,
+          "currency": "INR",
+          "source": ""
+         }
+        ],
+        "initialPrice": [
+         {
+          "amount": 181231.54,
+          "currency": "INR"
+         }
+        ],
+        "taxesAndFees": [
+         {
+          "included": false,
+          "description": "Goods & services tax",
+          "amount": 23050.99,
+          "currency": "INR"
+         }
+        ]
+       },
+       "cancellationPolicies": {
+        "cancelPolicyInfos": [],
+        "hotelRemarks": [],
+        "refundableTag": "NRFN"
+       },
+       "paymentTypes": [
+        "NUITEE_PAY"
+       ],
+       "providerCommission": {
+        "amount": 0,
+        "currency": ""
+       },
+       "perks": [],
+       "promotions": null
+      }
+     ],
+     "offerRetailRate": {
+      "amount": 181231.54,
+      "currency": "INR"
+     },
+     "suggestedSellingPrice": {
+      "amount": 208416.28,
+      "currency": "INR",
+      "source": ""
+     },
+     "offerInitialPrice": {
+      "amount": 181231.54,
+      "currency": "INR"
+     },
+     "priceType": "commission",
+     "rateType": "standard",
+     "paymentTypes": [
+      "NUITEE_PAY"
+     ],
+     "paymentSchedule": "now"
+    }
+   ],
+   "et": 10800
+  }
+ ],
+ "guestLevel": 0,
+ "sandbox": true
+}

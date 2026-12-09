@@ -1,0 +1,166 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+# No real API key is referenced anywhere in this workflow. Groq and every travel
+# provider (SerpApi, Duffel, LiteAPI, Geoapify, Open-Meteo) are replaced by
+# recorded fixtures and in-process fakes, so CI is offline,
+# deterministic and spends none of the free-tier quotas (SerpApi allows only 250
+# searches a month). `scripts/live_contract_check` is the deliberate exception
+# and is run by hand.
+#
+# The provider values below are obviously fake. The Duffel and LiteAPI ones
+# carry the sandbox prefixes (duffel_test_, sand_) so that the booking safety
+# guard (TRAVEL_SANDBOX_ONLY) passes in tests that exercise it; a stray call to
+# a real provider with them would simply be rejected as unauthorised.
+env:
+  GROQ_API_KEY: gsk_ci_not_real
+  SERPAPI_API_KEY: serp_ci_not_real
+  DUFFEL_API_TOKEN: duffel_test_ci_not_real
+  LITEAPI_API_KEY: sand_ci_not_real
+  GEOAPIFY_API_KEY: geo_ci_not_real
+  JWT_SECRET: ci-secret-that-is-long-enough-to-pass-validation
+  ENVIRONMENT: test
+  LOG_LEVEL: WARNING
+  MONGODB_URL: mongodb://localhost:27017
+  # No MONGODB_PREFIX: the default `tp` names the three databases (tp_users, tp_travel,
+  # tp_planner). It is deliberately not set here: the Playwright config gives its second
+  # backend stack its own prefix through the environment, and a job-level MONGODB_PREFIX
+  # would override it and make both stacks share (and keep dropping) the same databases.
+  TRAVEL_SANDBOX_ONLY: 'true'
+  AUTO_BOOK: 'true'
+  # The existing booking tests and the existing Playwright stacks exercise booking during
+  # the run. Tests of review-before-booking switch it on explicitly.
+  REVIEW_BEFORE_BOOKING: 'false'
+
+jobs:
+  backend:
+    name: Backend (pytest)
+    runs-on: ubuntu-latest
+
+    services:
+      mongodb:
+        image: mongo:9.0
+        ports: ['27017:27017']
+        options: >-
+          --health-cmd "mongosh --quiet --eval 'db.runCommand({ping:1}).ok'"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 10
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Bootstrap the test database
+        # Creates all eleven collections, in the three test databases (tp_test_users,
+        # tp_test_travel, tp_test_planner), with their validators and indexes, and
+        # fails if any schema module is missing.
+        run: python -m scripts.init_db --test-db --strict
+
+      - name: Run tests with coverage
+        run: |
+          python -m pytest tests \
+            --cov=agentflow --cov-report=term-missing --cov-report=xml -q
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: backend-coverage
+          path: coverage.xml
+
+  frontend:
+    name: Frontend (vitest + tsc)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - run: npm ci
+
+      - name: Typecheck
+        run: npx tsc -b
+
+      - name: Unit tests
+        run: npm test
+
+      - name: Production build
+        run: npx vite build
+
+  e2e:
+    name: End to end (Playwright)
+    runs-on: ubuntu-latest
+    needs: [backend, frontend]
+
+    # scripts/e2e_server.py overwrites every provider key with a fake and points
+    # the provider base URLs at a closed port, then resets the three
+    # databases tp_e2e_users, tp_e2e_travel and tp_e2e_planner on every start.
+
+    services:
+      mongodb:
+        image: mongo:9.0
+        ports: ['27017:27017']
+        options: >-
+          --health-cmd "mongosh --quiet --eval 'db.runCommand({ping:1}).ok'"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 10
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+          cache: pip
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Create the virtualenv Playwright launches the backend from
+        run: |
+          python -m venv .venv
+          .venv/bin/pip install -r requirements.txt
+
+      - name: Install frontend dependencies
+        working-directory: frontend
+        run: npm ci
+
+      - name: Install Chromium
+        working-directory: frontend
+        run: npx playwright install --with-deps chromium
+
+      - name: Run the suite
+        working-directory: frontend
+        run: npm run test:e2e
+
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: playwright-report
+          path: |
+            frontend/playwright-report
+            frontend/test-results
+          retention-days: 7

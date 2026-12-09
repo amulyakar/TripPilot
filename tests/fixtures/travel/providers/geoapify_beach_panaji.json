@@ -1,0 +1,240 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kegdole Beach",
+    "country": "India",
+    "country_code": "in",
+    "state": "Goa",
+    "county": "Bardez",
+    "state_district": "North Goa",
+    "city": "Reis Magos",
+    "suburb": "Verem",
+    "iso3166_2": "IN-GA",
+    "lon": 73.8099897,
+    "lat": 15.4965907,
+    "state_code": "GA",
+    "formatted": "Kegdole Beach, Verem, Reis Magos, Bardez, India",
+    "address_line1": "Kegdole Beach",
+    "address_line2": "Verem, Reis Magos, Bardez, India",
+    "categories": [
+     "beach"
+    ],
+    "details": [],
+    "datasource": {
+     "sourcename": "openstreetmap",
+     "attribution": "© OpenStreetMap contributors",
+     "license": "Open Database License",
+     "url": "https://www.openstreetmap.org/copyright",
+     "raw": {
+      "lat": 15.496050753888227,
+      "lon": 73.80765681861934,
+      "name": "Kegdole Beach",
+      "osm_id": 1155270352,
+      "natural": "beach",
+      "osm_type": "w"
+     }
+    },
+    "distance": 1990,
+    "place_id": "51229739a6b07352405950364a5dfafd2e40f00102f901d006dc440000000092030d4b6567646f6c65204265616368"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.80765681861934,
+     15.496050753888227
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Quegdevelim Beach",
+    "country": "India",
+    "country_code": "in",
+    "state": "Goa",
+    "county": "Bardez",
+    "state_district": "North Goa",
+    "city": "Reis Magos",
+    "suburb": "Verem",
+    "iso3166_2": "IN-GA",
+    "lon": 73.7983729,
+    "lat": 15.4973325,
+    "state_code": "GA",
+    "formatted": "Quegdevelim Beach, Verem, Reis Magos, Bardez, India",
+    "address_line1": "Quegdevelim Beach",
+    "address_line2": "Verem, Reis Magos, Bardez, India",
+    "categories": [
+     "beach"
+    ],
+    "details": [],
+    "datasource": {
+     "sourcename": "openstreetmap",
+     "attribution": "© OpenStreetMap contributors",
+     "license": "Open Database License",
+     "url": "https://www.openstreetmap.org/copyright",
+     "raw": {
+      "lat": 15.497529011230277,
+      "lon": 73.79822606722209,
+      "name": "Quegdevelim Beach",
+      "osm_id": 1155270348,
+      "natural": "beach",
+      "osm_type": "w"
+     }
+    },
+    "distance": 3008,
+    "place_id": "512662c92216735240592c17601fbcfe2e40f00102f901cc06dc440000000092031151756567646576656c696d204265616368"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.79822606722209,
+     15.497529011230277
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Miramar Beach",
+    "country": "India",
+    "country_code": "in",
+    "state": "Goa",
+    "county": "Tiswadi",
+    "state_district": "North Goa",
+    "city": "Panaji",
+    "suburb": "Miramar",
+    "iso3166_2": "IN-GA",
+    "lon": 73.8066757,
+    "lat": 15.4766811,
+    "state_code": "GA",
+    "formatted": "Miramar Beach, Miramar, Panaji, Tiswadi, India",
+    "address_line1": "Miramar Beach",
+    "address_line2": "Miramar, Panaji, Tiswadi, India",
+    "categories": [
+     "beach"
+    ],
+    "details": [],
+    "datasource": {
+     "sourcename": "openstreetmap",
+     "attribution": "© OpenStreetMap contributors",
+     "license": "Open Database License",
+     "url": "https://www.openstreetmap.org/copyright",
+     "raw": {
+      "lat": 15.475873437821889,
+      "lon": 73.80643959957462,
+      "name": "Miramar Beach",
+      "osm_id": 89536042,
+      "natural": "beach",
+      "osm_type": "w"
+     }
+    },
+    "distance": 3051,
+    "place_id": "51d497d6b49c73524059d0f5e8aea5f32e40f00102f9012a3656050000000092030d4d6972616d6172204265616368"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.80643959957462,
+     15.475873437821889
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Coco Beach",
+    "country": "India",
+    "country_code": "in",
+    "state": "Goa",
+    "county": "Bardez",
+    "state_district": "North Goa",
+    "city": "Sinquerim",
+    "suburb": "Nerul",
+    "iso3166_2": "IN-GA",
+    "lon": 73.7918716,
+    "lat": 15.4997947,
+    "state_code": "GA",
+    "formatted": "Coco Beach, Nerul, Sinquerim, Bardez, India",
+    "address_line1": "Coco Beach",
+    "address_line2": "Nerul, Sinquerim, Bardez, India",
+    "categories": [
+     "beach"
+    ],
+    "details": [],
+    "datasource": {
+     "sourcename": "openstreetmap",
+     "attribution": "© OpenStreetMap contributors",
+     "license": "Open Database License",
+     "url": "https://www.openstreetmap.org/copyright",
+     "raw": {
+      "lat": 15.499890167233334,
+      "lon": 73.78992130056513,
+      "name": "Coco Beach",
+      "osm_id": 152822719,
+      "natural": "beach",
+      "osm_type": "w"
+     }
+    },
+    "distance": 3920,
+    "place_id": "51d31512128e72524059e1b79f9af1ff2e40f00102f901bfe31b090000000092030a436f636f204265616368"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.78992130056513,
+     15.499890167233334
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Caranzalem Beach",
+    "country": "India",
+    "country_code": "in",
+    "state": "Goa",
+    "county": "Tiswadi",
+    "state_district": "North Goa",
+    "city": "Panaji",
+    "suburb": "Caranzalem",
+    "iso3166_2": "IN-GA",
+    "lon": 73.8030386,
+    "lat": 15.4639885,
+    "state_code": "GA",
+    "formatted": "Caranzalem Beach, Caranzalem, Panaji, Tiswadi, India",
+    "address_line1": "Caranzalem Beach",
+    "address_line2": "Caranzalem, Panaji, Tiswadi, India",
+    "categories": [
+     "beach"
+    ],
+    "details": [],
+    "datasource": {
+     "sourcename": "openstreetmap",
+     "attribution": "© OpenStreetMap contributors",
+     "license": "Open Database License",
+     "url": "https://www.openstreetmap.org/copyright",
+     "raw": {
+      "lat": 15.463769255643761,
+      "lon": 73.80294056041694,
+      "name": "Caranzalem Beach",
+      "osm_id": 324649822,
+      "natural": "beach",
+      "osm_type": "w"
+     }
+    },
+    "distance": 4326,
+    "place_id": "51dae7cd606373524059acc2f32973ed2e40f00102f9015ec3591300000000920310436172616e7a616c656d204265616368"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.80294056041694,
+     15.463769255643761
+    ]
+   }
+  }
+ ]
+}

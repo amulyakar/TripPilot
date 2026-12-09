@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="theme-color" content="#0b1220" />
+    <meta name="description" content="TripPilot plans and books your trip. Say where. We handle the rest." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>TripPilot</title>
+    <script>
+      // Set the theme before first paint so there is no flash. Mirrors src/ui/brand/useTheme.ts:
+      // a stored 'light' or 'dark' wins, 'system' follows the OS, and nothing stored means dark.
+      (function () {
+        var root = document.documentElement;
+        var resolved = 'dark';
+        try {
+          var stored = localStorage.getItem('trippilot-theme');
+          if (stored === 'light') resolved = 'light';
+          else if (stored === 'system' && window.matchMedia('(prefers-color-scheme: light)').matches) resolved = 'light';
+        } catch (e) {}
+        root.setAttribute('data-theme', resolved);
+        root.style.colorScheme = resolved;
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute('content', resolved === 'light' ? '#faf7f2' : '#0b1220');
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>TripPilot needs JavaScript to plan your trip.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

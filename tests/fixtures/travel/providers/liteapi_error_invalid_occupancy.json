@@ -1,0 +1,7 @@
+{
+ "error": {
+  "code": 4002,
+  "description": "invalid occupancy number",
+  "message": "required request field is missing or wrong input"
+ }
+}

@@ -1,0 +1,442 @@
+{
+ "search_metadata": {
+  "id": "6af9b6b9c9d30d83f79ec8e8",
+  "status": "Success",
+  "json_endpoint": "https://serpapi.com/searches/REDACTED/REDACTED",
+  "markdown_endpoint": "https://serpapi.com/searches/REDACTED/REDACTED",
+  "created_at": "2026-11-15 13:42:17 UTC",
+  "processed_at": "2026-11-15 13:42:17 UTC",
+  "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=in&curr=INR&tfs=CBwQAhoeEgoyMDI2LTEyLTIwagcIARIDREVMcgcIARIDR09JQAFIAXABmAEC&tfu=EgIIAQ",
+  "raw_html_file": "https://serpapi.com/searches/REDACTED/REDACTED",
+  "prettify_html_file": "https://serpapi.com/searches/REDACTED/REDACTED",
+  "total_time_taken": 6.45
+ },
+ "search_parameters": {
+  "engine": "google_flights",
+  "hl": "en",
+  "gl": "in",
+  "type": "2",
+  "departure_id": "DEL",
+  "arrival_id": "GOI",
+  "outbound_date": "2026-12-20",
+  "adults": 1,
+  "currency": "INR"
+ },
+ "best_flights": [
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2026-12-20 17:10"
+     },
+     "arrival_airport": {
+      "name": "Goa Dabolim International Airport",
+      "id": "GOI",
+      "time": "2026-12-20 19:45"
+     },
+     "duration": 155,
+     "airplane": "Airbus A321neo",
+     "airline": "IndiGo",
+     "travel_class": "Economy",
+     "flight_number": "6E 2150",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Carbon emissions estimate: 105 kg"
+     ]
+    }
+   ],
+   "total_duration": 155,
+   "carbon_emissions": {
+    "this_flight": 106000,
+    "typical_for_this_route": 109000,
+    "difference_percent": -3
+   },
+   "price": 9765,
+   "type": "One way"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2026-12-20 19:20"
+     },
+     "arrival_airport": {
+      "name": "Goa Dabolim International Airport",
+      "id": "GOI",
+      "time": "2026-12-20 21:50"
+     },
+     "duration": 150,
+     "airplane": "Airbus A321neo",
+     "airline": "IndiGo",
+     "travel_class": "Economy",
+     "flight_number": "6E 357",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Carbon emissions estimate: 105 kg"
+     ]
+    }
+   ],
+   "total_duration": 150,
+   "carbon_emissions": {
+    "this_flight": 106000,
+    "typical_for_this_route": 109000,
+    "difference_percent": -3
+   },
+   "price": 9765,
+   "type": "One way"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2026-12-20 19:45"
+     },
+     "arrival_airport": {
+      "name": "Goa Dabolim International Airport",
+      "id": "GOI",
+      "time": "2026-12-20 22:25"
+     },
+     "duration": 160,
+     "airplane": "Airbus A320neo",
+     "airline": "Air India",
+     "travel_class": "Economy",
+     "flight_number": "AI 2509",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "In-seat USB outlet",
+      "Stream media to your device",
+      "Carbon emissions estimate: 123 kg"
+     ]
+    }
+   ],
+   "total_duration": 160,
+   "carbon_emissions": {
+    "this_flight": 123000,
+    "typical_for_this_route": 109000,
+    "difference_percent": 13
+   },
+   "price": 11052,
+   "type": "One way"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2026-12-20 18:35"
+     },
+     "arrival_airport": {
+      "name": "Goa Dabolim International Airport",
+      "id": "GOI",
+      "time": "2026-12-20 21:15"
+     },
+     "duration": 160,
+     "airplane": "Airbus A320neo",
+     "airline": "Air India Express",
+     "travel_class": "Economy",
+     "flight_number": "IX 1196",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "In-seat USB outlet",
+      "Carbon emissions estimate: 115 kg"
+     ]
+    }
+   ],
+   "total_duration": 160,
+   "carbon_emissions": {
+    "this_flight": 115000,
+    "typical_for_this_route": 109000,
+    "difference_percent": 6
+   },
+   "type": "One way"
+  }
+ ],
+ "other_flights": [
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2026-12-20 13:40"
+     },
+     "arrival_airport": {
+      "name": "Devi Ahilyabai Holkar International Airport, Indore",
+      "id": "IDR",
+      "time": "2026-12-20 15:10"
+     },
+     "duration": 90,
+     "airplane": "Airbus A320",
+     "airline": "IndiGo",
+     "travel_class": "Economy",
+     "flight_number": "6E 912",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Carbon emissions estimate: 68 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Devi Ahilyabai Holkar International Airport, Indore",
+      "id": "IDR",
+      "time": "2026-12-20 17:25"
+     },
+     "arrival_airport": {
+      "name": "Goa Dabolim International Airport",
+      "id": "GOI",
+      "time": "2026-12-20 19:00"
+     },
+     "duration": 95,
+     "airplane": "Airbus A321neo",
+     "airline": "IndiGo",
+     "travel_class": "Economy",
+     "flight_number": "6E 885",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Carbon emissions estimate: 65 kg"
+     ]
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 135,
+     "name": "Devi Ahilyabai Holkar International Airport, Indore",
+     "id": "IDR"
+    }
+   ],
+   "total_duration": 320,
+   "carbon_emissions": {
+    "this_flight": 133000,
+    "typical_for_this_route": 109000,
+    "difference_percent": 22
+   },
+   "price": 12096,
+   "type": "One way"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2026-12-20 07:10"
+     },
+     "arrival_airport": {
+      "name": "Navi Mumbai International Airport",
+      "id": "NMI",
+      "time": "2026-12-20 09:15"
+     },
+     "duration": 125,
+     "airplane": "Airbus A321neo",
+     "airline": "IndiGo",
+     "travel_class": "Economy",
+     "flight_number": "6E 5289",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Carbon emissions estimate: 82 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Navi Mumbai International Airport",
+      "id": "NMI",
+      "time": "2026-12-20 11:20"
+     },
+     "arrival_airport": {
+      "name": "Goa Dabolim International Airport",
+      "id": "GOI",
+      "time": "2026-12-20 12:35"
+     },
+     "duration": 75,
+     "airplane": "Airbus A320neo",
+     "airline": "IndiGo",
+     "travel_class": "Economy",
+     "flight_number": "6E 5177",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Carbon emissions estimate: 45 kg"
+     ]
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 125,
+     "name": "Navi Mumbai International Airport",
+     "id": "NMI"
+    }
+   ],
+   "total_duration": 325,
+   "carbon_emissions": {
+    "this_flight": 128000,
+    "typical_for_this_route": 109000,
+    "difference_percent": 17
+   },
+   "price": 12615,
+   "type": "One way"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2026-12-20 11:55"
+     },
+     "arrival_airport": {
+      "name": "Goa Dabolim International Airport",
+      "id": "GOI",
+      "time": "2026-12-20 14:30"
+     },
+     "duration": 155,
+     "airplane": "Airbus A321neo",
+     "airline": "IndiGo",
+     "travel_class": "Economy",
+     "flight_number": "6E 358",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Carbon emissions estimate: 105 kg"
+     ]
+    }
+   ],
+   "total_duration": 155,
+   "carbon_emissions": {
+    "this_flight": 106000,
+    "typical_for_this_route": 109000,
+    "difference_percent": -3
+   },
+   "price": 17850,
+   "type": "One way"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2026-12-20 16:00"
+     },
+     "arrival_airport": {
+      "name": "Goa Dabolim International Airport",
+      "id": "GOI",
+      "time": "2026-12-20 18:35"
+     },
+     "duration": 155,
+     "airplane": "Airbus A321",
+     "airline": "Air India",
+     "travel_class": "Economy",
+     "flight_number": "AI 487",
+     "legroom": "29 in",
+     "extensions": [
+      "Below average legroom (29 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 155 kg"
+     ]
+    }
+   ],
+   "total_duration": 155,
+   "carbon_emissions": {
+    "this_flight": 156000,
+    "typical_for_this_route": 109000,
+    "difference_percent": 43
+   },
+   "price": 17929,
+   "type": "One way"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2026-12-20 10:25"
+     },
+     "arrival_airport": {
+      "name": "Goa Dabolim International Airport",
+      "id": "GOI",
+      "time": "2026-12-20 13:05"
+     },
+     "duration": 160,
+     "airplane": "Airbus A321neo",
+     "airline": "IndiGo",
+     "travel_class": "Economy",
+     "flight_number": "6E 2277",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Carbon emissions estimate: 105 kg"
+     ]
+    }
+   ],
+   "total_duration": 160,
+   "carbon_emissions": {
+    "this_flight": 106000,
+    "typical_for_this_route": 109000,
+    "difference_percent": -3
+   },
+   "price": 21105,
+   "type": "One way"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2026-12-20 11:45"
+     },
+     "arrival_airport": {
+      "name": "Goa Dabolim International Airport",
+      "id": "GOI",
+      "time": "2026-12-20 14:30"
+     },
+     "duration": 165,
+     "airplane": "Airbus A320neo",
+     "airline": "Air India",
+     "travel_class": "Economy",
+     "flight_number": "AI 2495",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "In-seat USB outlet",
+      "Stream media to your device",
+      "Carbon emissions estimate: 123 kg"
+     ]
+    }
+   ],
+   "total_duration": 165,
+   "carbon_emissions": {
+    "this_flight": 123000,
+    "typical_for_this_route": 109000,
+    "difference_percent": 13
+   },
+   "price": 22281,
+   "type": "One way"
+  }
+ ],
+ "price_insights": {
+  "lowest_price": 9765,
+  "price_level": "typical",
+  "typical_price_range": [
+   6400,
+   11000
+  ]
+ }
+}

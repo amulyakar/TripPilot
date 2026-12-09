@@ -1,0 +1,74 @@
+{
+  "kind": "itinerary",
+  "trip": {
+    "origin_city": "Delhi",
+    "origin_iata": "DEL",
+    "destination_city": "Goa",
+    "destination_iata": "GOI",
+    "depart_date": "2026-12-20",
+    "return_date": "2026-12-24",
+    "travellers": 2,
+    "budget": 60000,
+    "currency": "INR",
+    "interests": ["beaches", "seafood"],
+    "destination_lat": 15.4909,
+    "destination_lon": 73.8278,
+    "destination_country_code": "IN",
+    "nights": 4
+  },
+  "flight": {
+    "outbound": {
+      "origin": "DEL", "destination": "GOI",
+      "departure_time": "2026-12-20T06:15", "arrival_time": "2026-12-20T08:55",
+      "airline": "IndiGo", "flight_number": "6E 6093",
+      "duration_minutes": 160, "stops": 0,
+      "price": 5400, "currency": "INR",
+      "source_url": "https://www.google.com/travel/flights?q=DEL-GOI"
+    },
+    "inbound": {
+      "origin": "GOI", "destination": "DEL",
+      "departure_time": "2026-12-24T19:30", "arrival_time": "2026-12-24T22:10",
+      "airline": "Air India", "flight_number": "AI 882",
+      "duration_minutes": 160, "stops": 0,
+      "price": 6100, "currency": "INR",
+      "source_url": "https://www.google.com/travel/flights?q=GOI-DEL"
+    }
+  },
+  "hotel": {
+    "hotel_id": "lp1a2b3", "name": "Seaside Residency Candolim", "city": "Goa",
+    "address": "Candolim Beach Road, Goa", "total_price": 18400, "currency": "INR",
+    "offer_id": "off_sample_123", "stars": 4.0, "rating": 8.4,
+    "room_name": "Deluxe Double Room", "board": "Breakfast included",
+    "refundable": true, "rooms": 1, "lat": 15.5180, "lon": 73.7622,
+    "image_url": "", "map_url": "https://www.google.com/maps/search/?api=1&query=Seaside+Residency+Candolim+Goa"
+  },
+  "budget": {
+    "currency": "INR",
+    "total_budget": 60000,
+    "flights": 23000,
+    "hotel": 18400,
+    "spent": 41400,
+    "remaining": 18600,
+    "nights": 4,
+    "daily_allowance": 3720,
+    "within_budget": true
+  },
+  "weather": [
+    {"date": "2026-12-20", "temp_max_c": 31.2, "temp_min_c": 22.4, "precipitation_probability": 5, "is_forecast": false}
+  ],
+  "days": [
+    {
+      "day": 1,
+      "date": "2026-12-20",
+      "title": "Arrive and settle on Candolim beach",
+      "weather": {"date": "2026-12-20", "temp_max_c": 31.2, "temp_min_c": 22.4, "precipitation_probability": 5, "is_forecast": false},
+      "items": [
+        {"slot": "transit", "kind": "flight", "title": "Fly DEL to GOI, IndiGo 6E 6093", "note": "Departs 06:15, arrives 08:55.", "place": null},
+        {"slot": "afternoon", "kind": "hotel", "title": "Check in at Seaside Residency Candolim", "note": "Breakfast is included in the rate.", "place": null},
+        {"slot": "evening", "kind": "food", "title": "Dinner at Fisherman's Wharf", "note": "Goan seafood by the river.",
+         "place": {"place_id": "pl_1", "name": "Fisherman's Wharf", "kind": "food", "category": "restaurant", "address": "Cavelossim, Goa", "lat": 15.1, "lon": 73.9, "cuisine": "seafood", "website": "", "map_url": "https://www.openstreetmap.org/?mlat=15.1&mlon=73.9#map=17/15.1/73.9", "distance_m": 1200}}
+      ]
+    }
+  ],
+  "notes": ["Weather for 20-24 Dec shows typical conditions from last year; no live forecast exists that far ahead."]
+}

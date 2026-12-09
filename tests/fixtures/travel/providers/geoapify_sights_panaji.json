@@ -1,0 +1,704 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "country": "India",
+    "country_code": "in",
+    "state": "Goa",
+    "county": "Tiswadi",
+    "state_district": "North Goa",
+    "city": "Panaji",
+    "postcode": "403001",
+    "district": "Panjim Bazaar",
+    "suburb": "Fontainhas",
+    "street": "Avenida Padre Agnelo",
+    "iso3166_2": "IN-GA",
+    "lon": 73.8282617,
+    "lat": 15.495902,
+    "state_code": "GA",
+    "formatted": "Avenida Padre Agnelo, Fontainhas, Panaji - 403001, Goa, India",
+    "address_line1": "Avenida Padre Agnelo",
+    "address_line2": "Fontainhas, Panaji - 403001, Goa, India",
+    "categories": [
+     "tourism",
+     "tourism.attraction",
+     "tourism.attraction.viewpoint"
+    ],
+    "details": [],
+    "datasource": {
+     "sourcename": "openstreetmap",
+     "attribution": "© OpenStreetMap contributors",
+     "license": "Open Database License",
+     "url": "https://www.openstreetmap.org/copyright",
+     "raw": {
+      "lat": 15.495902,
+      "lon": 73.8282617,
+      "osm_id": 13891386958,
+      "tourism": "viewpoint",
+      "osm_type": "n"
+     }
+    },
+    "distance": 222,
+    "place_id": "51e1815c3d0275524059bf0af0dde6fd2e40f00103f9014ebefd3b03000000"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.8282617,
+     15.495902
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Rejoice - Goa Is Free",
+    "country": "India",
+    "country_code": "in",
+    "state": "Goa",
+    "county": "Tiswadi",
+    "state_district": "North Goa",
+    "city": "Panaji",
+    "postcode": "403001",
+    "district": "Panjim Bazaar",
+    "suburb": "Fontainhas",
+    "street": "Dr TB Cunha Road",
+    "iso3166_2": "IN-GA",
+    "lon": 73.8276236,
+    "lat": 15.4991448,
+    "state_code": "GA",
+    "formatted": "Rejoice - Goa Is Free, Dr TB Cunha Road, Fontainhas, Panaji - 403001, Goa, India",
+    "address_line1": "Rejoice - Goa Is Free",
+    "address_line2": "Dr TB Cunha Road, Fontainhas, Panaji - 403001, Goa, India",
+    "categories": [
+     "tourism",
+     "tourism.attraction",
+     "tourism.attraction.artwork",
+     "tourism.attraction.artwork.mural"
+    ],
+    "details": [
+     "details.artwork"
+    ],
+    "datasource": {
+     "sourcename": "openstreetmap",
+     "attribution": "© OpenStreetMap contributors",
+     "license": "Open Database License",
+     "url": "https://www.openstreetmap.org/copyright",
+     "raw": {
+      "lat": 15.4991448,
+      "lon": 73.8276236,
+      "name": "Rejoice - Goa Is Free",
+      "osm_id": 13891386949,
+      "tourism": "artwork",
+      "osm_type": "n",
+      "artwork_type": "mural"
+     }
+    },
+    "artwork": {
+     "artwork_type": "mural"
+    },
+    "distance": 411,
+    "place_id": "5175d9f9c8f774524059daef3fe88fff2e40f00103f90145befd3b0300000092031552656a6f696365202d20476f612049732046726565"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.8276236,
+     15.4991448
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "country": "India",
+    "country_code": "in",
+    "state": "Goa",
+    "county": "Tiswadi",
+    "state_district": "North Goa",
+    "city": "Panaji",
+    "postcode": "403001",
+    "district": "Panjim Bazaar",
+    "suburb": "Fontainhas",
+    "street": "Dr TB Cunha Road",
+    "iso3166_2": "IN-GA",
+    "lon": 73.8273648,
+    "lat": 15.49959,
+    "state_code": "GA",
+    "formatted": "Dr TB Cunha Road, Fontainhas, Panaji - 403001, Goa, India",
+    "address_line1": "Dr TB Cunha Road",
+    "address_line2": "Fontainhas, Panaji - 403001, Goa, India",
+    "categories": [
+     "tourism",
+     "tourism.attraction",
+     "tourism.attraction.artwork",
+     "tourism.attraction.artwork.statue"
+    ],
+    "details": [
+     "details.artwork"
+    ],
+    "datasource": {
+     "sourcename": "openstreetmap",
+     "attribution": "© OpenStreetMap contributors",
+     "license": "Open Database License",
+     "url": "https://www.openstreetmap.org/copyright",
+     "raw": {
+      "lat": 15.49959,
+      "lon": 73.8273648,
+      "osm_id": 5279808643,
+      "tourism": "artwork",
+      "osm_type": "n",
+      "artwork_type": "statue"
+     }
+    },
+    "artwork": {
+     "artwork_type": "statue"
+    },
+    "distance": 448,
+    "place_id": "5124777d8bf37452405939d1ae42caff2e40f00103f901837cb33a01000000"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.8273648,
+     15.49959
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Martyr's Memorial",
+    "country": "India",
+    "country_code": "in",
+    "state": "Goa",
+    "county": "Tiswadi",
+    "state_district": "North Goa",
+    "city": "Panaji",
+    "postcode": "403001",
+    "district": "Panjim Bazaar",
+    "suburb": "Fontainhas",
+    "street": "Dr Pandurang Pissurlekar Road",
+    "iso3166_2": "IN-GA",
+    "lon": 73.8260698,
+    "lat": 15.499887,
+    "state_code": "GA",
+    "formatted": "Martyr's Memorial, Dr Pandurang Pissurlekar Road, Fontainhas, Panaji - 403001, Goa, India",
+    "address_line1": "Martyr's Memorial",
+    "address_line2": "Dr Pandurang Pissurlekar Road, Fontainhas, Panaji - 403001, Goa, India",
+    "categories": [
+     "tourism",
+     "tourism.sights",
+     "tourism.sights.memorial"
+    ],
+    "details": [
+     "details.wiki_and_media"
+    ],
+    "datasource": {
+     "sourcename": "openstreetmap",
+     "attribution": "© OpenStreetMap contributors",
+     "license": "Open Database License",
+     "url": "https://www.openstreetmap.org/copyright",
+     "raw": {
+      "lat": 15.499887,
+      "lon": 73.8260698,
+      "name": "Martyr's Memorial",
+      "osm_id": 4081386277,
+      "historic": "memorial",
+      "osm_type": "n",
+      "wikimedia_commons": "File:Martyrs'_Memorial_at_Azad_Maidan.jpg"
+     }
+    },
+    "wiki_and_media": {
+     "wikimedia_commons": "File:Martyrs'_Memorial_at_Azad_Maidan.jpg"
+    },
+    "historic": {
+     "type": "memorial"
+    },
+    "distance": 464,
+    "place_id": "51a6cddd53de745240591f645930f1ff2e40f00103f901250345f3000000009203114d61727479722773204d656d6f7269616c"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.8260698,
+     15.499887
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "country": "India",
+    "country_code": "in",
+    "state": "Goa",
+    "county": "Tiswadi",
+    "state_district": "North Goa",
+    "city": "Panaji",
+    "postcode": "403100",
+    "district": "Panjim Bazaar",
+    "suburb": "Fontainhas",
+    "street": "Rua Cunha Rivara",
+    "iso3166_2": "IN-GA",
+    "lon": 73.8282796,
+    "lat": 15.4994126,
+    "state_code": "GA",
+    "formatted": "Rua Cunha Rivara, Fontainhas, Panaji - 403100, Goa, India",
+    "address_line1": "Rua Cunha Rivara",
+    "address_line2": "Fontainhas, Panaji - 403100, Goa, India",
+    "categories": [
+     "tourism",
+     "tourism.attraction",
+     "tourism.attraction.artwork"
+    ],
+    "details": [
+     "details.artwork"
+    ],
+    "datasource": {
+     "sourcename": "openstreetmap",
+     "attribution": "© OpenStreetMap contributors",
+     "license": "Open Database License",
+     "url": "https://www.openstreetmap.org/copyright",
+     "raw": {
+      "lat": 15.4994126,
+      "lon": 73.8282796,
+      "osm_id": 4081379357,
+      "tourism": "artwork",
+      "osm_type": "n",
+      "artwork_type": "pillar"
+     }
+    },
+    "artwork": {
+     "artwork_type": "pillar"
+    },
+    "distance": 468,
+    "place_id": "516a7c70880275524059b06b2002b3ff2e40f00103f9011de844f300000000"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.8282796,
+     15.4994126
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Fontainhas Viewpoint",
+    "country": "India",
+    "country_code": "in",
+    "state": "Goa",
+    "county": "Tiswadi",
+    "state_district": "North Goa",
+    "city": "Panaji",
+    "postcode": "403001",
+    "district": "São Tomé",
+    "suburb": "Fontainhas",
+    "street": "Rainbow Steps",
+    "iso3166_2": "IN-GA",
+    "lon": 73.8305403,
+    "lat": 15.4966124,
+    "state_code": "GA",
+    "formatted": "Fontainhas Viewpoint, Rainbow Steps, Fontainhas, Panaji - 403001, Goa, India",
+    "address_line1": "Fontainhas Viewpoint",
+    "address_line2": "Rainbow Steps, Fontainhas, Panaji - 403001, Goa, India",
+    "categories": [
+     "tourism",
+     "tourism.attraction",
+     "tourism.attraction.viewpoint"
+    ],
+    "details": [],
+    "datasource": {
+     "sourcename": "openstreetmap",
+     "attribution": "© OpenStreetMap contributors",
+     "license": "Open Database License",
+     "url": "https://www.openstreetmap.org/copyright",
+     "raw": {
+      "lat": 15.4966124,
+      "lon": 73.8305403,
+      "name": "Fontainhas Viewpoint",
+      "osm_id": 10752379573,
+      "tourism": "viewpoint",
+      "osm_type": "n"
+     }
+    },
+    "distance": 477,
+    "place_id": "51a4a0809227755240597e9301fb43fe2e40f00103f901b54ae48002000000920314466f6e7461696e6861732056696577706f696e74"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.8305403,
+     15.4966124
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Nossa Senhora De Natividade",
+    "country": "India",
+    "country_code": "in",
+    "state": "Goa",
+    "county": "Tiswadi",
+    "state_district": "North Goa",
+    "city": "Panaji",
+    "postcode": "403001",
+    "district": "São Tomé",
+    "suburb": "Fontainhas",
+    "street": "Rua de Natal",
+    "iso3166_2": "IN-GA",
+    "lon": 73.8307951,
+    "lat": 15.4963467,
+    "state_code": "GA",
+    "formatted": "Nossa Senhora De Natividade, Rua de Natal, Fontainhas, Panaji - 403001, Goa, India",
+    "address_line1": "Nossa Senhora De Natividade",
+    "address_line2": "Rua de Natal, Fontainhas, Panaji - 403001, Goa, India",
+    "categories": [
+     "tourism",
+     "tourism.sights",
+     "tourism.sights.memorial",
+     "tourism.sights.memorial.wayside_cross"
+    ],
+    "details": [
+     "details.place_of_worship"
+    ],
+    "datasource": {
+     "sourcename": "openstreetmap",
+     "attribution": "© OpenStreetMap contributors",
+     "license": "Open Database License",
+     "url": "https://www.openstreetmap.org/copyright",
+     "raw": {
+      "lat": 15.4963467,
+      "lon": 73.8307951,
+      "name": "Nossa Senhora De Natividade",
+      "osm_id": 10752354108,
+      "historic": "wayside_cross",
+      "osm_type": "n",
+      "religion": "christian"
+     }
+    },
+    "historic": {
+     "type": "wayside_cross"
+    },
+    "place_of_worship": {
+     "religion": "christian"
+    },
+    "distance": 498,
+    "place_id": "51550b36bf2b755240597ef4972721fe2e40f00103f9013ce7e3800200000092031b4e6f7373612053656e686f7261204465204e617469766964616465"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.8307951,
+     15.4963467
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Mother Mary (Don Bosco High School)",
+    "country": "India",
+    "country_code": "in",
+    "state": "Goa",
+    "county": "Tiswadi",
+    "state_district": "North Goa",
+    "city": "Panaji",
+    "postcode": "403001",
+    "district": "Panjim Bazaar",
+    "suburb": "Fontainhas",
+    "street": "Mahatma Gandhi Road",
+    "iso3166_2": "IN-GA",
+    "lon": 73.821607,
+    "lat": 15.4965254,
+    "state_code": "GA",
+    "formatted": "Mother Mary (Don Bosco High School), Mahatma Gandhi Road, Fontainhas, Panaji - 403001, Goa, India",
+    "address_line1": "Mother Mary (Don Bosco High School)",
+    "address_line2": "Mahatma Gandhi Road, Fontainhas, Panaji - 403001, Goa, India",
+    "categories": [
+     "tourism",
+     "tourism.attraction",
+     "tourism.attraction.artwork"
+    ],
+    "details": [],
+    "datasource": {
+     "sourcename": "openstreetmap",
+     "attribution": "© OpenStreetMap contributors",
+     "license": "Open Database License",
+     "url": "https://www.openstreetmap.org/copyright",
+     "raw": {
+      "lat": 15.4965254,
+      "lon": 73.821607,
+      "name": "Mother Mary (Don Bosco High School)",
+      "osm_id": 4680187391,
+      "tourism": "artwork",
+      "osm_type": "n"
+     }
+    },
+    "distance": 501,
+    "place_id": "518aca863595745240594244c59338fe2e40f00103f901fffdf516010000009203234d6f74686572204d6172792028446f6e20426f73636f2048696768205363686f6f6c29"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.821607,
+     15.4965254
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Aparant",
+    "country": "India",
+    "country_code": "in",
+    "state": "Goa",
+    "county": "Tiswadi",
+    "state_district": "North Goa",
+    "city": "Panaji",
+    "postcode": "403001",
+    "district": "Panjim Bazaar",
+    "suburb": "Fontainhas",
+    "street": "Dr Pandurang Pissurlekar Road",
+    "iso3166_2": "IN-GA",
+    "lon": 73.8255881,
+    "lat": 15.5004562,
+    "state_code": "GA",
+    "formatted": "Aparant, Dr Pandurang Pissurlekar Road, Fontainhas, Panaji - 403001, Goa, India",
+    "address_line1": "Aparant",
+    "address_line2": "Dr Pandurang Pissurlekar Road, Fontainhas, Panaji - 403001, Goa, India",
+    "categories": [
+     "tourism",
+     "tourism.attraction",
+     "tourism.attraction.artwork"
+    ],
+    "details": [
+     "details"
+    ],
+    "datasource": {
+     "sourcename": "openstreetmap",
+     "attribution": "© OpenStreetMap contributors",
+     "license": "Open Database License",
+     "url": "https://www.openstreetmap.org/copyright",
+     "raw": {
+      "lat": 15.5004562,
+      "lon": 73.8255881,
+      "name": "Aparant",
+      "osm_id": 4569290992,
+      "name:en": "Aparant",
+      "tourism": "artwork",
+      "osm_type": "n"
+     }
+    },
+    "name_international": {
+     "en": "Aparant"
+    },
+    "distance": 530,
+    "place_id": "51e05d786fd6745240592f2988cb3b002f40f00103f901f0d859100100000092030741706172616e74"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.8255881,
+     15.5004562
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Luís de Menezes Bragança",
+    "old_name": "Instituto Vasco da Gama",
+    "country": "India",
+    "country_code": "in",
+    "state": "Goa",
+    "county": "Tiswadi",
+    "state_district": "North Goa",
+    "city": "Panaji",
+    "postcode": "403001",
+    "district": "Panjim Bazaar",
+    "suburb": "Fontainhas",
+    "street": "Dr Pandurang Pissurlekar Road",
+    "iso3166_2": "IN-GA",
+    "lon": 73.8253677,
+    "lat": 15.5004768,
+    "state_code": "GA",
+    "formatted": "Luís de Menezes Bragança, Dr Pandurang Pissurlekar Road, Fontainhas, Panaji - 403001, Goa, India",
+    "address_line1": "Luís de Menezes Bragança",
+    "address_line2": "Dr Pandurang Pissurlekar Road, Fontainhas, Panaji - 403001, Goa, India",
+    "categories": [
+     "tourism",
+     "tourism.attraction",
+     "tourism.attraction.artwork"
+    ],
+    "details": [
+     "details",
+     "details.artwork"
+    ],
+    "datasource": {
+     "sourcename": "openstreetmap",
+     "attribution": "© OpenStreetMap contributors",
+     "license": "Open Database License",
+     "url": "https://www.openstreetmap.org/copyright",
+     "raw": {
+      "lat": 15.5004768,
+      "lon": 73.8253677,
+      "name": "Luís de Menezes Bragança",
+      "osm_id": 10749220401,
+      "tourism": "artwork",
+      "old_name": "Instituto Vasco da Gama",
+      "osm_type": "n",
+      "artwork_type": "bust",
+      "name:etymology:wikidata": "Q10321760"
+     }
+    },
+    "name_other": {
+     "old_name": "Instituto Vasco da Gama"
+    },
+    "artwork": {
+     "artwork_type": "bust"
+    },
+    "distance": 536,
+    "place_id": "512fab0bd3d2745240593fd0c07e3e002f40f00103f9013116b4800200000092031a4c75c3ad73206465204d656e657a65732042726167616ec3a761"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.8253677,
+     15.5004768
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "artorium",
+    "country": "India",
+    "country_code": "in",
+    "state": "Goa",
+    "county": "Tiswadi",
+    "state_district": "North Goa",
+    "city": "Panaji",
+    "postcode": "403001",
+    "district": "Campal",
+    "suburb": "Altinho",
+    "street": "Dr Atmaram Borkar Road",
+    "iso3166_2": "IN-GA",
+    "lon": 73.8218193,
+    "lat": 15.4932846,
+    "state_code": "GA",
+    "formatted": "artorium, Dr Atmaram Borkar Road, Altinho, Panaji - 403001, Goa, India",
+    "address_line1": "artorium",
+    "address_line2": "Dr Atmaram Borkar Road, Altinho, Panaji - 403001, Goa, India",
+    "categories": [
+     "tourism",
+     "tourism.attraction",
+     "tourism.attraction.artwork"
+    ],
+    "details": [
+     "details"
+    ],
+    "datasource": {
+     "sourcename": "openstreetmap",
+     "attribution": "© OpenStreetMap contributors",
+     "license": "Open Database License",
+     "url": "https://www.openstreetmap.org/copyright",
+     "raw": {
+      "lat": 15.4932846,
+      "lon": 73.8218193,
+      "name": "artorium",
+      "osm_id": 5239055321,
+      "name:en": "artorium",
+      "tourism": "artwork",
+      "osm_type": "n"
+     }
+    },
+    "name_international": {
+     "en": "artorium"
+    },
+    "distance": 541,
+    "place_id": "512f2efaaf9874524059ab3d91cc8ffc2e40f00103f901d9a34538010000009203086172746f7269756d"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.8218193,
+     15.4932846
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "1901 Goa Ferry Disaster Memorial",
+    "country": "India",
+    "country_code": "in",
+    "state": "Goa",
+    "county": "Tiswadi",
+    "state_district": "North Goa",
+    "city": "Panaji",
+    "postcode": "403001",
+    "district": "Panjim Bazaar",
+    "suburb": "Fontainhas",
+    "street": "Avenida Dom João de Castro",
+    "iso3166_2": "IN-GA",
+    "lon": 73.8250425,
+    "lat": 15.5012119,
+    "state_code": "GA",
+    "formatted": "1901 Goa Ferry Disaster Memorial, Avenida Dom João de Castro, Fontainhas, Panaji - 403001, Goa, India",
+    "address_line1": "1901 Goa Ferry Disaster Memorial",
+    "address_line2": "Avenida Dom João de Castro, Fontainhas, Panaji - 403001, Goa, India",
+    "categories": [
+     "tourism",
+     "tourism.sights",
+     "tourism.sights.memorial"
+    ],
+    "details": [
+     "details",
+     "details.historic"
+    ],
+    "datasource": {
+     "sourcename": "openstreetmap",
+     "attribution": "© OpenStreetMap contributors",
+     "license": "Open Database License",
+     "url": "https://www.openstreetmap.org/copyright",
+     "raw": {
+      "lat": 15.5012119,
+      "lon": 73.8250425,
+      "name": "1901 Goa Ferry Disaster Memorial",
+      "osm_id": 10748625293,
+      "website": "https://blog.parrikar.com/2009/12/20/december-03-1901/",
+      "historic": "memorial",
+      "material": "stone",
+      "memorial": "cross",
+      "osm_type": "n",
+      "start_date": "1904-03-12",
+      "description": "Memorial to the 81 victims of the ferry 'Goa' which capsized on on December 3, 1901. Dedicated by the Goan community of Aden.",
+      "inscription": "A’MEMORIA DAS INFELIZES 81 VICTIMAS DO SINISTRO A LANCHA “GOA” OCCORIDO A-3-12–1901 DEDICA ESTE SINGELO PADRAO A COLONIA GOEZA DE ADEN PEDINDO A TODOS OS QUE POR AQUI PASSAREM UMA PRECE PELO SEU ETERNO DESCANSO"
+     }
+    },
+    "website": "https://blog.parrikar.com/2009/12/20/december-03-1901/",
+    "description": "Memorial to the 81 victims of the ferry 'Goa' which capsized on on December 3, 1901. Dedicated by the Goan community of Aden.",
+    "historic": {
+     "type": "memorial",
+     "start_date": "1904-03-12",
+     "memorial": "cross",
+     "inscription": "A’MEMORIA DAS INFELIZES 81 VICTIMAS DO SINISTRO A LANCHA “GOA” OCCORIDO A-3-12–1901 DEDICA ESTE SINGELO PADRAO A COLONIA GOEZA DE ADEN PEDINDO A TODOS OS QUE POR AQUI PASSAREM UMA PRECE PELO SEU ETERNO DESCANSO"
+    },
+    "distance": 622,
+    "place_id": "51d8d30e7fcd7452405967bb9dd89e002f40f00103f9018d01ab80020000009203203139303120476f61204665727279204469736173746572204d656d6f7269616c"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.8250425,
+     15.5012119
+    ]
+   }
+  }
+ ]
+}

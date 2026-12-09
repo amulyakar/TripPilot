@@ -1,0 +1,808 @@
+{
+ "data": {
+  "airline_credit_ids": [],
+  "offers": [
+   {
+    "created_at": "2026-11-15T13:51:46.458962Z",
+    "updated_at": "2026-11-15T13:51:46.458962Z",
+    "id": "off_034y2pIPF5D2IJshQew0v2",
+    "live_mode": false,
+    "expires_at": "2026-11-15T14:21:46.458971Z",
+    "supported_loyalty_programmes": [
+     "AA",
+     "AS",
+     "CX",
+     "MH",
+     "BA",
+     "AY",
+     "UL",
+     "QF",
+     "IB",
+     "JM",
+     "QR",
+     "UM",
+     "RJ",
+     "AT"
+    ],
+    "base_amount": "69.77",
+    "intended_base_amount": "69.77",
+    "base_currency": "EUR",
+    "tax_amount": "12.56",
+    "tax_currency": "EUR",
+    "total_amount": "82.33",
+    "intended_total_amount": "82.33",
+    "total_currency": "EUR",
+    "total_emissions_kg": "113",
+    "passenger_identity_documents_required": false,
+    "supported_passenger_identity_document_types": [
+     "passport",
+     "known_traveler_number",
+     "passenger_redress_number"
+    ],
+    "partial": false,
+    "private_fares": [],
+    "conditions": {
+     "change_before_departure": {
+      "allowed": true,
+      "penalty_amount": "10.00",
+      "penalty_currency": "EUR"
+     },
+     "refund_before_departure": {
+      "allowed": true,
+      "penalty_amount": "10.00",
+      "penalty_currency": "EUR"
+     }
+    },
+    "owner": {
+     "conditions_of_carriage_url": "https://www.britishairways.com/en-gb/information/legal/british-airways/general-conditions-of-carriage",
+     "iata_code": "BA",
+     "id": "arl_00009VME7DBKeMags5CliQ",
+     "logo_lockup_url": "https://assets.duffel.com/img/airlines/for-light-background/full-color-lockup/BA.svg",
+     "logo_symbol_url": "https://assets.duffel.com/img/airlines/for-light-background/full-color-logo/BA.svg",
+     "name": "British Airways"
+    },
+    "slices": [
+     {
+      "id": "sli_0000BCTTAhZLbbUnLTlvuk",
+      "duration": "PT2H35M",
+      "destination_type": "airport",
+      "origin_type": "airport",
+      "fare_brand_name": "Basic",
+      "ngs_shelf": 1,
+      "conditions": {
+       "change_before_departure": {
+        "allowed": true,
+        "penalty_amount": "10.00",
+        "penalty_currency": "EUR"
+       },
+       "advance_seat_selection": null,
+       "priority_boarding": null,
+       "priority_check_in": null
+      },
+      "comparison_key": "bFUl",
+      "origin": {
+       "iata_code": "DEL",
+       "iata_country_code": "IN",
+       "id": "arp_del_in",
+       "name": "Indira Gandhi International Airport",
+       "latitude": 28.558498,
+       "longitude": 77.100193,
+       "icao_code": "VIDP",
+       "time_zone": "Asia/Kolkata",
+       "city_name": "New Delhi",
+       "iata_city_code": "DEL",
+       "type": "airport",
+       "city": null
+      },
+      "destination": {
+       "iata_code": "GOI",
+       "iata_country_code": "IN",
+       "id": "arp_goi_in",
+       "name": "Goa Airport",
+       "latitude": 15.380574,
+       "longitude": 73.833197,
+       "icao_code": "VOGO",
+       "time_zone": "Asia/Kolkata",
+       "city_name": "Goa",
+       "iata_city_code": "GOI",
+       "type": "airport",
+       "city": null
+      },
+      "segments": [
+       {
+        "id": "seg_0000BCTTAhZLbbUnLTlvuh",
+        "arriving_at": "2026-12-20T17:17:00",
+        "departing_at": "2026-12-20T14:42:00",
+        "destination_terminal": "1",
+        "distance": "1503.2999412838035",
+        "duration": "PT2H35M",
+        "marketing_carrier_flight_number": "1516",
+        "operating_carrier_flight_number": "1516",
+        "origin_terminal": "2",
+        "media": [],
+        "passengers": [
+         {
+          "passenger_id": "pas_0000BCTTAhRu3HXayOHzHV",
+          "cabin_class": "economy",
+          "cabin_class_marketing_name": "Economy",
+          "fare_basis_code": "Y20LGTN2",
+          "baggages": [
+           {
+            "type": "checked",
+            "quantity": 1
+           },
+           {
+            "type": "carry_on",
+            "quantity": 1
+           }
+          ],
+          "cabin": {
+           "marketing_name": "Economy",
+           "name": "economy",
+           "amenities": {
+            "wifi": {
+             "available": true,
+             "cost": "paid"
+            },
+            "seat": {
+             "type": null,
+             "legroom": "n/a",
+             "pitch": "30"
+            },
+            "power": {
+             "available": true
+            }
+           }
+          }
+         }
+        ],
+        "stops": [],
+        "aircraft": null,
+        "marketing_carrier": {
+         "conditions_of_carriage_url": "https://www.britishairways.com/en-gb/information/legal/british-airways/general-conditions-of-carriage",
+         "iata_code": "BA",
+         "id": "arl_00009VME7DBKeMags5CliQ",
+         "logo_lockup_url": "https://assets.duffel.com/img/airlines/for-light-background/full-color-lockup/BA.svg",
+         "logo_symbol_url": "https://assets.duffel.com/img/airlines/for-light-background/full-color-logo/BA.svg",
+         "name": "British Airways"
+        },
+        "operating_carrier": {
+         "conditions_of_carriage_url": "https://www.britishairways.com/en-gb/information/legal/british-airways/general-conditions-of-carriage",
+         "iata_code": "BA",
+         "id": "arl_00009VME7DBKeMags5CliQ",
+         "logo_lockup_url": "https://assets.duffel.com/img/airlines/for-light-background/full-color-lockup/BA.svg",
+         "logo_symbol_url": "https://assets.duffel.com/img/airlines/for-light-background/full-color-logo/BA.svg",
+         "name": "British Airways"
+        },
+        "origin": {
+         "iata_code": "DEL",
+         "iata_country_code": "IN",
+         "id": "arp_del_in",
+         "name": "Indira Gandhi International Airport",
+         "latitude": 28.558498,
+         "longitude": 77.100193,
+         "icao_code": "VIDP",
+         "time_zone": "Asia/Kolkata",
+         "city_name": "New Delhi",
+         "iata_city_code": "DEL",
+         "type": "airport",
+         "city": null
+        },
+        "destination": {
+         "iata_code": "GOI",
+         "iata_country_code": "IN",
+         "id": "arp_goi_in",
+         "name": "Goa Airport",
+         "latitude": 15.380574,
+         "longitude": 73.833197,
+         "icao_code": "VOGO",
+         "time_zone": "Asia/Kolkata",
+         "city_name": "Goa",
+         "iata_city_code": "GOI",
+         "type": "airport",
+         "city": null
+        }
+       }
+      ]
+     }
+    ],
+    "passengers": [
+     {
+      "id": "pas_0000BCTTAhRu3HXayOHzHV",
+      "type": "adult",
+      "fare_type": null,
+      "age": null,
+      "given_name": null,
+      "family_name": null,
+      "loyalty_programme_accounts": []
+     }
+    ],
+    "payment_requirements": {
+     "requires_instant_payment": false,
+     "payment_required_by": "2026-11-18T13:51:46Z",
+     "price_guarantee_expires_at": "2026-11-17T13:51:46Z"
+    },
+    "intended_services": null,
+    "available_airline_credit_ids": []
+   },
+   {
+    "created_at": "2026-11-15T13:51:46.457391Z",
+    "updated_at": "2026-11-15T13:51:46.457391Z",
+    "id": "off_034y2pIrDdzenILdRpOa4e",
+    "live_mode": false,
+    "expires_at": "2026-11-15T14:51:46.457391Z",
+    "supported_loyalty_programmes": [
+     "AC",
+     "NZ",
+     "NH",
+     "OZ",
+     "CM",
+     "MS",
+     "AI",
+     "OU",
+     "BR",
+     "SQ",
+     "AV",
+     "UA",
+     "A3",
+     "LH",
+     "TK",
+     "CA",
+     "TG",
+     "ET",
+     "TP",
+     "SA"
+    ],
+    "base_amount": "143.33",
+    "intended_base_amount": "143.33",
+    "base_currency": "EUR",
+    "tax_amount": "26.85",
+    "tax_currency": "EUR",
+    "total_amount": "170.18",
+    "intended_total_amount": "170.18",
+    "total_currency": "EUR",
+    "total_emissions_kg": "50",
+    "passenger_identity_documents_required": false,
+    "supported_passenger_identity_document_types": [
+     "known_traveler_number",
+     "passenger_redress_number",
+     "passport"
+    ],
+    "partial": false,
+    "private_fares": [],
+    "conditions": {
+     "change_before_departure": null,
+     "refund_before_departure": null
+    },
+    "owner": {
+     "conditions_of_carriage_url": "https://www.airindia.in/terms-conditions.htm",
+     "iata_code": "AI",
+     "id": "arl_00009VME7DAch01WpssCbd",
+     "logo_lockup_url": "https://assets.duffel.com/img/airlines/for-light-background/full-color-lockup/AI.svg",
+     "logo_symbol_url": "https://assets.duffel.com/img/airlines/for-light-background/full-color-logo/AI.svg",
+     "name": "Air India"
+    },
+    "slices": [
+     {
+      "id": "sli_5R2Xvwj4onKBgkAhIN8EYY",
+      "duration": "PT4H35M",
+      "destination_type": "airport",
+      "origin_type": "airport",
+      "fare_brand_name": "Economy Value",
+      "ngs_shelf": 2,
+      "conditions": {
+       "change_before_departure": null,
+       "advance_seat_selection": null,
+       "priority_boarding": null,
+       "priority_check_in": null
+      },
+      "comparison_key": "AvIZFA==",
+      "origin": {
+       "iata_code": "DEL",
+       "iata_country_code": "IN",
+       "id": "arp_del_in",
+       "name": "Indira Gandhi International Airport",
+       "latitude": 28.558498,
+       "longitude": 77.100193,
+       "icao_code": "VIDP",
+       "time_zone": "Asia/Kolkata",
+       "city_name": "New Delhi",
+       "iata_city_code": "DEL",
+       "type": "airport",
+       "city": null
+      },
+      "destination": {
+       "iata_code": "GOI",
+       "iata_country_code": "IN",
+       "id": "arp_goi_in",
+       "name": "Goa Airport",
+       "latitude": 15.380574,
+       "longitude": 73.833197,
+       "icao_code": "VOGO",
+       "time_zone": "Asia/Kolkata",
+       "city_name": "Goa",
+       "iata_city_code": "GOI",
+       "type": "airport",
+       "city": null
+      },
+      "segments": [
+       {
+        "id": "seg_1uqnVWvZ4axkCROPsNBIuM",
+        "arriving_at": "2026-12-20T20:25:00",
+        "departing_at": "2026-12-20T18:00:00",
+        "destination_terminal": null,
+        "distance": null,
+        "duration": "PT2H25M",
+        "marketing_carrier_flight_number": "2955",
+        "operating_carrier_flight_number": "2955",
+        "origin_terminal": null,
+        "media": [],
+        "passengers": [
+         {
+          "passenger_id": "pas_0000BCTTAhRu3HXayOHzHV",
+          "cabin_class": "economy",
+          "cabin_class_marketing_name": "Economy",
+          "fare_basis_code": "LU1YXR2I",
+          "baggages": [
+           {
+            "type": "checked",
+            "quantity": 1
+           },
+           {
+            "type": "carry_on",
+            "quantity": 1
+           }
+          ],
+          "cabin": {
+           "marketing_name": "Economy",
+           "name": "economy",
+           "amenities": {
+            "wifi": {
+             "available": false,
+             "cost": "n/a"
+            },
+            "seat": {
+             "type": "standard",
+             "legroom": "less",
+             "pitch": "28"
+            },
+            "power": {
+             "available": true
+            }
+           }
+          }
+         }
+        ],
+        "stops": [],
+        "aircraft": {
+         "iata_code": "32N",
+         "id": "arc_00009lcSPZuSbgKG1u4Pkn",
+         "name": "Airbus A320neo"
+        },
+        "marketing_carrier": {
+         "conditions_of_carriage_url": "https://www.airindia.in/terms-conditions.htm",
+         "iata_code": "AI",
+         "id": "arl_00009VME7DAch01WpssCbd",
+         "logo_lockup_url": "https://assets.duffel.com/img/airlines/for-light-background/full-color-lockup/AI.svg",
+         "logo_symbol_url": "https://assets.duffel.com/img/airlines/for-light-background/full-color-logo/AI.svg",
+         "name": "Air India"
+        },
+        "operating_carrier": {
+         "conditions_of_carriage_url": "https://www.airindia.in/terms-conditions.htm",
+         "iata_code": "AI",
+         "id": "arl_00009VME7DAch01WpssCbd",
+         "logo_lockup_url": "https://assets.duffel.com/img/airlines/for-light-background/full-color-lockup/AI.svg",
+         "logo_symbol_url": "https://assets.duffel.com/img/airlines/for-light-background/full-color-logo/AI.svg",
+         "name": "Air India"
+        },
+        "origin": {
+         "iata_code": "DEL",
+         "iata_country_code": "IN",
+         "id": "arp_del_in",
+         "name": "Indira Gandhi International Airport",
+         "latitude": 28.558498,
+         "longitude": 77.100193,
+         "icao_code": "VIDP",
+         "time_zone": "Asia/Kolkata",
+         "city_name": "New Delhi",
+         "iata_city_code": "DEL",
+         "type": "airport",
+         "city": null
+        },
+        "destination": {
+         "iata_code": "BOM",
+         "iata_country_code": "IN",
+         "id": "arp_bom_in",
+         "name": "Chhatrapati Shivaji International Airport",
+         "latitude": 19.089283,
+         "longitude": 72.867536,
+         "icao_code": "VABB",
+         "time_zone": "Asia/Kolkata",
+         "city_name": "Mumbai",
+         "iata_city_code": "BOM",
+         "type": "airport",
+         "city": null
+        }
+       },
+       {
+        "id": "seg_5NyijOB0HRWyroJeeveFPe",
+        "arriving_at": "2026-12-20T22:35:00",
+        "departing_at": "2026-12-20T21:20:00",
+        "destination_terminal": null,
+        "distance": null,
+        "duration": "PT1H15M",
+        "marketing_carrier_flight_number": "2505",
+        "operating_carrier_flight_number": "2505",
+        "origin_terminal": null,
+        "media": [],
+        "passengers": [
+         {
+          "passenger_id": "pas_0000BCTTAhRu3HXayOHzHV",
+          "cabin_class": "economy",
+          "cabin_class_marketing_name": "Economy",
+          "fare_basis_code": "KU1YXSII",
+          "baggages": [
+           {
+            "type": "checked",
+            "quantity": 1
+           },
+           {
+            "type": "carry_on",
+            "quantity": 1
+           }
+          ],
+          "cabin": {
+           "marketing_name": "Economy",
+           "name": "economy",
+           "amenities": {
+            "wifi": {
+             "available": false,
+             "cost": "n/a"
+            },
+            "seat": {
+             "type": "standard",
+             "legroom": "less",
+             "pitch": "28"
+            },
+            "power": {
+             "available": true
+            }
+           }
+          }
+         }
+        ],
+        "stops": [],
+        "aircraft": {
+         "iata_code": "32N",
+         "id": "arc_00009lcSPZuSbgKG1u4Pkn",
+         "name": "Airbus A320neo"
+        },
+        "marketing_carrier": {
+         "conditions_of_carriage_url": "https://www.airindia.in/terms-conditions.htm",
+         "iata_code": "AI",
+         "id": "arl_00009VME7DAch01WpssCbd",
+         "logo_lockup_url": "https://assets.duffel.com/img/airlines/for-light-background/full-color-lockup/AI.svg",
+         "logo_symbol_url": "https://assets.duffel.com/img/airlines/for-light-background/full-color-logo/AI.svg",
+         "name": "Air India"
+        },
+        "operating_carrier": {
+         "conditions_of_carriage_url": "https://www.airindia.in/terms-conditions.htm",
+         "iata_code": "AI",
+         "id": "arl_00009VME7DAch01WpssCbd",
+         "logo_lockup_url": "https://assets.duffel.com/img/airlines/for-light-background/full-color-lockup/AI.svg",
+         "logo_symbol_url": "https://assets.duffel.com/img/airlines/for-light-background/full-color-logo/AI.svg",
+         "name": "Air India"
+        },
+        "origin": {
+         "iata_code": "BOM",
+         "iata_country_code": "IN",
+         "id": "arp_bom_in",
+         "name": "Chhatrapati Shivaji International Airport",
+         "latitude": 19.089283,
+         "longitude": 72.867536,
+         "icao_code": "VABB",
+         "time_zone": "Asia/Kolkata",
+         "city_name": "Mumbai",
+         "iata_city_code": "BOM",
+         "type": "airport",
+         "city": null
+        },
+        "destination": {
+         "iata_code": "GOI",
+         "iata_country_code": "IN",
+         "id": "arp_goi_in",
+         "name": "Goa Airport",
+         "latitude": 15.380574,
+         "longitude": 73.833197,
+         "icao_code": "VOGO",
+         "time_zone": "Asia/Kolkata",
+         "city_name": "Goa",
+         "iata_city_code": "GOI",
+         "type": "airport",
+         "city": null
+        }
+       }
+      ]
+     }
+    ],
+    "passengers": [
+     {
+      "id": "pas_0000BCTTAhRu3HXayOHzHV",
+      "type": "adult",
+      "fare_type": null,
+      "age": null,
+      "given_name": null,
+      "family_name": null,
+      "loyalty_programme_accounts": []
+     }
+    ],
+    "payment_requirements": {
+     "requires_instant_payment": false,
+     "payment_required_by": "2026-11-16T04:59:00Z",
+     "price_guarantee_expires_at": null
+    },
+    "intended_services": null,
+    "available_airline_credit_ids": []
+   },
+   {
+    "created_at": "2026-11-15T13:51:46.459288Z",
+    "updated_at": "2026-11-15T13:51:46.459288Z",
+    "id": "off_034y2pIPF5D2IJshQf3REu",
+    "live_mode": false,
+    "expires_at": "2026-11-15T14:21:46.459293Z",
+    "supported_loyalty_programmes": [],
+    "base_amount": "71.11",
+    "intended_base_amount": "71.11",
+    "base_currency": "EUR",
+    "tax_amount": "12.80",
+    "tax_currency": "EUR",
+    "total_amount": "83.91",
+    "intended_total_amount": "83.91",
+    "total_currency": "EUR",
+    "total_emissions_kg": "502",
+    "passenger_identity_documents_required": false,
+    "supported_passenger_identity_document_types": [
+     "passport",
+     "known_traveler_number",
+     "passenger_redress_number"
+    ],
+    "partial": false,
+    "private_fares": [],
+    "conditions": {
+     "change_before_departure": {
+      "allowed": true,
+      "penalty_amount": "10.00",
+      "penalty_currency": "EUR"
+     },
+     "refund_before_departure": {
+      "allowed": false,
+      "penalty_amount": null,
+      "penalty_currency": null
+     }
+    },
+    "owner": {
+     "conditions_of_carriage_url": "https://duffelairways.com/dummy-url/conditions-of-carriage",
+     "iata_code": "ZZ",
+     "id": "arl_00009VME7D6ivUu8dn35WK",
+     "logo_lockup_url": null,
+     "logo_symbol_url": "https://assets.duffel.com/img/airlines/for-light-background/full-color-logo/ZZ.svg",
+     "name": "Duffel Airways"
+    },
+    "slices": [
+     {
+      "id": "sli_0000BCTTAhZhaHmNMZwDQz",
+      "duration": "PT2H35M",
+      "destination_type": "airport",
+      "origin_type": "airport",
+      "fare_brand_name": "Basic",
+      "ngs_shelf": 1,
+      "conditions": {
+       "change_before_departure": {
+        "allowed": true,
+        "penalty_amount": "10.00",
+        "penalty_currency": "EUR"
+       },
+       "advance_seat_selection": null,
+       "priority_boarding": null,
+       "priority_check_in": null
+      },
+      "comparison_key": "A254vA==",
+      "origin": {
+       "iata_code": "DEL",
+       "iata_country_code": "IN",
+       "id": "arp_del_in",
+       "name": "Indira Gandhi International Airport",
+       "latitude": 28.558498,
+       "longitude": 77.100193,
+       "icao_code": "VIDP",
+       "time_zone": "Asia/Kolkata",
+       "city_name": "New Delhi",
+       "iata_city_code": "DEL",
+       "type": "airport",
+       "city": null
+      },
+      "destination": {
+       "iata_code": "GOI",
+       "iata_country_code": "IN",
+       "id": "arp_goi_in",
+       "name": "Goa Airport",
+       "latitude": 15.380574,
+       "longitude": 73.833197,
+       "icao_code": "VOGO",
+       "time_zone": "Asia/Kolkata",
+       "city_name": "Goa",
+       "iata_city_code": "GOI",
+       "type": "airport",
+       "city": null
+      },
+      "segments": [
+       {
+        "id": "seg_0000BCTTAhZhaHmNMZwDQv",
+        "arriving_at": "2026-12-20T17:17:00",
+        "departing_at": "2026-12-20T14:42:00",
+        "destination_terminal": "1",
+        "distance": "1503.2999412838035",
+        "duration": "PT2H35M",
+        "marketing_carrier_flight_number": "6483",
+        "operating_carrier_flight_number": "6483",
+        "origin_terminal": "2",
+        "media": [],
+        "passengers": [
+         {
+          "passenger_id": "pas_0000BCTTAhRu3HXayOHzHV",
+          "cabin_class": "economy",
+          "cabin_class_marketing_name": "Economy",
+          "fare_basis_code": "Y20LGTN2",
+          "baggages": [
+           {
+            "type": "checked",
+            "quantity": 1
+           },
+           {
+            "type": "carry_on",
+            "quantity": 1
+           }
+          ],
+          "cabin": {
+           "marketing_name": "Economy",
+           "name": "economy",
+           "amenities": {
+            "wifi": {
+             "available": true,
+             "cost": "paid"
+            },
+            "seat": {
+             "type": null,
+             "legroom": "n/a",
+             "pitch": "30"
+            },
+            "power": {
+             "available": true
+            }
+           }
+          }
+         }
+        ],
+        "stops": [],
+        "aircraft": null,
+        "marketing_carrier": {
+         "conditions_of_carriage_url": "https://duffelairways.com/dummy-url/conditions-of-carriage",
+         "iata_code": "ZZ",
+         "id": "arl_00009VME7D6ivUu8dn35WK",
+         "logo_lockup_url": null,
+         "logo_symbol_url": "https://assets.duffel.com/img/airlines/for-light-background/full-color-logo/ZZ.svg",
+         "name": "Duffel Airways"
+        },
+        "operating_carrier": {
+         "conditions_of_carriage_url": "https://duffelairways.com/dummy-url/conditions-of-carriage",
+         "iata_code": "ZZ",
+         "id": "arl_00009VME7D6ivUu8dn35WK",
+         "logo_lockup_url": null,
+         "logo_symbol_url": "https://assets.duffel.com/img/airlines/for-light-background/full-color-logo/ZZ.svg",
+         "name": "Duffel Airways"
+        },
+        "origin": {
+         "iata_code": "DEL",
+         "iata_country_code": "IN",
+         "id": "arp_del_in",
+         "name": "Indira Gandhi International Airport",
+         "latitude": 28.558498,
+         "longitude": 77.100193,
+         "icao_code": "VIDP",
+         "time_zone": "Asia/Kolkata",
+         "city_name": "New Delhi",
+         "iata_city_code": "DEL",
+         "type": "airport",
+         "city": null
+        },
+        "destination": {
+         "iata_code": "GOI",
+         "iata_country_code": "IN",
+         "id": "arp_goi_in",
+         "name": "Goa Airport",
+         "latitude": 15.380574,
+         "longitude": 73.833197,
+         "icao_code": "VOGO",
+         "time_zone": "Asia/Kolkata",
+         "city_name": "Goa",
+         "iata_city_code": "GOI",
+         "type": "airport",
+         "city": null
+        }
+       }
+      ]
+     }
+    ],
+    "passengers": [
+     {
+      "id": "pas_0000BCTTAhRu3HXayOHzHV",
+      "type": "adult",
+      "fare_type": null,
+      "age": null,
+      "given_name": null,
+      "family_name": null,
+      "loyalty_programme_accounts": []
+     }
+    ],
+    "payment_requirements": {
+     "requires_instant_payment": false,
+     "payment_required_by": "2026-11-18T13:51:46Z",
+     "price_guarantee_expires_at": "2026-11-17T13:51:46Z"
+    },
+    "intended_services": null,
+    "available_airline_credit_ids": []
+   }
+  ],
+  "cabin_class": "economy",
+  "slices": [
+   {
+    "destination_type": "airport",
+    "origin_type": "airport",
+    "departure_date": "2026-12-20",
+    "destination": {
+     "city_name": "Goa",
+     "icao_code": "VOGO",
+     "iata_country_code": "IN",
+     "iata_city_code": "GOI",
+     "iata_code": "GOI",
+     "latitude": 15.380574,
+     "longitude": 73.833197,
+     "city": null,
+     "time_zone": "Asia/Kolkata",
+     "type": "airport",
+     "name": "Goa Airport",
+     "id": "arp_goi_in"
+    },
+    "origin": {
+     "city_name": "New Delhi",
+     "icao_code": "VIDP",
+     "iata_country_code": "IN",
+     "iata_city_code": "DEL",
+     "iata_code": "DEL",
+     "latitude": 28.558498,
+     "longitude": 77.100193,
+     "city": null,
+     "time_zone": "Asia/Kolkata",
+     "type": "airport",
+     "name": "Indira Gandhi International Airport",
+     "id": "arp_del_in"
+    }
+   }
+  ],
+  "created_at": "2026-11-15T13:51:46.441446Z",
+  "live_mode": false,
+  "passengers": [
+   {
+    "loyalty_programme_accounts": [],
+    "fare_type": null,
+    "family_name": null,
+    "given_name": null,
+    "user_id": null,
+    "age": null,
+    "type": "adult",
+    "id": "pas_0000BCTTAhRu3HXayOHzHV"
+   }
+  ],
+  "id": "orq_0000BCTTAhRu3HXayOHzHN"
+ }
+}

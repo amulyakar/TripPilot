@@ -1,0 +1,36 @@
+{
+ "warnings": [],
+ "meta": null,
+ "data": [
+  {
+   "iata_country_code": "IT",
+   "city_name": "Genoa",
+   "icao_code": "LIMJ",
+   "airports": null,
+   "iata_city_code": "GOA",
+   "iata_code": "GOA",
+   "latitude": 44.414714,
+   "longitude": 8.850319,
+   "city": null,
+   "time_zone": "Europe/Rome",
+   "type": "airport",
+   "name": "Genoa Cristoforo Colombo Airport",
+   "id": "arp_goa_it"
+  },
+  {
+   "iata_country_code": "IN",
+   "city_name": "Goa",
+   "icao_code": "VOGO",
+   "airports": null,
+   "iata_city_code": "GOI",
+   "iata_code": "GOI",
+   "latitude": 15.380574,
+   "longitude": 73.833197,
+   "city": null,
+   "time_zone": "Asia/Kolkata",
+   "type": "airport",
+   "name": "Goa Airport",
+   "id": "arp_goi_in"
+  }
+ ]
+}

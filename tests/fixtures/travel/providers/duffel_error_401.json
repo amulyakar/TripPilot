@@ -1,0 +1,15 @@
+{
+ "errors": [
+  {
+   "documentation_url": "https://duffel.com/docs/api/overview/response-handling",
+   "title": "Access token not found",
+   "type": "authentication_error",
+   "message": "The access token you have used is not a valid API access token",
+   "code": "access_token_not_found"
+  }
+ ],
+ "meta": {
+  "request_id": "GOg8QsVH3XxpoxgAGxIY",
+  "status": 401
+ }
+}

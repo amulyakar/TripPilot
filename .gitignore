@@ -1,0 +1,45 @@
+# Environment variables and secrets - never commit real keys
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.coverage
+coverage.xml
+coverage/
+htmlcov/
+
+# Node / frontend
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Playwright
+playwright-report/
+test-results/
+.playwright/
+
+# Runtime output from scripts/start.ps1: logs and PID files
+logs/
+*.pid
+
+# Generated reports (PDF files are reproducible from the stored workflow).
+# Anchored to the repository root so the agentflow/reports/ Python package
+# is NOT ignored.
+/reports/*.pdf
+*.pdf.tmp
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

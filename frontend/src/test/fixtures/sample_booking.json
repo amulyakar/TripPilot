@@ -1,0 +1,37 @@
+{
+  "kind": "booking",
+  "sandbox": true,
+  "status": "booked",
+  "flight": {
+    "status": "booked",
+    "provider": "duffel",
+    "order_id": "ord_0000sample0001",
+    "reference": "SBX7QK",
+    "total_amount": 412.8,
+    "currency": "GBP",
+    "slices": [
+      {"origin": "DEL", "destination": "GOI", "departing_at": "2026-12-20T06:10", "arriving_at": "2026-12-20T08:50", "carrier": "Duffel Airways", "flight_number": "ZZ 1001", "duration_minutes": 160},
+      {"origin": "GOI", "destination": "DEL", "departing_at": "2026-12-24T19:25", "arriving_at": "2026-12-24T22:05", "carrier": "Duffel Airways", "flight_number": "ZZ 1002", "duration_minutes": 160}
+    ],
+    "passengers": [{"given_name": "Demo", "family_name": "User"}, {"given_name": "Traveller", "family_name": "Two"}],
+    "source_url": "https://api.duffel.com/air/orders/ord_0000sample0001",
+    "message": "Booked in the Duffel sandbox. No money moved."
+  },
+  "hotel": {
+    "status": "booked",
+    "provider": "liteapi",
+    "booking_id": "lp_book_sample_9001",
+    "confirmation_code": "HCN-48213",
+    "hotel_name": "Seaside Residency Candolim",
+    "checkin": "2026-12-20",
+    "checkout": "2026-12-24",
+    "total_amount": 18400,
+    "currency": "INR",
+    "source_url": "https://www.google.com/maps/search/?api=1&query=Seaside+Residency+Candolim+Goa",
+    "message": "Booked in the LiteAPI sandbox. No money moved."
+  },
+  "notes": [
+    "Sandbox flight prices are not real fares; the flight in the plan used Google Flights prices.",
+    "Date of birth and phone number were sandbox placeholders."
+  ]
+}

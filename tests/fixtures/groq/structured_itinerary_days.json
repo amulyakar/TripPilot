@@ -1,0 +1,24 @@
+{
+  "id": "chatcmpl-fixture-itinerary-days",
+  "object": "chat.completion",
+  "created": 1794600011,
+  "model": "openai/gpt-oss-120b",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"days\":[{\"day\":1,\"title\":\"Arrive and settle on Candolim beach\",\"items\":[{\"slot\":\"afternoon\",\"kind\":\"sight\",\"title\":\"\",\"note\":\"An easy first walk on the sand after check-in.\",\"place_index\":0},{\"slot\":\"evening\",\"kind\":\"food\",\"title\":\"\",\"note\":\"Goan seafood for the first night.\",\"place_index\":12}]},{\"day\":2,\"title\":\"Forts and beaches of the north\",\"items\":[{\"slot\":\"morning\",\"kind\":\"sight\",\"title\":\"\",\"note\":\"Go early for the views over the Arabian Sea.\",\"place_index\":2},{\"slot\":\"afternoon\",\"kind\":\"sight\",\"title\":\"\",\"note\":\"A busy beach, good for a swim.\",\"place_index\":1},{\"slot\":\"evening\",\"kind\":\"food\",\"title\":\"\",\"note\":\"A well-known Goan kitchen.\",\"place_index\":13}]},{\"day\":3,\"title\":\"Old Goa and local flavours\",\"items\":[{\"slot\":\"morning\",\"kind\":\"sight\",\"title\":\"\",\"note\":\"A UNESCO-listed church in Old Goa.\",\"place_index\":3},{\"slot\":\"afternoon\",\"kind\":\"sight\",\"title\":\"\",\"note\":\"Colourful streets of the Latin Quarter.\",\"place_index\":8},{\"slot\":\"evening\",\"kind\":\"food\",\"title\":\"\",\"note\":\"Home-style Goan cooking.\",\"place_index\":14}]},{\"day\":4,\"title\":\"Markets and a spice farm\",\"items\":[{\"slot\":\"morning\",\"kind\":\"sight\",\"title\":\"\",\"note\":\"Browse the stalls before the crowds.\",\"place_index\":4},{\"slot\":\"afternoon\",\"kind\":\"sight\",\"title\":\"\",\"note\":\"A guided walk through working plantations.\",\"place_index\":10},{\"slot\":\"evening\",\"kind\":\"food\",\"title\":\"\",\"note\":\"Fresh catch of the day.\",\"place_index\":15}]},{\"day\":5,\"title\":\"One last morning by the sea\",\"items\":[{\"slot\":\"morning\",\"kind\":\"sight\",\"title\":\"\",\"note\":\"A quiet beach to end the trip.\",\"place_index\":9},{\"slot\":\"afternoon\",\"kind\":\"free\",\"title\":\"Pack and relax\",\"note\":\"\",\"place_index\":null}]}],\"notes\":[]}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1100,
+    "completion_tokens": 520,
+    "total_tokens": 1620,
+    "completion_tokens_details": {
+      "reasoning_tokens": 40
+    }
+  }
+}

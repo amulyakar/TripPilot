@@ -1,0 +1,198 @@
+{
+ "data": {
+  "bookingId": "oOoJzQnKt",
+  "clientReference": "trippilot-3R8mKGdJw",
+  "supplierBookingId": "oOoJzQnKt",
+  "supplierBookingName": "nuitee",
+  "supplier": "nuitee",
+  "supplierId": 2,
+  "status": "CONFIRMED",
+  "hotelConfirmationCode": "test",
+  "checkin": "2026-12-20",
+  "checkout": "2026-12-24",
+  "hotel": {
+   "hotelId": "lp657bb9cc",
+   "name": "Baga Beachway, GuestHouse",
+   "parentHotelId": "lp657bb9cc",
+   "phone": "",
+   "email": ""
+  },
+  "bookedRooms": [
+   {
+    "roomType": {
+     "roomTypeId": "",
+     "name": "Test rate 1"
+    },
+    "boardType": "RO",
+    "boardName": "Room Only",
+    "adults": 1,
+    "children": 0,
+    "rate": {
+     "rateId": "I5MVURCPJZFFOR2RGNCE6TSSKZDTIMSEIVGUEV2HKEZUOTKOLJLEOWK2IRGVSWSXI5KVURCBJZNFGR22KRCE2WSSK5GVENSEINEVUU2HIFNEITKNJJJUOSKZJBMU2USRI5ETGRCDJVJFGR2SGZDUWM2TG5FVMSSYLFJUWT2QKJCVKNCVKQ2EOSSBKRAVCMZUI5ITEVCFJ5GDITSGJFDU6VSLJFIFCWKUJ5HUUVKHGQZFIQKOLJJEORJTKRCU4MSKJM2UWSCJJFNFERZULFCEKTSSKFDTIWSUIFHUERCHLEZUIU2MJJJEONCZIRCU4USRI42FUVCBJ5CDIS2KIRCTIN2CKNDUCWSEJVGUUU2HIU2EIQ2NIJIUOQRWIRBTOQ2TI5CVSVCLJVCDIRZULFKE2TSCLFDU2USWIVKFURCLJJCEKNCJLJJUOQK2IRGUYSSSI5EVOVCDJ5BECR2FLFCFKTKCKFCU27BXGE3DILRYGN6DEMBSGYWTCMRNGE4SAMJQHIYDAORQGB6FET34PR6HYQTVMRTWK5BAIRXXKYTMMUQFE33PNV6DALRQGB6DALRQGB6HYMBOGAYHYMBOGAYA",
+     "retailRate": {
+      "total": {
+       "amount": 7164.83,
+       "currency": "INR"
+      },
+      "suggestedSellingPrice": {
+       "source": ""
+      },
+      "taxesAndFees": [
+       {
+        "included": true,
+        "description": "Graduated tax (Pay to property)",
+        "amount": 375.9,
+        "currency": "INR"
+       }
+      ]
+     },
+     "cancellationPolicies": {
+      "cancelPolicyInfos": [
+       {
+        "cancelTime": "2026-12-20 23:59:59",
+        "amount": 7164.83,
+        "type": "amount",
+        "timezone": "GMT",
+        "currency": "INR"
+       }
+      ],
+      "hotelRemarks": [],
+      "refundableTag": "RFN"
+     },
+     "maxOccupancy": 1,
+     "boardType": "Room Only",
+     "boardName": "RO",
+     "remarks": "",
+     "perks": []
+    },
+    "firstName": "Demo",
+    "lastName": "User",
+    "childrenAges": null,
+    "board": "Room Only",
+    "boardCode": "RO",
+    "cancellationPolicies": {
+     "cancelPolicyInfos": [
+      {
+       "cancelTime": "2026-12-18 10:00:00",
+       "amount": 7164.83,
+       "type": "amount",
+       "timezone": "GMT",
+       "currency": "INR"
+      },
+      {
+       "cancelTime": "2026-12-19 10:00:00",
+       "amount": 7164.83,
+       "type": "amount",
+       "timezone": "GMT",
+       "currency": "INR"
+      }
+     ],
+     "hotelRemarks": [],
+     "refundableTag": "RFN"
+    },
+    "room_id": "I5MVURCPJZFFOR2RGNCE6TSSKZDTIMSEIVGUEV2HKEZUOTKOLJLEOWK2IRGVSWSXI5KVURCBJZNFGR22KRCE2WSSK5GVENSEINEVUU2HIFNEITKNJJJUOSKZJBMU2USRI5ETGRCDJVJFGR2SGZDUWM2TG5FVMSSYLFJUWT2QKJCVKNCVKQ2EOSSBKRAVCMZUI5ITEVCFJ5GDITSGJFDU6VSLJFIFCWKUJ5HUUVKHGQZFIQKOLJJEORJTKRCU4MSKJM2UWSCJJFNFERZULFCEKTSSKFDTIWSUIFHUERCHLEZUIU2MJJJEONCZIRCU4USRI42FUVCBJ5CDIS2KIRCTIN2CKNDUCWSEJVGUUU2HIU2EIQ2NIJIUOQRWIRBTOQ2TI5CVSVCLJVCDIRZULFKE2TSCLFDU2USWIVKFURCLJJCEKNCJLJJUOQK2IRGUYSSSI5EVOVCDJ5BECR2FLFCFKTKCKFCU27BXGE3DILRYGN6DEMBSGYWTCMRNGE4SAMJQHIYDAORQGB6FET34PR6HYQTVMRTWK5BAIRXXKYTMMUQFE33PNV6DALRQGB6DALRQGB6HYMBOGAYHYMBOGAYA",
+    "occupancy_number": 1,
+    "amount": 7164.83,
+    "currency": "INR",
+    "children_count": 0,
+    "remarks": "",
+    "guests": [
+     {
+      "firstName": "Demo",
+      "lastName": "User",
+      "email": "demo@example.com",
+      "phone": "",
+      "remarks": "",
+      "occupancyNumber": 1
+     }
+    ]
+   }
+  ],
+  "holder": {
+   "firstName": "Demo",
+   "lastName": "User",
+   "email": "demo@example.com",
+   "phone": ""
+  },
+  "createdAt": "2026-11-15T13:51:56",
+  "updatedAt": "",
+  "cancellationPolicies": {
+   "cancelPolicyInfos": [
+    {
+     "cancelTime": "2026-12-18 10:00:00",
+     "amount": 7164.83,
+     "type": "amount",
+     "timezone": "GMT",
+     "currency": "INR"
+    },
+    {
+     "cancelTime": "2026-12-19 10:00:00",
+     "amount": 7164.83,
+     "type": "amount",
+     "timezone": "GMT",
+     "currency": "INR"
+    }
+   ],
+   "hotelRemarks": [],
+   "refundableTag": "RFN"
+  },
+  "specialRemarks": "Example special remarks",
+  "optionalFees": "Optional fees",
+  "mandatoryFees": "Mandatory fees",
+  "knowBeforeYouGo": "Know before you go",
+  "price": 7164.83,
+  "sellingPriceToUser": 7164.83,
+  "commission": 0,
+  "addonsTotalAmount": 0,
+  "currency": "INR",
+  "remarks": "",
+  "voucherCode": "",
+  "voucherTotalAmount": 0,
+  "addons": null,
+  "guestId": 321757,
+  "distributorCommission": 0,
+  "distributorPrice": 0,
+  "trackingId": "",
+  "firstName": "Demo",
+  "lastName": "User",
+  "adults": 2,
+  "children": "",
+  "childrenCount": 0,
+  "prebookId": "3R8mKGdJw",
+  "paymentStatus": "succeeded",
+  "paymentTransactionId": "tr_cts_LpIL91daz1QSjEpLuAt0R",
+  "sellingPrice": "7164.83",
+  "exchangeRate": 0.009625194578039058,
+  "exchangeRateUsd": 0.010609057533287254,
+  "email": "demo@example.com",
+  "tag": "RFN",
+  "lastFreeCancellationDate": "2026-12-18T10:00:00Z",
+  "userId": 389863,
+  "nationality": "IN",
+  "holderTitle": "",
+  "hotelId": "lp657bb9cc",
+  "hotelName": "Baga Beachway, GuestHouse",
+  "cancelledAt": null,
+  "refundedAt": null,
+  "loyaltyGuestId": 321757,
+  "sandbox": 1,
+  "clientCommission": 0,
+  "voucherId": null,
+  "voucherTransationId": null,
+  "processingFee": 0.76,
+  "amountRefunded": 0,
+  "refundType": "",
+  "addonsRedemptions": null,
+  "rebookFrom": "",
+  "agentId": null,
+  "cancelledBy": null,
+  "feed": "liteapionboarding",
+  "goodwillPayment": null,
+  "newCharges": 0,
+  "compensationAmount": 0,
+  "hotelRemarks": "<br/><br/><br/>",
+  "payLaterDeadline": null
+ },
+ "guestLevel": 0,
+ "sandbox": true
+}

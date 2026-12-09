@@ -1,0 +1,143 @@
+/*
+ * The itinerary map. Leaflet draws its own chrome, so this restyles the parts
+ * that would otherwise clash with either theme (attribution, zoom, tooltips)
+ * and defines the three pin shapes. Colours come from the theme variables, so
+ * a theme switch needs no re-render for anything but the tiles.
+ */
+
+.tp-map.leaflet-container {
+  width: 100%;
+  height: 100%;
+  background: rgb(var(--surface-2));
+  font-family: inherit;
+  outline: none;
+}
+
+.tp-map .leaflet-control-attribution {
+  margin: 0;
+  padding: 3px 8px;
+  border-top-left-radius: 8px;
+  background: rgb(var(--surface) / 0.86);
+  color: rgb(var(--fg-3));
+  font-size: 11px;
+  line-height: 1.4;
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}
+.tp-map .leaflet-control-attribution a {
+  color: rgb(var(--fg-2));
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.tp-map .leaflet-bar {
+  border: 1px solid rgb(var(--line) / 0.25);
+  border-radius: 12px;
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+.tp-map .leaflet-bar a {
+  width: 36px;
+  height: 36px;
+  line-height: 36px;
+  border-bottom: 1px solid rgb(var(--line) / 0.18);
+  background: rgb(var(--surface) / 0.92);
+  color: rgb(var(--fg));
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}
+.tp-map .leaflet-bar a:last-child {
+  border-bottom: 0;
+}
+.tp-map .leaflet-bar a:hover,
+.tp-map .leaflet-bar a:focus-visible {
+  background: rgb(var(--surface-3));
+  color: rgb(var(--fg));
+}
+.tp-map .leaflet-bar a.leaflet-disabled {
+  color: rgb(var(--fg-3));
+  background: rgb(var(--surface-2));
+}
+
+.tp-map .tp-map-tip.leaflet-tooltip {
+  padding: 4px 9px;
+  border: 1px solid rgb(var(--line) / 0.25);
+  border-radius: 8px;
+  background: rgb(var(--surface));
+  color: rgb(var(--fg));
+  font-size: 12px;
+  font-weight: 500;
+  box-shadow: var(--shadow-pop);
+  white-space: nowrap;
+}
+.tp-map .tp-map-tip.leaflet-tooltip-top::before {
+  border-top-color: rgb(var(--surface));
+}
+
+/* The dark theme on keyless OpenStreetMap tiles: darken the tile pane only, never the pins. */
+.tp-map-wrap--dark-tiles .leaflet-tile-pane {
+  filter: invert(1) hue-rotate(180deg) brightness(0.9) contrast(0.92) saturate(0.55);
+}
+
+/* Pins ------------------------------------------------------------------ */
+
+.tp-pin-wrap {
+  background: none;
+  border: 0;
+}
+.tp-pin-wrap:focus-visible .tp-pin {
+  outline: 2px solid rgb(var(--fg));
+  outline-offset: 2px;
+}
+
+.tp-pin {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border: 2px solid rgb(255 255 255 / 0.95);
+  border-radius: 999px;
+  background: rgb(var(--brand));
+  color: rgb(var(--brand-ink));
+  font: 600 13px/1 'JetBrains Mono Variable', ui-monospace, monospace;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.45);
+  transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.18s, box-shadow 0.18s;
+}
+
+/* Meals are rounded squares in teal, so the kind never depends on colour alone. */
+.tp-pin--food {
+  border-radius: 9px;
+  background: rgb(var(--teal));
+  color: rgb(var(--bg));
+}
+
+/* The hotel: a larger violet tile with a bed. */
+.tp-pin--hotel {
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  background: rgb(var(--violet));
+  color: rgb(var(--bg));
+}
+.tp-pin--hotel svg {
+  width: 18px;
+  height: 18px;
+}
+
+.tp-pin--active {
+  transform: scale(1.2);
+  box-shadow: 0 0 0 4px rgb(var(--brand) / 0.38), 0 4px 14px rgb(0 0 0 / 0.5);
+}
+.tp-pin--food.tp-pin--active {
+  box-shadow: 0 0 0 4px rgb(var(--teal) / 0.4), 0 4px 14px rgb(0 0 0 / 0.5);
+}
+.tp-pin--dim {
+  opacity: 0.5;
+  transform: scale(0.86);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tp-pin {
+    transition: none;
+  }
+}

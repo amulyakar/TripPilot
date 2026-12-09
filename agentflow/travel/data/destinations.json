@@ -1,0 +1,1598 @@
+{
+  "verified_on": "2026-11-15",
+  "sources": {
+    "location": "Open-Meteo geocoding API (geocoding-api.open-meteo.com/v1/search): coordinates, country, region, IANA time zone",
+    "airports": "Duffel place suggestions (api.duffel.com/places/suggestions): IATA code and airport name; distance_km is computed from the airport coordinates"
+  },
+  "notes": [
+    "popular_rank is an editorial ordering of the most commonly requested destinations, not a measured statistic.",
+    "For a destination without an airport of its own, airports lists the nearest verified airports serving it (distance_km shows how far).",
+    "Pondicherry's own airport (PNY) is not listed by Duffel, so Chennai (MAA) is given as its gateway.",
+    "Bali is located at Denpasar (the island's centre of services and hotels), not at the island's geographic centroid."
+  ],
+  "destinations": [
+    {
+      "slug": "goa",
+      "name": "Goa",
+      "aliases": [
+        "Panaji",
+        "Panjim",
+        "North Goa",
+        "South Goa",
+        "Calangute",
+        "Baga"
+      ],
+      "country": {
+        "name": "India",
+        "code": "IN"
+      },
+      "region": "Goa",
+      "airports": [
+        {
+          "iata": "GOI",
+          "name": "Goa Airport",
+          "distance_km": 13
+        },
+        {
+          "iata": "GOX",
+          "name": "Manohar International Airport",
+          "distance_km": 28
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          73.8262,
+          15.4957
+        ]
+      },
+      "timezone": "Asia/Kolkata",
+      "tags": [
+        "beach",
+        "nightlife",
+        "food",
+        "heritage"
+      ],
+      "popular_rank": 1,
+      "source": "curated"
+    },
+    {
+      "slug": "delhi",
+      "name": "Delhi",
+      "aliases": [
+        "New Delhi",
+        "NCR",
+        "Dilli"
+      ],
+      "country": {
+        "name": "India",
+        "code": "IN"
+      },
+      "region": "Delhi",
+      "airports": [
+        {
+          "iata": "DEL",
+          "name": "Indira Gandhi International Airport",
+          "distance_km": 16
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          77.2315,
+          28.6519
+        ]
+      },
+      "timezone": "Asia/Kolkata",
+      "tags": [
+        "heritage",
+        "food",
+        "shopping",
+        "culture",
+        "metropolis"
+      ],
+      "popular_rank": 2,
+      "source": "curated"
+    },
+    {
+      "slug": "mumbai",
+      "name": "Mumbai",
+      "aliases": [
+        "Bombay"
+      ],
+      "country": {
+        "name": "India",
+        "code": "IN"
+      },
+      "region": "Maharashtra",
+      "airports": [
+        {
+          "iata": "BOM",
+          "name": "Chhatrapati Shivaji International Airport",
+          "distance_km": 2
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          72.8826,
+          19.0728
+        ]
+      },
+      "timezone": "Asia/Kolkata",
+      "tags": [
+        "metropolis",
+        "food",
+        "nightlife",
+        "culture",
+        "beach"
+      ],
+      "popular_rank": 3,
+      "source": "curated"
+    },
+    {
+      "slug": "jaipur",
+      "name": "Jaipur",
+      "aliases": [
+        "Pink City"
+      ],
+      "country": {
+        "name": "India",
+        "code": "IN"
+      },
+      "region": "Rajasthan",
+      "airports": [
+        {
+          "iata": "JAI",
+          "name": "Jaipur International Airport",
+          "distance_km": 11
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          75.7878,
+          26.9196
+        ]
+      },
+      "timezone": "Asia/Kolkata",
+      "tags": [
+        "heritage",
+        "culture",
+        "shopping",
+        "food"
+      ],
+      "popular_rank": 4,
+      "source": "curated"
+    },
+    {
+      "slug": "bengaluru",
+      "name": "Bengaluru",
+      "aliases": [
+        "Bangalore",
+        "Bengalooru"
+      ],
+      "country": {
+        "name": "India",
+        "code": "IN"
+      },
+      "region": "Karnataka",
+      "airports": [
+        {
+          "iata": "BLR",
+          "name": "Bangalore Kempegowda International Airport",
+          "distance_km": 28
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          77.5937,
+          12.9719
+        ]
+      },
+      "timezone": "Asia/Kolkata",
+      "tags": [
+        "metropolis",
+        "food",
+        "nightlife",
+        "shopping"
+      ],
+      "popular_rank": 5,
+      "source": "curated"
+    },
+    {
+      "slug": "kochi",
+      "name": "Kochi",
+      "aliases": [
+        "Cochin",
+        "Ernakulam",
+        "Fort Kochi"
+      ],
+      "country": {
+        "name": "India",
+        "code": "IN"
+      },
+      "region": "Kerala",
+      "airports": [
+        {
+          "iata": "COK",
+          "name": "Cochin International Airport",
+          "distance_km": 28
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          76.2602,
+          9.9399
+        ]
+      },
+      "timezone": "Asia/Kolkata",
+      "tags": [
+        "backwaters",
+        "heritage",
+        "food",
+        "beach"
+      ],
+      "popular_rank": 6,
+      "source": "curated"
+    },
+    {
+      "slug": "udaipur",
+      "name": "Udaipur",
+      "aliases": [
+        "City of Lakes"
+      ],
+      "country": {
+        "name": "India",
+        "code": "IN"
+      },
+      "region": "Rajasthan",
+      "airports": [
+        {
+          "iata": "UDR",
+          "name": "Maharana Pratap Airport",
+          "distance_km": 19
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          73.7135,
+          24.5858
+        ]
+      },
+      "timezone": "Asia/Kolkata",
+      "tags": [
+        "heritage",
+        "lake",
+        "culture"
+      ],
+      "popular_rank": 7,
+      "source": "curated"
+    },
+    {
+      "slug": "chennai",
+      "name": "Chennai",
+      "aliases": [
+        "Madras"
+      ],
+      "country": {
+        "name": "India",
+        "code": "IN"
+      },
+      "region": "Tamil Nadu",
+      "airports": [
+        {
+          "iata": "MAA",
+          "name": "Chennai International Airport",
+          "distance_km": 16
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          80.2785,
+          13.0878
+        ]
+      },
+      "timezone": "Asia/Kolkata",
+      "tags": [
+        "beach",
+        "culture",
+        "food",
+        "spiritual"
+      ],
+      "popular_rank": 8,
+      "source": "curated"
+    },
+    {
+      "slug": "kolkata",
+      "name": "Kolkata",
+      "aliases": [
+        "Calcutta"
+      ],
+      "country": {
+        "name": "India",
+        "code": "IN"
+      },
+      "region": "West Bengal",
+      "airports": [
+        {
+          "iata": "CCU",
+          "name": "Netaji Subhas Chandra Bose International Airport",
+          "distance_km": 13
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          88.363,
+          22.5626
+        ]
+      },
+      "timezone": "Asia/Kolkata",
+      "tags": [
+        "heritage",
+        "culture",
+        "food"
+      ],
+      "popular_rank": 9,
+      "source": "curated"
+    },
+    {
+      "slug": "hyderabad",
+      "name": "Hyderabad",
+      "aliases": [
+        "Secunderabad",
+        "Cyberabad"
+      ],
+      "country": {
+        "name": "India",
+        "code": "IN"
+      },
+      "region": "Telangana",
+      "airports": [
+        {
+          "iata": "HYD",
+          "name": "Rajiv Gandhi International Airport",
+          "distance_km": 17
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          78.4564,
+          17.384
+        ]
+      },
+      "timezone": "Asia/Kolkata",
+      "tags": [
+        "heritage",
+        "food",
+        "shopping"
+      ],
+      "popular_rank": 10,
+      "source": "curated"
+    },
+    {
+      "slug": "manali",
+      "name": "Manali",
+      "aliases": [
+        "Kullu Manali",
+        "Old Manali"
+      ],
+      "country": {
+        "name": "India",
+        "code": "IN"
+      },
+      "region": "Himachal Pradesh",
+      "airports": [
+        {
+          "iata": "KUU",
+          "name": "Kullu Manali Airport",
+          "distance_km": 42
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          77.1748,
+          32.2574
+        ]
+      },
+      "timezone": "Asia/Kolkata",
+      "tags": [
+        "mountains",
+        "adventure",
+        "hill-station",
+        "nature"
+      ],
+      "popular_rank": 11,
+      "source": "curated"
+    },
+    {
+      "slug": "shimla",
+      "name": "Shimla",
+      "aliases": [
+        "Simla"
+      ],
+      "country": {
+        "name": "India",
+        "code": "IN"
+      },
+      "region": "Himachal Pradesh",
+      "airports": [
+        {
+          "iata": "SLV",
+          "name": "Shimla Airport",
+          "distance_km": 10
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          77.1666,
+          31.1044
+        ]
+      },
+      "timezone": "Asia/Kolkata",
+      "tags": [
+        "hill-station",
+        "mountains",
+        "heritage"
+      ],
+      "popular_rank": 12,
+      "source": "curated"
+    },
+    {
+      "slug": "agra",
+      "name": "Agra",
+      "aliases": [
+        "Taj Mahal"
+      ],
+      "country": {
+        "name": "India",
+        "code": "IN"
+      },
+      "region": "Uttar Pradesh",
+      "airports": [
+        {
+          "iata": "AGR",
+          "name": "Agra Airport",
+          "distance_km": 6
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          78.0167,
+          27.1833
+        ]
+      },
+      "timezone": "Asia/Kolkata",
+      "tags": [
+        "heritage",
+        "culture"
+      ],
+      "popular_rank": 13,
+      "source": "curated"
+    },
+    {
+      "slug": "varanasi",
+      "name": "Varanasi",
+      "aliases": [
+        "Benares",
+        "Banaras",
+        "Kashi"
+      ],
+      "country": {
+        "name": "India",
+        "code": "IN"
+      },
+      "region": "Uttar Pradesh",
+      "airports": [
+        {
+          "iata": "VNS",
+          "name": "Lal Bahadur Shastri Airport",
+          "distance_km": 21
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          83.0104,
+          25.3167
+        ]
+      },
+      "timezone": "Asia/Kolkata",
+      "tags": [
+        "spiritual",
+        "heritage",
+        "culture",
+        "food"
+      ],
+      "popular_rank": 14,
+      "source": "curated"
+    },
+    {
+      "slug": "rishikesh",
+      "name": "Rishikesh",
+      "aliases": [
+        "Hrishikesh"
+      ],
+      "country": {
+        "name": "India",
+        "code": "IN"
+      },
+      "region": "Uttarakhand",
+      "airports": [
+        {
+          "iata": "DED",
+          "name": "Dehradun Airport",
+          "distance_km": 14
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          78.2926,
+          30.1078
+        ]
+      },
+      "timezone": "Asia/Kolkata",
+      "tags": [
+        "spiritual",
+        "adventure",
+        "nature"
+      ],
+      "popular_rank": 15,
+      "source": "curated"
+    },
+    {
+      "slug": "leh",
+      "name": "Leh",
+      "aliases": [
+        "Ladakh",
+        "Leh Ladakh"
+      ],
+      "country": {
+        "name": "India",
+        "code": "IN"
+      },
+      "region": "Ladakh",
+      "airports": [
+        {
+          "iata": "IXL",
+          "name": "Kushok Bakula Rimpochee Airport",
+          "distance_km": 4
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          77.584,
+          34.165
+        ]
+      },
+      "timezone": "Asia/Kolkata",
+      "tags": [
+        "mountains",
+        "adventure",
+        "spiritual",
+        "nature"
+      ],
+      "popular_rank": 16,
+      "source": "curated"
+    },
+    {
+      "slug": "dubai",
+      "name": "Dubai",
+      "aliases": [],
+      "country": {
+        "name": "United Arab Emirates",
+        "code": "AE"
+      },
+      "region": "Dubai",
+      "airports": [
+        {
+          "iata": "DXB",
+          "name": "Dubai International Airport",
+          "distance_km": 20
+        },
+        {
+          "iata": "DWC",
+          "name": "Al Maktoum International Airport",
+          "distance_km": 26
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          55.3093,
+          25.0772
+        ]
+      },
+      "timezone": "Asia/Dubai",
+      "tags": [
+        "metropolis",
+        "shopping",
+        "beach",
+        "nightlife",
+        "family"
+      ],
+      "popular_rank": 17,
+      "source": "curated"
+    },
+    {
+      "slug": "singapore",
+      "name": "Singapore",
+      "aliases": [
+        "Singapura"
+      ],
+      "country": {
+        "name": "Singapore",
+        "code": "SG"
+      },
+      "airports": [
+        {
+          "iata": "SIN",
+          "name": "Singapore Changi Airport",
+          "distance_km": 17
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          103.8501,
+          1.2897
+        ]
+      },
+      "timezone": "Asia/Singapore",
+      "tags": [
+        "metropolis",
+        "food",
+        "shopping",
+        "nature",
+        "family"
+      ],
+      "popular_rank": 18,
+      "source": "curated"
+    },
+    {
+      "slug": "bangkok",
+      "name": "Bangkok",
+      "aliases": [
+        "Krung Thep"
+      ],
+      "country": {
+        "name": "Thailand",
+        "code": "TH"
+      },
+      "region": "Bangkok",
+      "airports": [
+        {
+          "iata": "BKK",
+          "name": "Suvarnabhumi Airport",
+          "distance_km": 28
+        },
+        {
+          "iata": "DMK",
+          "name": "Don Mueang International Airport",
+          "distance_km": 21
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          100.5014,
+          13.754
+        ]
+      },
+      "timezone": "Asia/Bangkok",
+      "tags": [
+        "metropolis",
+        "food",
+        "nightlife",
+        "shopping",
+        "culture"
+      ],
+      "popular_rank": 19,
+      "source": "curated"
+    },
+    {
+      "slug": "bali",
+      "name": "Bali",
+      "aliases": [
+        "Denpasar",
+        "Kuta",
+        "Seminyak",
+        "Ubud"
+      ],
+      "country": {
+        "name": "Indonesia",
+        "code": "ID"
+      },
+      "region": "Bali",
+      "airports": [
+        {
+          "iata": "DPS",
+          "name": "Ngurah Rai International Airport",
+          "distance_km": 12
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          115.2167,
+          -8.65
+        ]
+      },
+      "timezone": "Asia/Makassar",
+      "tags": [
+        "beach",
+        "culture",
+        "spiritual",
+        "nature",
+        "adventure"
+      ],
+      "popular_rank": 20,
+      "source": "curated"
+    },
+    {
+      "slug": "london",
+      "name": "London",
+      "aliases": [],
+      "country": {
+        "name": "United Kingdom",
+        "code": "GB"
+      },
+      "region": "England",
+      "airports": [
+        {
+          "iata": "LHR",
+          "name": "Heathrow Airport",
+          "distance_km": 23
+        },
+        {
+          "iata": "LGW",
+          "name": "Gatwick Airport",
+          "distance_km": 40
+        },
+        {
+          "iata": "STN",
+          "name": "London Stansted Airport",
+          "distance_km": 49
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          -0.1257,
+          51.5085
+        ]
+      },
+      "timezone": "Europe/London",
+      "tags": [
+        "metropolis",
+        "heritage",
+        "museums",
+        "culture",
+        "shopping",
+        "nightlife"
+      ],
+      "popular_rank": 21,
+      "source": "curated"
+    },
+    {
+      "slug": "paris",
+      "name": "Paris",
+      "aliases": [],
+      "country": {
+        "name": "France",
+        "code": "FR"
+      },
+      "region": "Île-de-France",
+      "airports": [
+        {
+          "iata": "CDG",
+          "name": "Paris Charles de Gaulle Airport",
+          "distance_km": 23
+        },
+        {
+          "iata": "ORY",
+          "name": "Paris-Orly Airport",
+          "distance_km": 14
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          2.3488,
+          48.8534
+        ]
+      },
+      "timezone": "Europe/Paris",
+      "tags": [
+        "culture",
+        "heritage",
+        "museums",
+        "food",
+        "shopping"
+      ],
+      "popular_rank": 22,
+      "source": "curated"
+    },
+    {
+      "slug": "kathmandu",
+      "name": "Kathmandu",
+      "aliases": [],
+      "country": {
+        "name": "Nepal",
+        "code": "NP"
+      },
+      "region": "Bagmati Province",
+      "airports": [
+        {
+          "iata": "KTM",
+          "name": "Tribhuvan International Airport",
+          "distance_km": 4
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          85.3206,
+          27.7017
+        ]
+      },
+      "timezone": "Asia/Kathmandu",
+      "tags": [
+        "heritage",
+        "spiritual",
+        "culture",
+        "mountains"
+      ],
+      "popular_rank": 23,
+      "source": "curated"
+    },
+    {
+      "slug": "colombo",
+      "name": "Colombo",
+      "aliases": [],
+      "country": {
+        "name": "Sri Lanka",
+        "code": "LK"
+      },
+      "region": "Western Province",
+      "airports": [
+        {
+          "iata": "CMB",
+          "name": "Bandaranaike International Airport",
+          "distance_km": 28
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          79.8487,
+          6.9355
+        ]
+      },
+      "timezone": "Asia/Colombo",
+      "tags": [
+        "beach",
+        "food",
+        "culture",
+        "shopping"
+      ],
+      "popular_rank": 24,
+      "source": "curated"
+    },
+    {
+      "slug": "pune",
+      "name": "Pune",
+      "aliases": [
+        "Poona"
+      ],
+      "country": {
+        "name": "India",
+        "code": "IN"
+      },
+      "region": "Maharashtra",
+      "airports": [
+        {
+          "iata": "PNQ",
+          "name": "Pune Airport",
+          "distance_km": 9
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          73.8554,
+          18.5196
+        ]
+      },
+      "timezone": "Asia/Kolkata",
+      "tags": [
+        "culture",
+        "food",
+        "heritage"
+      ],
+      "source": "curated"
+    },
+    {
+      "slug": "ahmedabad",
+      "name": "Ahmedabad",
+      "aliases": [
+        "Amdavad"
+      ],
+      "country": {
+        "name": "India",
+        "code": "IN"
+      },
+      "region": "Gujarat",
+      "airports": [
+        {
+          "iata": "AMD",
+          "name": "Sardar Vallabhbhai Patel International Airport",
+          "distance_km": 7
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          72.5873,
+          23.0258
+        ]
+      },
+      "timezone": "Asia/Kolkata",
+      "tags": [
+        "heritage",
+        "food",
+        "culture"
+      ],
+      "source": "curated"
+    },
+    {
+      "slug": "amritsar",
+      "name": "Amritsar",
+      "aliases": [
+        "Golden Temple"
+      ],
+      "country": {
+        "name": "India",
+        "code": "IN"
+      },
+      "region": "Punjab",
+      "airports": [
+        {
+          "iata": "ATQ",
+          "name": "Sri Guru Ram Dass Jee International Airport",
+          "distance_km": 12
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          74.8753,
+          31.6223
+        ]
+      },
+      "timezone": "Asia/Kolkata",
+      "tags": [
+        "spiritual",
+        "heritage",
+        "food"
+      ],
+      "source": "curated"
+    },
+    {
+      "slug": "srinagar",
+      "name": "Srinagar",
+      "aliases": [
+        "Kashmir",
+        "Dal Lake"
+      ],
+      "country": {
+        "name": "India",
+        "code": "IN"
+      },
+      "region": "Jammu and Kashmir",
+      "airports": [
+        {
+          "iata": "SXR",
+          "name": "Srinagar Airport",
+          "distance_km": 10
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          74.8055,
+          34.0857
+        ]
+      },
+      "timezone": "Asia/Kolkata",
+      "tags": [
+        "lake",
+        "mountains",
+        "nature",
+        "heritage"
+      ],
+      "source": "curated"
+    },
+    {
+      "slug": "mysuru",
+      "name": "Mysuru",
+      "aliases": [
+        "Mysore"
+      ],
+      "country": {
+        "name": "India",
+        "code": "IN"
+      },
+      "region": "Karnataka",
+      "airports": [
+        {
+          "iata": "MYQ",
+          "name": "Mysore Airport",
+          "distance_km": 8
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          76.6393,
+          12.2979
+        ]
+      },
+      "timezone": "Asia/Kolkata",
+      "tags": [
+        "heritage",
+        "culture"
+      ],
+      "source": "curated"
+    },
+    {
+      "slug": "thiruvananthapuram",
+      "name": "Thiruvananthapuram",
+      "aliases": [
+        "Trivandrum",
+        "Kovalam"
+      ],
+      "country": {
+        "name": "India",
+        "code": "IN"
+      },
+      "region": "Kerala",
+      "airports": [
+        {
+          "iata": "TRV",
+          "name": "Trivandrum International Airport",
+          "distance_km": 3
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          76.9492,
+          8.4855
+        ]
+      },
+      "timezone": "Asia/Kolkata",
+      "tags": [
+        "beach",
+        "spiritual",
+        "culture"
+      ],
+      "source": "curated"
+    },
+    {
+      "slug": "port-blair",
+      "name": "Port Blair",
+      "aliases": [
+        "Andaman",
+        "Andamans",
+        "Andaman Islands"
+      ],
+      "country": {
+        "name": "India",
+        "code": "IN"
+      },
+      "region": "Andaman and Nicobar Islands",
+      "airports": [
+        {
+          "iata": "IXZ",
+          "name": "Veer Savarkar International Airport",
+          "distance_km": 3
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          92.7464,
+          11.6661
+        ]
+      },
+      "timezone": "Asia/Kolkata",
+      "tags": [
+        "island",
+        "beach",
+        "adventure",
+        "heritage"
+      ],
+      "source": "curated"
+    },
+    {
+      "slug": "darjeeling",
+      "name": "Darjeeling",
+      "aliases": [
+        "Darjiling"
+      ],
+      "country": {
+        "name": "India",
+        "code": "IN"
+      },
+      "region": "West Bengal",
+      "airports": [
+        {
+          "iata": "IXB",
+          "name": "Bagdogra Airport",
+          "distance_km": 40
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          88.2667,
+          27.0333
+        ]
+      },
+      "timezone": "Asia/Kolkata",
+      "tags": [
+        "hill-station",
+        "mountains",
+        "nature"
+      ],
+      "source": "curated"
+    },
+    {
+      "slug": "ooty",
+      "name": "Ooty",
+      "aliases": [
+        "Udhagamandalam",
+        "Ootacamund",
+        "Udagamandalam"
+      ],
+      "country": {
+        "name": "India",
+        "code": "IN"
+      },
+      "region": "Tamil Nadu",
+      "airports": [
+        {
+          "iata": "CJB",
+          "name": "Coimbatore International Airport",
+          "distance_km": 57
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          76.6952,
+          11.4134
+        ]
+      },
+      "timezone": "Asia/Kolkata",
+      "tags": [
+        "hill-station",
+        "nature"
+      ],
+      "source": "curated"
+    },
+    {
+      "slug": "jodhpur",
+      "name": "Jodhpur",
+      "aliases": [
+        "Blue City"
+      ],
+      "country": {
+        "name": "India",
+        "code": "IN"
+      },
+      "region": "Rajasthan",
+      "airports": [
+        {
+          "iata": "JDH",
+          "name": "Jodhpur Airport",
+          "distance_km": 5
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          73.0059,
+          26.2684
+        ]
+      },
+      "timezone": "Asia/Kolkata",
+      "tags": [
+        "heritage",
+        "culture"
+      ],
+      "source": "curated"
+    },
+    {
+      "slug": "jaisalmer",
+      "name": "Jaisalmer",
+      "aliases": [
+        "Golden City"
+      ],
+      "country": {
+        "name": "India",
+        "code": "IN"
+      },
+      "region": "Rajasthan",
+      "airports": [
+        {
+          "iata": "JSA",
+          "name": "Jaisalmer Airport",
+          "distance_km": 5
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          70.9039,
+          26.9176
+        ]
+      },
+      "timezone": "Asia/Kolkata",
+      "tags": [
+        "desert",
+        "heritage",
+        "culture"
+      ],
+      "source": "curated"
+    },
+    {
+      "slug": "pondicherry",
+      "name": "Pondicherry",
+      "aliases": [
+        "Puducherry",
+        "Pondy",
+        "Auroville"
+      ],
+      "country": {
+        "name": "India",
+        "code": "IN"
+      },
+      "region": "Puducherry",
+      "airports": [
+        {
+          "iata": "MAA",
+          "name": "Chennai International Airport",
+          "distance_km": 123
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          79.8298,
+          11.9338
+        ]
+      },
+      "timezone": "Asia/Kolkata",
+      "tags": [
+        "beach",
+        "heritage",
+        "food",
+        "spiritual"
+      ],
+      "source": "curated"
+    },
+    {
+      "slug": "hampi",
+      "name": "Hampi",
+      "aliases": [
+        "Vijayanagara"
+      ],
+      "country": {
+        "name": "India",
+        "code": "IN"
+      },
+      "region": "Karnataka",
+      "airports": [
+        {
+          "iata": "VDY",
+          "name": "Vidyanagar Airport",
+          "distance_km": 25
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          76.4603,
+          15.3352
+        ]
+      },
+      "timezone": "Asia/Kolkata",
+      "tags": [
+        "heritage",
+        "culture",
+        "nature"
+      ],
+      "source": "curated"
+    },
+    {
+      "slug": "munnar",
+      "name": "Munnar",
+      "aliases": [],
+      "country": {
+        "name": "India",
+        "code": "IN"
+      },
+      "region": "Kerala",
+      "airports": [
+        {
+          "iata": "COK",
+          "name": "Cochin International Airport",
+          "distance_km": 73
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          77.0624,
+          10.0882
+        ]
+      },
+      "timezone": "Asia/Kolkata",
+      "tags": [
+        "hill-station",
+        "nature",
+        "mountains"
+      ],
+      "source": "curated"
+    },
+    {
+      "slug": "alappuzha",
+      "name": "Alappuzha",
+      "aliases": [
+        "Alleppey",
+        "Alleppey backwaters"
+      ],
+      "country": {
+        "name": "India",
+        "code": "IN"
+      },
+      "region": "Kerala",
+      "airports": [
+        {
+          "iata": "COK",
+          "name": "Cochin International Airport",
+          "distance_km": 74
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          76.3264,
+          9.49
+        ]
+      },
+      "timezone": "Asia/Kolkata",
+      "tags": [
+        "backwaters",
+        "nature"
+      ],
+      "source": "curated"
+    },
+    {
+      "slug": "gangtok",
+      "name": "Gangtok",
+      "aliases": [
+        "Sikkim"
+      ],
+      "country": {
+        "name": "India",
+        "code": "IN"
+      },
+      "region": "Sikkim",
+      "airports": [
+        {
+          "iata": "PYG",
+          "name": "Pakyong Airport",
+          "distance_km": 11
+        },
+        {
+          "iata": "IXB",
+          "name": "Bagdogra Airport",
+          "distance_km": 77
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          88.6122,
+          27.3257
+        ]
+      },
+      "timezone": "Asia/Kolkata",
+      "tags": [
+        "hill-station",
+        "mountains",
+        "nature",
+        "spiritual"
+      ],
+      "source": "curated"
+    },
+    {
+      "slug": "guwahati",
+      "name": "Guwahati",
+      "aliases": [
+        "Gauhati",
+        "Kamakhya"
+      ],
+      "country": {
+        "name": "India",
+        "code": "IN"
+      },
+      "region": "Assam",
+      "airports": [
+        {
+          "iata": "GAU",
+          "name": "Lokpriya Gopinath Bordoloi International Airport",
+          "distance_km": 18
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          91.7458,
+          26.1844
+        ]
+      },
+      "timezone": "Asia/Kolkata",
+      "tags": [
+        "spiritual",
+        "culture"
+      ],
+      "source": "curated"
+    },
+    {
+      "slug": "lucknow",
+      "name": "Lucknow",
+      "aliases": [
+        "Awadh"
+      ],
+      "country": {
+        "name": "India",
+        "code": "IN"
+      },
+      "region": "Uttar Pradesh",
+      "airports": [
+        {
+          "iata": "LKO",
+          "name": "Chaudhary Charan Singh International Airport",
+          "distance_km": 9
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          80.9231,
+          26.8393
+        ]
+      },
+      "timezone": "Asia/Kolkata",
+      "tags": [
+        "heritage",
+        "food",
+        "culture"
+      ],
+      "source": "curated"
+    },
+    {
+      "slug": "chandigarh",
+      "name": "Chandigarh",
+      "aliases": [],
+      "country": {
+        "name": "India",
+        "code": "IN"
+      },
+      "region": "Chandigarh",
+      "airports": [
+        {
+          "iata": "IXC",
+          "name": "Chandigarh Airport",
+          "distance_km": 7
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          76.7884,
+          30.7363
+        ]
+      },
+      "timezone": "Asia/Kolkata",
+      "tags": [
+        "culture",
+        "nature"
+      ],
+      "source": "curated"
+    },
+    {
+      "slug": "bhubaneswar",
+      "name": "Bhubaneswar",
+      "aliases": [
+        "Puri",
+        "Konark"
+      ],
+      "country": {
+        "name": "India",
+        "code": "IN"
+      },
+      "region": "Odisha",
+      "airports": [
+        {
+          "iata": "BBI",
+          "name": "Biju Patnaik Airport",
+          "distance_km": 3
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          85.8338,
+          20.2724
+        ]
+      },
+      "timezone": "Asia/Kolkata",
+      "tags": [
+        "spiritual",
+        "heritage",
+        "culture"
+      ],
+      "source": "curated"
+    },
+    {
+      "slug": "madurai",
+      "name": "Madurai",
+      "aliases": [
+        "Meenakshi Temple"
+      ],
+      "country": {
+        "name": "India",
+        "code": "IN"
+      },
+      "region": "Tamil Nadu",
+      "airports": [
+        {
+          "iata": "IXM",
+          "name": "Madurai Airport",
+          "distance_km": 10
+        }
+      ],
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          78.1195,
+          9.919
+        ]
+      },
+      "timezone": "Asia/Kolkata",
+      "tags": [
+        "spiritual",
+        "heritage",
+        "culture",
+        "food"
+      ],
+      "source": "curated"
+    }
+  ]
+}

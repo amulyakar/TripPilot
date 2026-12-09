@@ -1,0 +1,24 @@
+{
+  "id": "chatcmpl-fixture-trip-intake",
+  "object": "chat.completion",
+  "created": 1794600010,
+  "model": "openai/gpt-oss-20b",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"origin_city\":\"Delhi\",\"origin_iata\":\"DEL\",\"destination_city\":\"Goa\",\"destination_iata\":\"GOI\",\"depart_date\":\"2026-12-20\",\"return_date\":\"2026-12-24\",\"travellers\":2,\"budget\":60000,\"currency\":\"INR\",\"interests\":[\"beaches\",\"seafood\"]}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 320,
+    "completion_tokens": 70,
+    "total_tokens": 390,
+    "completion_tokens_details": {
+      "reasoning_tokens": 10
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "chatcmpl-fixture-chat",
+  "object": "chat.completion",
+  "created": 1794600000,
+  "model": "openai/gpt-oss-120b",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "OK"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.1,
+    "prompt_tokens": 42,
+    "prompt_time": 0.01,
+    "completion_tokens": 7,
+    "completion_time": 0.05,
+    "total_tokens": 49,
+    "total_time": 0.06,
+    "completion_tokens_details": {
+      "reasoning_tokens": 3
+    }
+  }
+}
